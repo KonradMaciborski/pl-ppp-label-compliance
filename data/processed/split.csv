@@ -1,0 +1,2629 @@
+name,type,split,has_label
+"1,4Sight",Regulator wzrostu,test,True
+Abamax 018 EC,"Akarycyd, Insektycyd",test,True
+Abran 250,Fungicyd,test,False
+Acaramik 018 EC,"Akarycyd, Insektycyd",test,True
+Account,Insektycyd,test,False
+Aceiro 200 SL,Insektycyd,test,False
+Aceptir 200 SE,Insektycyd,test,True
+Acetogal,Insektycyd,dev,False
+Achiba 05 EC,Chwastobójczy,test,True
+Acrisio Flex,Fungicyd,test,True
+Actellic 20 FU,Insektycyd,test,True
+Actellic 500 EC,Insektycyd,test,True
+ActiSeal PYR,Fungicyd,test,False
+Activus 400 SC,Chwastobójczy,dev,False
+Adel 280 SC,Insektycyd,test,False
+Adengo 315 SC,Chwastobójczy,test,False
+Adentis,Chwastobójczy,test,False
+Aderya,Fungicyd,test,True
+Adiunkt 500 SC,Chwastobójczy,dev,True
+Admiral 100 EC,Insektycyd,dev,True
+Affirm 095 SG,Insektycyd,test,True
+Affirm Opti,Insektycyd,test,True
+Afinto,Insektycyd,test,True
+Afizol AE,Insektycyd,dev,True
+Afrodyta 250 SC,Fungicyd,test,True
+Agard 100 EC,Chwastobójczy,test,True
+Agil-S 100 EC,Chwastobójczy,test,True
+Agree 50 WG,Insektycyd,dev,True
+Agritox 500 SL,Chwastobójczy,dev,True
+Agritox Turbo 750 SL,Chwastobójczy,dev,True
+Agrizole XL,Fungicyd,test,False
+Agrosar 360 SL,Chwastobójczy,test,True
+Agrostym 480 SL,Regulator wzrostu,dev,True
+Airone SC,"Bakteriocyd, Fungicyd",test,False
+Akapit 125 EC,Chwastobójczy,dev,True
+Akonpli,Fungicyd,dev,False
+Alakazam 500 WG,Insektycyd,test,True
+Alar,Regulator wzrostu,test,False
+Albion 240 EC,Fungicyd,dev,True
+Alcedo 100 EC,Fungicyd,dev,True
+Aldaro 306 SE,Chwastobójczy,test,True
+Alginure,Fungicyd,dev,True
+Aliette 80 WG,Fungicyd,test,True
+Alios 300 FS,Fungicyd,test,True
+Alive,Chwastobójczy,dev,False
+Allowin 04 RB,Moluskocyd,test,True
+Allstar,Fungicyd,dev,True
+Ally 20 SG,Chwastobójczy,dev,False
+Aloksypyr 250 EC,Chwastobójczy,test,True
+Alonty,Fungicyd,test,True
+Aloper 6 WG,Chwastobójczy,test,False
+Alphaguard,Insektycyd,test,False
+Altan 750 EC,Fungicyd,test,True
+Altima 500 SC,Fungicyd,test,True
+Altiplano DAM tec,Chwastobójczy,test,True
+Altivate 6 WG,Chwastobójczy,test,False
+Ambasador 75 WG,Chwastobójczy,test,True
+Ambora,Fungicyd,dev,True
+Ambora Duo,Fungicyd,test,True
+Ambrossio 500 SC,Fungicyd,dev,True
+Amidir,Regulator wzrostu,test,True
+Aminopielik D Maxx 430 EC,Chwastobójczy,test,True
+Aminopielik Standard 600 SL,Chwastobójczy,test,True
+Amistar 250 SC,Fungicyd,test,True
+Amistar Era 240 EC,Fungicyd,test,False
+Amistar Gold,Fungicyd,test,True
+Amistar Max,Fungicyd,dev,False
+Amistar Prime,Fungicyd,test,False
+Amistar Spray,Fungicyd,test,False
+Amplitude,Fungicyd,test,True
+Amstaf 800 EC,Chwastobójczy,dev,True
+Amylo-X WG,Fungicyd,test,False
+Andros 750 EC,Fungicyd,dev,True
+Aneks SX 50 SG,Chwastobójczy,test,True
+Angelus 360 CS,Chwastobójczy,test,True
+Angle,Fungicyd,dev,True
+Animus,Chwastobójczy,test,False
+Antak 685 EC,Regulator wzrostu,test,True
+Antek 725 SL,Regulator wzrostu,dev,True
+Anthology 12 OD,Chwastobójczy,dev,True
+"Anty Pleśń 62,5 WG",Fungicyd,test,False
+AntyChwast TOTAL Hobby,Chwastobójczy,test,True
+AntyChwast TOTAL Ultra,Chwastobójczy,test,True
+Antywylegacz Płynny 725 SL,Regulator wzrostu,test,True
+Apaveq,Fungicyd,test,False
+Apens 700 SC,Chwastobójczy,test,True
+Aphicar Duo 400 EC,Insektycyd,test,True
+Aphox 500 WG,Insektycyd,test,True
+Apicale,Chwastobójczy,test,False
+Apis 200 SE,Insektycyd,test,True
+Aplord 250 EC,Fungicyd,test,True
+Apogee Plus,Regulator wzrostu,dev,True
+"AppleSmart 3,3 VP",Regulator wzrostu,test,True
+Apsel,Fungicyd,test,False
+Apyros 75 WG,Chwastobójczy,test,False
+Aquicine,Fungicyd,test,False
+Aquino,Fungicyd,test,False
+Architect,"Fungicyd, Regulator wzrostu",test,False
+Ardee Super 360 SL,Chwastobójczy,test,False
+Areli,Fungicyd,test,False
+Ares 200 SL,Insektycyd,test,False
+Argos,Regulator wzrostu,test,True
+Argus 250 EC,Fungicyd,test,True
+Ariane C,Chwastobójczy,dev,False
+Armetil 25 WP,Fungicyd,test,False
+Armicarb SP,Fungicyd,test,False
+Armicarb Spray,Fungicyd,test,False
+Arnold,Chwastobójczy,test,True
+Arrva,Chwastobójczy,test,True
+Artemid,Fungicyd,test,True
+Artiler 200 SE,Insektycyd,test,False
+Aruval,Chwastobójczy,dev,False
+Arvalin,Rodentycyd,test,True
+Arvemus 80 WG,Fungicyd,test,True
+AsPik 250 EC,Fungicyd,dev,True
+AsPik R 250 EC,Fungicyd,test,True
+Asahi Max,Regulator wzrostu,test,False
+Asahi SL,Regulator wzrostu,test,True
+Ascra Xpro 260 EC,Fungicyd,dev,True
+Aserino,Fungicyd,test,False
+Asker 250 EC,Fungicyd,test,False
+Asmara,Chwastobójczy,dev,False
+Aspect T,Chwastobójczy,dev,True
+Asperello Biocontrol,Fungicyd,test,True
+Aspire,Fungicyd,test,True
+Asset,Insektycyd,dev,False
+Assynt 500 SG,Chwastobójczy,test,False
+Astral 040 OD,Chwastobójczy,test,True
+Astrolab,Fungicyd,dev,False
+Astron 350 SE,Fungicyd,test,True
+Astron X 70 WG,Fungicyd,dev,True
+Asunac 300 SC,Chwastobójczy,test,True
+Atevior,Chwastobójczy,dev,False
+Athos 75 WG,Chwastobójczy,test,False
+Atilla SP,Insektycyd,test,False
+Atlantis 12 OD,Chwastobójczy,test,True
+Atlantis Star,Chwastobójczy,dev,False
+Atsina,Insektycyd,test,False
+Attenzo,Fungicyd,test,True
+Attenzo Flex,Fungicyd,dev,True
+Attribut 70 SG,Chwastobójczy,test,True
+Atut 360 SL,Chwastobójczy,test,False
+Atut Bis 360 SL,Chwastobójczy,test,False
+Atut Hobby,Chwastobójczy,test,True
+Atut RTU,Chwastobójczy,test,True
+Atut Turbo,Chwastobójczy,test,True
+Auksendy 300 SL,Chwastobójczy,test,False
+Aurora 40 WG,Chwastobójczy,test,True
+Avalon,Fungicyd,dev,False
+Avans Premium 360 SL,Chwastobójczy,test,True
+Avans RTU,Chwastobójczy,test,True
+Avastel,Fungicyd,test,False
+Aviator Xpro 225 EC,Fungicyd,test,True
+Avoxa 50 EC,Chwastobójczy,test,True
+Avtar,Fungicyd,test,False
+Axcela GB,Moluskocyd,test,True
+Axcela TS GB,Moluskocyd,test,False
+Axentum 500 SC,Fungicyd,dev,False
+Axial 50 EC,Chwastobójczy,dev,True
+Axial Komplett,Chwastobójczy,test,True
+Axial One 50 EC,Chwastobójczy,test,True
+Axidor,Fungicyd,test,True
+Axiendo Gold,Insektycyd,test,True
+Axiendo Spray,Insektycyd,test,True
+Aza,Insektycyd,dev,False
+Azaka 250 SC,Fungicyd,test,True
+Azarius-Pro 250 SC,Fungicyd,test,True
+Azatin EC,Insektycyd,test,True
+Azbany 250 SC,Fungicyd,test,True
+Azo-Mat 250 SC,Fungicyd,test,False
+Azoguard AZT 250 SC,Fungicyd,test,True
+Azoksar 250 SC,Fungicyd,test,True
+Azoksar QS 250 SC,Fungicyd,dev,False
+Azoksar Super 250 SC,Fungicyd,test,True
+Azonix Pro 250 SC,Fungicyd,test,False
+Azox 250 SC,Fungicyd,test,False
+Azoxin 250 SE,Fungicyd,test,True
+Azoxone 250 SC,Fungicyd,test,False
+Azoxone Super Star 250 SC,Fungicyd,test,False
+Azoxy-Life,Fungicyd,test,False
+Aztek 250 SC,Fungicyd,test,True
+Azuba,Fungicyd,test,True
+Azuleo,Fungicyd,test,False
+Azyl 250 SC,Fungicyd,test,True
+B-Nine 85 SG,Regulator wzrostu,test,True
+BGT,Chwastobójczy,test,True
+Bacara Next,Chwastobójczy,dev,True
+Badavi,Chwastobójczy,test,True
+Badge WG,Fungicyd,dev,False
+Bagani 125 ME,Fungicyd,test,True
+Bagira 040 EC,Chwastobójczy,dev,True
+Baia P,Regulator wzrostu,test,True
+Balaya,Fungicyd,test,True
+Baldron 400 SL,Chwastobójczy,dev,True
+Baltazar 250 SC,Fungicyd,test,True
+Bamse,Fungicyd,dev,False
+Bandera 040 OD,Chwastobójczy,test,True
+Bandur 600 SC,Chwastobójczy,test,True
+Banjo 500 SC,Fungicyd,test,True
+Bantux,Chwastobójczy,test,True
+Bantux 500,Chwastobójczy,test,True
+Barbarian Super 360K,Chwastobójczy,test,False
+Barbarian Xtra 450 SL,Chwastobójczy,test,False
+Barclay Barbarian Super 360 SL,Chwastobójczy,test,False
+Barclay Gallup Xtra 450 SL,Chwastobójczy,test,False
+Barclay Propyz SC,Chwastobójczy,dev,False
+Bariloche,Chwastobójczy,test,False
+Baristo 500 SC,Chwastobójczy,test,True
+"Bariton Super 97,5 FS",Fungicyd,test,True
+Barracuda,Chwastobójczy,test,False
+Basagran 480 SL,Chwastobójczy,dev,False
+Basamid,Dezynfektant,test,True
+Baset 800 EC,Chwastobójczy,test,True
+Basior 300 EC,Fungicyd,test,True
+Bastion 500 SC,Fungicyd,test,False
+Bat 600 SC,Chwastobójczy,test,True
+BatGlob Max,Fungicyd,test,False
+Batalion 450 SC,Fungicyd,test,True
+Battery,Chwastobójczy,test,True
+Battle Delta 600 SC,Chwastobójczy,test,True
+Bazoka 750 WG,Chwastobójczy,dev,False
+BeFlex 500 SC,Chwastobójczy,dev,True
+Beats 500,Chwastobójczy,test,False
+Beetup Flo,Chwastobójczy,test,True
+Beetup Pro,Chwastobójczy,dev,False
+Behemot 500 SC,Chwastobójczy,test,False
+Belanty,Fungicyd,dev,True
+Belcocel 400,Regulator wzrostu,dev,False
+"Belem 0,8 MG",Insektycyd,test,True
+Belfer 50 EW,Fungicyd,test,False
+Belkar,Chwastobójczy,test,True
+Bellis 38 WG,Fungicyd,test,True
+Beloukha 680 EC,Chwastobójczy,test,True
+Belspirum Era,Fungicyd,dev,False
+Belvedere Extra 400 SC,Chwastobójczy,test,True
+Benevia 100 OD,Insektycyd,dev,True
+Beni,Chwastobójczy,test,True
+Benz,Chwastobójczy,test,True
+Beret Opti,Fungicyd,test,True
+Beret Star,Fungicyd,test,True
+Beret Trio 060 FS,Fungicyd,test,True
+Betasana 160 SC,Chwastobójczy,test,True
+Betasana Max,Chwastobójczy,dev,False
+Betron 500 SC,Chwastobójczy,test,False
+Bettix Combi 500 SC,Chwastobójczy,test,True
+Biały Płaszcz Extra,Repelent,test,False
+Bicanta,Fungicyd,test,True
+Bigalo,Fungicyd,test,False
+Bilbatra,Fungicyd,test,False
+BioBit,Insektycyd,test,True
+BioDor Pro,Insektycyd,test,True
+Biocontrol T34,Fungicyd,test,True
+Biox-M,Regulator wzrostu,test,True
+Biromil 75 WG,Fungicyd,test,True
+Bismark,Chwastobójczy,test,False
+Bitranus 460 EC,Fungicyd,test,False
+Bitt 500 SC,Chwastobójczy,test,False
+Bizon,Chwastobójczy,test,True
+Bkn-Tuta,Atraktant,dev,False
+Blast,Chwastobójczy,dev,True
+Blossom Protect,Fungicyd,test,True
+Bluna 250 EC,Fungicyd,test,True
+Blusky 500 WG,Chwastobójczy,test,True
+Boa 360 CS,Chwastobójczy,test,True
+Boa 480 EC,Chwastobójczy,test,True
+Boa Pro 480 EC,Chwastobójczy,test,True
+Bodega,Fungicyd,test,False
+Bofix 260 ME,Chwastobójczy,dev,True
+Bogota 240 EC,Fungicyd,test,True
+Boing,Fungicyd,test,False
+Bokator,Chwastobójczy,test,False
+Bolero,Chwastobójczy,dev,False
+Bolid 250 SE,Fungicyd,test,True
+Bolid Plus 250 SC,Fungicyd,test,False
+Bolster Flex,Fungicyd,test,False
+Bolt 250,Fungicyd,test,False
+Bombay 250 EC,Regulator wzrostu,test,True
+Bomilo,Fungicyd,test,True
+Bontoc,Fungicyd,test,False
+Bonzi,Regulator wzrostu,test,True
+Boogie Xpro 400 EC,Fungicyd,dev,True
+Boom Efekt 360 SL,Chwastobójczy,test,True
+Border 100 SC,Chwastobójczy,test,False
+Bos,Fungicyd,dev,False
+Boscalix 500 SC,Fungicyd,test,False
+Boskal,Fungicyd,dev,False
+Botector,Fungicyd,test,True
+Botiga,Chwastobójczy,test,True
+Botrefin,Fungicyd,test,True
+Botrin 750 WG,Chwastobójczy,dev,False
+Bounty 430 SC,Fungicyd,test,True
+Boxer 800 EC,Chwastobójczy,test,True
+Boxer Evo EC,Chwastobójczy,test,False
+Bozon 100 SC,Chwastobójczy,test,False
+Brando,Chwastobójczy,dev,True
+Brasan 540 EC,Chwastobójczy,test,True
+Brasiherb 480 EC,Chwastobójczy,dev,True
+Breego,Fungicyd,dev,True
+Brelyco,Fungicyd,dev,False
+Brevis 150 SG,Regulator wzrostu,test,True
+Britibi,Fungicyd,test,True
+Brivela,Fungicyd,test,True
+Brixton,Chwastobójczy,test,True
+Brodal 500 SC,Chwastobójczy,test,False
+Brokpac,Regulator wzrostu,test,True
+Broteas 250 EC,Fungicyd,test,True
+Bruster 400 SC,Chwastobójczy,test,False
+Bukat 500 SC,Fungicyd,test,True
+Bunduki,Insektycyd,test,False
+Burakomitron 700 SC,Chwastobójczy,test,True
+Burakosat 500 SC,Chwastobójczy,test,True
+Bushi,Fungicyd,test,True
+Busola,Insektycyd,test,False
+Buster 100 EC,Chwastobójczy,test,True
+Buster Twist 050 EC,Chwastobójczy,test,False
+Buteo Start,Insektycyd,dev,True
+Butisan 400 SC,Chwastobójczy,test,True
+Butisan 500 SC,Chwastobójczy,test,True
+Butisan Avant,Chwastobójczy,test,True
+Butisan Duo 400 EC,Chwastobójczy,dev,True
+Butisan Mix,Chwastobójczy,test,True
+Butisan Mono,Chwastobójczy,test,True
+Butisan Pro,Chwastobójczy,test,True
+Butisan S,Chwastobójczy,test,True
+Butisan Star 416 SC,Chwastobójczy,test,True
+Butisan Star Max 500 SE,Chwastobójczy,dev,True
+Butisan Top,Chwastobójczy,test,True
+Butoxone M 400 SL,Chwastobójczy,test,True
+Buzz Ultra DF,Fungicyd,test,True
+CCC 720 SL,Regulator wzrostu,test,True
+CCC 750,Regulator wzrostu,test,True
+COMPO 3w1 Nawóz do trawników z odchwaszczaczem,Chwastobójczy,test,True
+COMPO Herbistop,Chwastobójczy,test,True
+COMPO Herbistop Spray,Chwastobójczy,test,True
+Cabramatta 100 EC,Chwastobójczy,dev,False
+Cactai,Fungicyd,test,False
+Cadou,Chwastobójczy,test,False
+"Caffaro Micro 37,5 WG","Bakteriocyd, Fungicyd",test,False
+Calaris 400 SC,Chwastobójczy,test,True
+Caldera 700 WG,Fungicyd,test,True
+Calibre SX 50 SG,Chwastobójczy,dev,True
+Callido,Chwastobójczy,test,False
+Callisto 100 SC,Chwastobójczy,dev,True
+Callisto 75 SC,Chwastobójczy,test,False
+Callisto Fit,Chwastobójczy,test,False
+Callisto Plus,Chwastobójczy,dev,False
+Calma 175 EC,Regulator wzrostu,test,True
+Camaro 306 SE,Chwastobójczy,test,True
+Cambio,Fungicyd,test,True
+Camelot,Chwastobójczy,dev,False
+Camwin 120 EC,Chwastobójczy,test,False
+Candela Energy,Chwastobójczy,test,False
+Canopy,Regulator wzrostu,test,True
+Cantus,Fungicyd,test,True
+Capartis,Fungicyd,test,True
+Capetus 250 EW,Fungicyd,test,True
+Capetus Extra 250 EC,Fungicyd,test,True
+Capreno 547 SC,Chwastobójczy,test,True
+Captan 80 WDG,Fungicyd,test,True
+Caramba 60,Fungicyd,dev,True
+Caravel 60 OD,Chwastobójczy,test,False
+Carcamo 240 EC,Fungicyd,test,True
+Cardinal,Chwastobójczy,test,False
+Carial Flex,Fungicyd,test,True
+Carial Star 500 SC,Fungicyd,dev,True
+Carnadine 200 SL,Insektycyd,test,False
+Carpovirusine Max,Insektycyd,test,False
+Carpovirusine Super SC,Insektycyd,test,True
+Carpovirusine Ultra,Insektycyd,test,False
+Carthago SC,Chwastobójczy,test,True
+Carvety,Fungicyd,test,True
+Caryx 240 SL,Fungicyd,test,True
+Casino Royale,Fungicyd,test,False
+Casper 55 WG,Chwastobójczy,dev,True
+Catane 800 EC,Insektycyd,dev,True
+Catanga 200 SC,Insektycyd,test,False
+Cayenne HL 480 SL,Chwastobójczy,test,False
+Cayman Pro 440 SC,Chwastobójczy,test,True
+Cayunis,Fungicyd,test,True
+Cecester 720 SL,Regulator wzrostu,test,True
+Celest 025 FS,Fungicyd,test,True
+Celest Extra 050 FS,Fungicyd,test,True
+Celest Power,Fungicyd,test,True
+Celest Trio 060 FS,Fungicyd,test,True
+Celsivo 750 EC,Fungicyd,test,True
+Centaur 306 SE,Chwastobójczy,dev,False
+Centurion Plus 120 EC,Chwastobójczy,test,True
+Ceratavo Plus,Fungicyd,test,False
+Cerenet,Chwastobójczy,test,False
+Cerone 480 SL,Regulator wzrostu,test,True
+Ceroval,Fungicyd,dev,True
+Cervacol Extra PA,Repelent,test,False
+Cetnik 500 SC,Chwastobójczy,test,True
+Cevino 500 SC,Chwastobójczy,test,True
+"Cevino Trio 599,5 SC",Chwastobójczy,test,False
+Cezaro 574 SC,Chwastobójczy,test,False
+Chaco,Chwastobójczy,test,True
+Chamane 250 SC,Fungicyd,test,True
+Champion 50 WG,Fungicyd,test,True
+Chandor,Chwastobójczy,test,True
+Chanon 600,Chwastobójczy,test,True
+Chenkar 750 WG,Chwastobójczy,test,True
+Chikara 25 WG,Chwastobójczy,test,False
+Chlomaz-Life,Chwastobójczy,test,False
+Chlomazon 360 CS,Chwastobójczy,test,True
+Chlomazon 480 EC,Chwastobójczy,test,True
+Chorus 50 WG,Fungicyd,test,True
+Chorus Next,Fungicyd,test,False
+Chorus Next Bis,Fungicyd,test,False
+Chrome 400 SC,Chwastobójczy,test,False
+Chrysal BVB,Regulator wzrostu,test,True
+Chryzotek beige 0.4%,Regulator wzrostu,test,True
+"Chryzotop Green 0,25%",Regulator wzrostu,test,True
+ChwasTech Turbo 340 SL,Chwastobójczy,test,True
+Chwastox 500 SL,Chwastobójczy,test,True
+Chwastox 750 SL,Chwastobójczy,test,True
+Chwastox AS 600 EC,Chwastobójczy,test,True
+Chwastox Complex 260 EW,Chwastobójczy,dev,True
+Chwastox D 179 SL,Chwastobójczy,test,True
+Chwastox Extra 300 SL,Chwastobójczy,test,True
+Chwastox Moc 60 SG,Chwastobójczy,test,True
+Chwastox Nowy Trio 390 SL,Chwastobójczy,test,True
+Chwastox Professional 750 SL,Chwastobójczy,test,True
+Chwastox Turbo 340 SL,Chwastobójczy,test,True
+Chwastox Uniwersalny 60 SG,Chwastobójczy,test,True
+Ciaz,Fungicyd,test,False
+Circuit CS Sync Tec,Chwastobójczy,test,True
+Citropest,"Akarycyd, Fungicyd, Insektycyd",test,False
+Clap,Chwastobójczy,test,True
+Clap Forte,Chwastobójczy,test,True
+Clara,Regulator wzrostu,dev,False
+Claro 375 SC,Fungicyd,test,False
+Clartex Neo 04 RB,Moluskocyd,test,True
+Clayton Augusta 250 SC,Fungicyd,test,True
+Clayton Dome 500 SC,Chwastobójczy,test,True
+Clayton El Nino,Chwastobójczy,test,True
+Clayton Flurry,Chwastobójczy,test,False
+Clayton Heed 800 EC,Chwastobójczy,test,False
+Clayton Navaro 250 EC,Fungicyd,dev,True
+Clayton Neutron 700 SC,Chwastobójczy,test,True
+Clayton Tebucon 250 EW,Fungicyd,dev,True
+Clayton Tote 250 EC,Fungicyd,test,True
+Clematis 480 EC,Chwastobójczy,dev,True
+Clentiga,Chwastobójczy,test,True
+"Cleravis 492,5 SC",Chwastobójczy,test,True
+Cleravo 285 SC,Chwastobójczy,dev,True
+Cleravo Flex,Chwastobójczy,dev,True
+Cleversa 285 SC,Chwastobójczy,test,True
+Click Premium,Chwastobójczy,test,False
+Climax Extra 6 OD,Chwastobójczy,test,True
+Climb,Chwastobójczy,dev,True
+Cliophar Super,Chwastobójczy,test,False
+Cloe 300 SL,Chwastobójczy,test,False
+Clomate 360 CS,Chwastobójczy,dev,True
+Clomate 480 EC,Chwastobójczy,dev,False
+Clornson,Fungicyd,test,True
+Closer,Insektycyd,test,True
+Clyde FX,Chwastobójczy,test,False
+Coalicion 750 WG,Chwastobójczy,test,False
+Cobalt,Fungicyd,test,True
+Cobber 100 SC,Chwastobójczy,test,False
+Cobranza,Fungicyd,test,False
+Cofeno,Chwastobójczy,test,False
+"Columbo 0,8 MG",Insektycyd,test,True
+Colverado 240 EC,Fungicyd,dev,True
+Colzamid,Chwastobójczy,test,True
+Colzor Sync Tec,Chwastobójczy,test,True
+Colzor Trio 405 EC,Chwastobójczy,test,True
+Colzor Uno,Chwastobójczy,dev,True
+Coma Max 20 WG,Chwastobójczy,test,False
+Comandor 480 EC,Chwastobójczy,test,True
+Combo 500 SC,Chwastobójczy,dev,False
+Comet 200 EC,Fungicyd,test,True
+Command 360 CS,Chwastobójczy,test,True
+Command 480 EC,Chwastobójczy,test,True
+Comodo 480 EC,Chwastobójczy,test,True
+Compo Bio Granulat na ślimaki,Moluskocyd,dev,True
+Compola,Chwastobójczy,test,False
+ConShape,Regulator wzrostu,test,True
+Conatra 60 EC,Fungicyd,dev,True
+Conaxis,Chwastobójczy,test,False
+Concert SX 44 SG,Chwastobójczy,test,True
+Conclude AZT 250 SC,Fungicyd,test,True
+Conclude SC,Fungicyd,test,True
+Configure,Regulator wzrostu,test,True
+Confirm,Insektycyd,test,False
+Congo 300 EC,Fungicyd,dev,False
+Conserve,Insektycyd,test,True
+Consul 250 EC,Regulator wzrostu,test,True
+Contor 25 WG,Chwastobójczy,test,True
+Controlla 450,Fungicyd,test,True
+Conviso One,Chwastobójczy,dev,False
+Copforce Extra,Fungicyd,test,True
+Coragen 200 SC,Insektycyd,test,True
+Corello,Chwastobójczy,test,True
+Corey,Chwastobójczy,test,False
+Corida,Chwastobójczy,test,False
+Corinth 240 EC,Fungicyd,test,True
+Cornao 500 SC,Chwastobójczy,dev,False
+Cornix 500 SC,Chwastobójczy,test,False
+Corprima 200 SC,Insektycyd,test,False
+Corrib 250,Fungicyd,test,False
+Cort 80 WDG,Fungicyd,test,False
+Cortina,Fungicyd,test,False
+Corto,Regulator wzrostu,dev,True
+"Corum 502,4 SL",Chwastobójczy,dev,False
+Corzal,Chwastobójczy,test,True
+Cosavet DF,Fungicyd,dev,True
+Cosayr 200 SC,Insektycyd,test,False
+Cothket 306 SE,Chwastobójczy,test,False
+Coulomb 250 SC,Fungicyd,test,False
+Coupon 480 SL,Regulator wzrostu,test,True
+Crab 200 SL,Insektycyd,test,False
+Crocodil Gold R,Fungicyd,test,False
+Cros 250 EC,Fungicyd,test,True
+Croupier OD,Chwastobójczy,dev,True
+Crown,Akarycyd,dev,False
+Crown MH,Regulator wzrostu,dev,False
+Crozier,Chwastobójczy,test,False
+Cuadro NT 250 EC,Regulator wzrostu,test,True
+Cumbiaza,Fungicyd,dev,False
+Cupman,Fungicyd,test,True
+Cupra 306 SE,Chwastobójczy,test,False
+Cuprablau Z 35 WP,Fungicyd,test,True
+Cupralux Disperss,Fungicyd,test,False
+Cuprofix,Fungicyd,test,False
+Cuprofix C,Fungicyd,dev,False
+"Cuproflow 377,5 SC",Fungicyd,test,True
+Cuproxat 345 SC,Fungicyd,test,True
+Cuprozin Progress,"Bakteriocyd, Fungicyd",test,True
+Curatio,Fungicyd,test,False
+Currando,Fungicyd,test,False
+Current,Chwastobójczy,test,False
+Curzate 60 WG,Fungicyd,dev,True
+Custodia 320 SC,Fungicyd,test,True
+Cuter,Chwastobójczy,test,True
+Cycocel 750 SL,Regulator wzrostu,test,True
+Cyflamid 50 EW,Fungicyd,test,True
+Cymbal Flow,Fungicyd,test,True
+Cymofil,Fungicyd,test,False
+Cyperkill Max 500 EC,Insektycyd,test,True
+Cypro-Fludio-Life,Fungicyd,test,False
+Cypros,Fungicyd,test,False
+Cystar,Regulator wzrostu,test,False
+Cythrin 500 EC,Insektycyd,test,True
+Dafne 250 EC,Fungicyd,test,True
+Dagda 250,Fungicyd,test,False
+Dagonis,Fungicyd,test,True
+Daichi 040 SC,Chwastobójczy,test,True
+Daichi Extra 6 OD,Chwastobójczy,test,True
+Dakar,Fungicyd,test,False
+Dalimo,Fungicyd,test,True
+Dallas 700 SC,Chwastobójczy,dev,False
+Daltrice,Chwastobójczy,test,False
+Daman,Chwastobójczy,dev,True
+Danae 70 WG,Fungicyd,test,False
+Daneel,Fungicyd,test,True
+Daneva 100 SC,Chwastobójczy,test,False
+Danubis 500 SC,Chwastobójczy,test,False
+Darby 600 SL,Chwastobójczy,test,True
+Darcos 250 EW,Fungicyd,test,True
+Darium,Chwastobójczy,test,True
+Dauphin 45 WG,Fungicyd,test,True
+Daxur,Fungicyd,test,False
+Daxxos,Moluskocyd,test,False
+Dazide Enhance 85 SG,Regulator wzrostu,test,True
+DeLux 050 CS,Insektycyd,test,True
+Decathlon,Chwastobójczy,test,False
+Deccopyr-Pot,Fungicyd,test,True
+Decide,Insektycyd,test,False
+Decis Expert 100 EC,Insektycyd,test,True
+Decis Mega 50 EW,Insektycyd,dev,True
+Decis Ogród 015 EW,Insektycyd,test,True
+Decis Trap Cerasi,"Atraktant, Insektycyd",test,False
+Decis Trap Droso,"Atraktant, Insektycyd",test,False
+Degesch Plates/ Degesch Strips,"Akarycyd, Insektycyd",test,False
+"Deka 2,5 EC",Insektycyd,test,True
+DelCaps 050 CS,Insektycyd,test,True
+DelTop 050 CS,Insektycyd,test,True
+Delan 700 WG,Fungicyd,test,True
+Delan Pro,Fungicyd,test,True
+Delaro 325 SC,Fungicyd,test,True
+Delaro Forte,Fungicyd,test,False
+Delfin WG,Insektycyd,dev,True
+Delicia Gastoxin,Insektycyd,test,True
+Delmetros 100 SC,Insektycyd,test,True
+Delta Forte,Insektycyd,dev,False
+Delta-Glob 25 EC,Insektycyd,test,True
+Deltakill,Insektycyd,dev,True
+Deltam,Insektycyd,test,True
+Deltam AL,Insektycyd,test,True
+Deltam Duo Natura,Insektycyd,test,False
+Deltam System,Insektycyd,test,False
+Deltaro,Insektycyd,test,True
+Demetrina 25 EC,Insektycyd,test,True
+Demetris 100 EC,Chwastobójczy,test,True
+Denar 340 WG,Chwastobójczy,test,True
+Denver 240 EC,Fungicyd,test,True
+"Desha 2,5 EC",Insektycyd,dev,True
+Desimo Natura,Moluskocyd,dev,False
+Desperado 500 SC,Chwastobójczy,test,True
+Devoid 700 SC,Chwastobójczy,test,True
+Devrinol 450 SC,Chwastobójczy,test,True
+DiPel DF,Insektycyd,dev,True
+Diablo 306 SE,Chwastobójczy,dev,True
+Diabolo 100 SL,Fungicyd,dev,True
+Diana 500 SC,Fungicyd,dev,True
+Diastar Maxi,Insektycyd,test,False
+Dicarzol 10 SP,Insektycyd,dev,True
+Dicarzol 50 SP,Insektycyd,test,True
+Dicash,Chwastobójczy,test,True
+Dicoherb 750 SL,Chwastobójczy,test,True
+Dicoherb Turbo 750 SL,Chwastobójczy,dev,True
+Dicolen 200 EC,Chwastobójczy,dev,True
+Dicopur 600 SL,Chwastobójczy,test,True
+Dicopur Top 464 SL,Chwastobójczy,test,True
+Dicotex 202 SL,Chwastobójczy,test,True
+Dictando 700 WG,Fungicyd,test,True
+Dictum,Fungicyd,dev,True
+DicuRex Flo 500 SC,Chwastobójczy,test,True
+Difaz,Fungicyd,test,False
+Difcor 250 EC,Fungicyd,test,True
+Dife-Life,Fungicyd,test,False
+Difend 30 FS,Fungicyd,test,True
+Difend Extra FS,Fungicyd,test,True
+Difend FS,Fungicyd,test,True
+Difenofin,Fungicyd,dev,True
+Difestar,Fungicyd,test,False
+Diflanil 500 SC,Chwastobójczy,test,True
+Diflato 500 SC,Chwastobójczy,dev,True
+Difletox 500 SC,Chwastobójczy,test,False
+Diflotex 500 SC,Chwastobójczy,test,True
+Diflud 050 FS,Fungicyd,dev,True
+Difo 250 EC,Fungicyd,test,True
+Difol 410 SC,Fungicyd,dev,True
+Difosis,Fungicyd,dev,False
+Digator 100 EC,Chwastobójczy,test,True
+Dikambin 480 SL,Chwastobójczy,test,False
+Dina 500 SC,Chwastobójczy,test,True
+Diogenes 500 SC,Chwastobójczy,test,False
+Dionizos 700 WG,Fungicyd,test,True
+Diopyr,Fungicyd,test,True
+Diplomat 480 SC,Chwastobójczy,test,True
+Dirabel,Regulator wzrostu,dev,True
+Diramid,Regulator wzrostu,dev,True
+Director,Chwastobójczy,test,False
+Discus 500 WG,Fungicyd,test,True
+Disfera 090 EC,Fungicyd,dev,False
+Dissko 250 EC,Fungicyd,test,True
+Dithiafin,Fungicyd,test,False
+Ditianex 70 WG,Fungicyd,test,False
+Ditto 250 EC,Fungicyd,test,True
+Diva 600 EC,Chwastobójczy,test,True
+Diva Extra,Chwastobójczy,test,True
+Divality,Fungicyd,test,True
+Divapan,Fungicyd,test,False
+Divexo,Fungicyd,test,False
+Dividend Xtra 030 FS,Fungicyd,test,True
+Divot 250 EC,Fungicyd,test,True
+Djembe 274 EC,Fungicyd,test,True
+Dobalta,Chwastobójczy,test,False
+Dobromir 250 SC,Fungicyd,test,True
+Dobromir Prime,Fungicyd,test,False
+Dobromir Super 250 SC,Fungicyd,test,True
+Dobromir Top 250 SC,Fungicyd,test,True
+Dodifun SC,Fungicyd,test,True
+Doff Mocny Środek Zwalczający Ślimaki,Moluskocyd,test,False
+Doff Środek Zwalczający Ślimaki,Moluskocyd,test,False
+Dolero,Chwastobójczy,test,True
+Domark 100 EC,Fungicyd,test,True
+Dominator Clean 360 SL,Chwastobójczy,dev,True
+Dominator HL 480 SL,Chwastobójczy,test,False
+Domino 700 SC,Chwastobójczy,test,True
+Domnic 250 EW,Fungicyd,test,True
+Doradus,Insektycyd,test,False
+Doraltes 100 FS,Fungicyd,dev,False
+Douxx,Moluskocyd,dev,False
+Dovvo 375 SC,"Fungicyd, Regulator wzrostu",test,True
+Draco 50 SG,Chwastobójczy,test,True
+Dragon NT 450 WG,Chwastobójczy,test,True
+Dragster,Chwastobójczy,test,False
+Driver,Fungicyd,test,True
+Drum 45 WG,Fungicyd,dev,True
+Drum Flow,Fungicyd,test,True
+Dual Next,Chwastobójczy,test,False
+Ducel,Chwastobójczy,dev,True
+Dukes,Fungicyd,test,False
+Dunavium,Chwastobójczy,test,False
+Dungeon Max,Insektycyd,test,False
+Duozym,Chwastobójczy,test,False
+Duram 375 SC,"Fungicyd, Regulator wzrostu",test,False
+Durango 375 SC,"Fungicyd, Regulator wzrostu",dev,True
+Dyllis,Fungicyd,test,False
+Dynamo,Fungicyd,test,True
+Dynergy,Fungicyd,test,False
+Dyno 2.5 EC,Insektycyd,test,True
+ERA,Fungicyd,test,True
+Ecana Plus,Fungicyd,test,False
+Ecodian CP VP,Atraktant,test,False
+Ecolia,Fungicyd,test,False
+Edaptis,Chwastobójczy,test,False
+Edegal Plus,Fungicyd,dev,True
+Edution,Fungicyd,test,True
+Efector 360 CS,Chwastobójczy,dev,True
+Efector Pro 480 EC,Chwastobójczy,test,True
+Effect 24 H 680 EC,Chwastobójczy,test,True
+Effendi 500 SC,Chwastobójczy,test,True
+Efficient 125 ME,Fungicyd,test,True
+Efilor 193 SC,Fungicyd,dev,True
+Efuzin 544 SC,Fungicyd,test,True
+Egzecutor 25 SG,Chwastobójczy,test,True
+El Camino 30 SL,Chwastobójczy,test,False
+El Cappo 80 WG,Fungicyd,test,True
+Elanvy,Fungicyd,test,False
+Elanza,Fungicyd,test,True
+Elara 600 EC,Chwastobójczy,dev,True
+Elatus Era,Fungicyd,test,True
+Elatus Plus,Fungicyd,test,True
+Electis CX,Fungicyd,dev,False
+Electis K-Plus,Fungicyd,test,False
+Eledura,Chwastobójczy,test,False
+Elegant 05 EC,Chwastobójczy,test,True
+Elema 500 SC,Fungicyd,dev,True
+Elipris,Chwastobójczy,test,False
+Elipris Pro,Chwastobójczy,test,False
+Elithena,Fungicyd,test,False
+Ellina 340 WG,Chwastobójczy,dev,True
+Elstrobin 250 SC,Fungicyd,test,True
+Elumis 105 OD,Chwastobójczy,test,True
+Elvistar 250 SC,Fungicyd,test,True
+Elviz 100 SC,Chwastobójczy,test,False
+Emaxis,"Fungicyd, Regulator wzrostu",test,False
+Emcee,Chwastobójczy,test,True
+Emdee,Chwastobójczy,test,True
+Eminent 125 ME,Fungicyd,test,True
+Emot,Fungicyd,dev,True
+Empartis,Fungicyd,test,True
+Emponor,Fungicyd,test,True
+Enervin,Fungicyd,test,True
+Enervin Pro,Fungicyd,dev,False
+Entargo,Fungicyd,test,True
+Ephon Top 660 SL,Regulator wzrostu,test,True
+Epsom,Repelent,test,False
+Eradicoat Max,Insektycyd,dev,True
+Erasmus 250 EW,Fungicyd,test,True
+Ercole,Insektycyd,dev,False
+Ergon 750 WG,Chwastobójczy,test,True
+Errani 040 OD,Chwastobójczy,test,True
+Erune,Fungicyd,test,False
+Esorio 150 EC,Chwastobójczy,dev,True
+Especially,Insektycyd,dev,False
+Essenciel,"Akarycyd, Fungicyd, Insektycyd",test,False
+Esteron 600 EC,Chwastobójczy,test,True
+EtaDim,Chwastobójczy,test,False
+Etamor 500 SC,Chwastobójczy,test,False
+Etesian,Chwastobójczy,test,False
+Ethaprim 500 SC,Chwastobójczy,test,False
+Etheguard,Regulator wzrostu,dev,True
+Ethofol SC,Chwastobójczy,test,True
+Ethosat 500 SC,Chwastobójczy,test,False
+Ethrel 480 SL,Regulator wzrostu,test,True
+Etiuda 250 EC,Fungicyd,test,False
+Etonal 500 SC,Chwastobójczy,test,False
+Euskatel 250 EC,Fungicyd,test,False
+Evagio Forte,Fungicyd,dev,False
+Evea 360 CS,Chwastobójczy,dev,True
+Evecafor 120 EC,Chwastobójczy,test,False
+Everest,Regulator wzrostu,test,True
+Evito T,Fungicyd,test,True
+Evolution,Chwastobójczy,test,False
+Evritell 162 OD,Chwastobójczy,test,False
+Evure 240 EW,Insektycyd,test,True
+Exactris,Fungicyd,test,True
+Exanimo 750 WG,Chwastobójczy,test,False
+Excelsio,Fungicyd,test,False
+Exilis 020 SL,Regulator wzrostu,dev,True
+Exirel 100 SE,Insektycyd,test,True
+Exovira 500 SC,Chwastobójczy,test,False
+Expert 600 SC,Chwastobójczy,test,True
+Explain Pro,Fungicyd,test,False
+Express SX 50 SG,Chwastobójczy,test,False
+Faban 500 SC,Fungicyd,test,True
+Faktor,Chwastobójczy,test,False
+Falanga 250 EC,Fungicyd,test,True
+Falcetto Turbo,Chwastobójczy,test,False
+Falgro Tablet,Regulator wzrostu,test,True
+Fandango 200 EC,Fungicyd,test,True
+Fantasia 800 EC,Chwastobójczy,test,True
+Fantom 069 EW,Chwastobójczy,test,True
+Farmeno,Fungicyd,test,False
+Fashion,Chwastobójczy,test,False
+Faworyt 300 SL,Chwastobójczy,test,False
+Fazor 80 SG,Regulator wzrostu,test,True
+Fazor Flo,Regulator wzrostu,dev,False
+Felyco,Fungicyd,dev,True
+Fence 480 SC,Chwastobójczy,test,True
+Fendra 306 SE,Chwastobójczy,test,True
+Fenfludi 500 WG,Chwastobójczy,test,True
+Fengress,Insektycyd,test,False
+Feniks 069 EW,Chwastobójczy,test,True
+Fenoksaprop 069 EW,Chwastobójczy,test,True
+Fenova Super 069 EW,Chwastobójczy,test,False
+Fenoxinn 110 EC,Chwastobójczy,test,True
+Fenoxinn Max 110 EC,Chwastobójczy,test,False
+Fenoxinn Twist 069 EW,Chwastobójczy,test,False
+Fensar,Chwastobójczy,test,False
+Fenuxar 69 EW,Chwastobójczy,test,True
+Fermata 250 EC,Fungicyd,test,False
+Fernando Forte 300 EC,Chwastobójczy,test,True
+Ferramol GR,Moluskocyd,test,True
+Ferramol Granulat Ślimakobójczy,Moluskocyd,test,False
+Ferrex,Moluskocyd,test,False
+Ferrex GR na ślimaki,Moluskocyd,test,False
+Ferrocious,Moluskocyd,test,False
+Ferten 250 EC,Fungicyd,test,True
+FiTTER,"Akarycyd, Insektycyd",test,True
+Fidantra,Chwastobójczy,dev,False
+Fidavio,Fungicyd,test,False
+Fidox 800 EC,Chwastobójczy,dev,True
+Fidox XL,Chwastobójczy,test,False
+Fielder 5 EC,Insektycyd,dev,False
+Finalsan,Chwastobójczy,test,True
+Finalsan RTU,Chwastobójczy,test,True
+Finalsan środek do odchwaszczania SPEED RTU,Chwastobójczy,test,False
+Finalsan środek do odchwaszczania SPEED koncentrat,Chwastobójczy,test,False
+Finex 700 SC,Chwastobójczy,test,True
+Finish SX 40 SG,Chwastobójczy,test,True
+Finoro,Fungicyd,test,False
+Finy 200 WG,Chwastobójczy,test,True
+Fitofop,Chwastobójczy,test,False
+Fixor 100 SL,Regulator wzrostu,test,True
+Flame 500 SG,Chwastobójczy,test,False
+Flame Duo 354 SG,Chwastobójczy,test,True
+Flash 500 SC,Chwastobójczy,test,True
+Flenid,Chwastobójczy,test,False
+Flexa,Regulator wzrostu,dev,True
+Flexity,Fungicyd,test,True
+Flint 50 WG,Fungicyd,test,False
+Flocorn 103 SC,Chwastobójczy,test,False
+Flod 306 SE,Chwastobójczy,test,True
+Floniki,Insektycyd,test,False
+Floramite 240 SC,Akarycyd,test,True
+Floras 50 SC,Chwastobójczy,test,False
+FlorasuGuard,Chwastobójczy,test,True
+Florbac,Insektycyd,test,True
+Florgib Tabletki,Regulator wzrostu,dev,True
+Florian 250 SC,Fungicyd,test,True
+Florian Plus 250 SC,Fungicyd,test,False
+Floris AE,Insektycyd,test,True
+Florisel 80 WG,Chwastobójczy,test,False
+Flority 80 WG,Chwastobójczy,test,False
+Floryda 300 EC,Fungicyd,test,False
+Flosul,Fungicyd,dev,True
+Flotyn 114 OD,Chwastobójczy,dev,True
+Fluarto 50 FS,Fungicyd,test,True
+Fluazinova,Fungicyd,test,True
+Fludio Żel 025 FS,Fungicyd,test,False
+Fluent 500 SC,Chwastobójczy,test,True
+Fluorion 200 EC,Chwastobójczy,test,False
+Fluroherb 200 EC,Chwastobójczy,test,True
+Flurostar 200 EC,Chwastobójczy,test,True
+Flurostar Forte,Chwastobójczy,test,False
+Flurostar Super SE,Chwastobójczy,test,True
+Fluroxane 200 EC,Chwastobójczy,test,True
+Flutax 150 EC,Chwastobójczy,dev,True
+Flutik 050 FS,Fungicyd,dev,True
+Fluto 500 SC,Chwastobójczy,dev,True
+Flutrix 050 FS,Fungicyd,test,True
+Fluva 480 SC,Chwastobójczy,dev,False
+Fluxyr 200 EC,Chwastobójczy,test,True
+Fluxyr Pro,Chwastobójczy,test,True
+Flyer,Chwastobójczy,test,True
+Flyflo 500 SC,Chwastobójczy,dev,True
+Focus Ultra 100 EC,Chwastobójczy,test,True
+Focus na Ślimaki,Moluskocyd,test,False
+Folicur,Fungicyd,test,False
+Folpan 80 WG,Fungicyd,test,True
+Folpetis 500 SC,Fungicyd,test,False
+Fopaz,Fungicyd,dev,True
+Forapro,Fungicyd,test,False
+Foray 76 B,Insektycyd,test,False
+Force 20 CS,Insektycyd,test,True
+Fordeh 375 SC,"Fungicyd, Regulator wzrostu",test,True
+Foresight,Fungicyd,test,False
+Forizan,Chwastobójczy,dev,True
+Format 720 SL,Regulator wzrostu,test,False
+Formule 1,Chwastobójczy,dev,False
+Fornet 040 SC,Chwastobójczy,test,True
+Fornet Extra 6 OD,Chwastobójczy,test,True
+Fortenza 600 FS,Insektycyd,test,False
+Fortune,Chwastobójczy,test,True
+Fosika,Fungicyd,test,False
+Fox 480 SC,Chwastobójczy,dev,True
+Foxtrot 069 EW,Chwastobójczy,test,True
+Fragma Delta 550 SC,Chwastobójczy,test,False
+Fragma Max 80 WG,Chwastobójczy,test,False
+Framen 75 SG,Chwastobójczy,dev,True
+Fraxial 50 EC,Chwastobójczy,test,True
+Frequent,Chwastobójczy,test,True
+Fresco 400 SC,Chwastobójczy,test,True
+Freshline Agro,"Akarycyd, Insektycyd",test,False
+Freshline Fruteen 4%,Regulator wzrostu,test,True
+Frooti,Regulator wzrostu,test,True
+Fruit Auxin 30 SL,Regulator wzrostu,test,True
+"FruitSmart 3,3 VP",Regulator wzrostu,test,True
+Fuego 500 SC,Chwastobójczy,test,True
+Fulcorn 50 SG,Chwastobójczy,test,True
+Fulcorn Extra 040 OD,Chwastobójczy,dev,False
+Funaben 018 PA,Fungicyd,dev,False
+Funaben 018 PA - Hobby,Fungicyd,dev,False
+Fundamentum 700 WG,Chwastobójczy,test,True
+Fundand 450 SC,Fungicyd,dev,True
+Fungazil 100 SL,Fungicyd,test,False
+Fungimat Koncentrat,Fungicyd,test,True
+Fungisei,Fungicyd,test,False
+Fungistar,Fungicyd,test,True
+Funguran Pro,Fungicyd,test,True
+Furion 100 OD,Chwastobójczy,test,True
+Furtado 250 EW,Fungicyd,test,True
+FusaStar,Fungicyd,test,False
+Fusilade Forte 150 EC,Chwastobójczy,test,True
+Futureco NoFly WP,Insektycyd,dev,True
+Fysium,Regulator wzrostu,dev,False
+Fytosave SL,Stymulator odporności,dev,True
+GF-2573,Chwastobójczy,test,True
+Gabor 250 EC,Fungicyd,test,True
+Gachinko,Fungicyd,test,True
+Galaper 200 EC,Chwastobójczy,test,True
+Galar 050 SC,Chwastobójczy,test,False
+Galarane 200 EC,Chwastobójczy,dev,True
+Galaxo 150 WG,Chwastobójczy,test,True
+Galera 334 SL,Chwastobójczy,dev,True
+Galileo,Fungicyd,test,True
+Galioma 350 SE,Fungicyd,test,True
+Galioma X 70 WG,Fungicyd,test,False
+Galistop 200 EC,Chwastobójczy,test,True
+Gallup 360-K,Chwastobójczy,test,True
+Gallup Premium 360,Chwastobójczy,test,False
+Gallup Premium 360K,Chwastobójczy,test,False
+Gallup Special 360,Chwastobójczy,test,False
+Gallup Special 360K,Chwastobójczy,test,False
+Gallup Super 360K,Chwastobójczy,test,False
+Gallup TF 360,Chwastobójczy,test,False
+Galmet 20 SG,Chwastobójczy,test,True
+Gamelan 100 FS,Fungicyd,test,False
+Ganifen,Fungicyd,dev,False
+Gavial 375 SC,Fungicyd,test,False
+Generał 300 EC,Fungicyd,test,False
+Genkotsu,Fungicyd,test,True
+Geoxe 50 WG,Fungicyd,test,True
+Geri 20 SP,Insektycyd,test,False
+GetUP 250 EC,Regulator wzrostu,test,False
+Gibb Plus 11 SL,Regulator wzrostu,test,True
+Gift,Regulator wzrostu,test,True
+Giveh 500 SC,Chwastobójczy,test,False
+Gizmo 060 FS,Fungicyd,dev,True
+Gladius 450 SC,Fungicyd,test,True
+Globaryll 100 SL,Regulator wzrostu,test,True
+Globaztar 250 SC,Fungicyd,test,True
+Globaztar AZT 250 SC,Fungicyd,test,True
+Globdif,Fungicyd,test,False
+Globelambda,Insektycyd,test,True
+Globmet 60 EC,Fungicyd,test,False
+Globus SC,Chwastobójczy,test,True
+Glosset 600 SC,Chwastobójczy,dev,True
+Glosset Ace,Chwastobójczy,dev,False
+Glosset SC,Chwastobójczy,test,True
+Glotron 700 SC,Chwastobójczy,test,True
+Glotron Neo,Chwastobójczy,test,True
+Glyfoflash Super 360 SL,Chwastobójczy,test,False
+Glyphoflash Xtra 450 SL,Chwastobójczy,test,False
+Glyphomax Clean 360 SL,Chwastobójczy,test,True
+Goal 480 SC,Chwastobójczy,test,True
+Gold 450 EC,Chwastobójczy,test,True
+Goldon 75 WG,Fungicyd,test,True
+Golf Extra,Chwastobójczy,test,True
+Goltix Compact 90 WG,Chwastobójczy,test,True
+Goltix Duo 500 SC,Chwastobójczy,test,False
+Goltix Gold 700 SC,Chwastobójczy,dev,True
+Goltix Titan 565 SC,Chwastobójczy,dev,True
+Goltix-S 700 SC,Chwastobójczy,test,True
+Gorzka Kora,Repelent,test,False
+Gostar 75 WG,Fungicyd,test,True
+Graminis 05 EC,Chwastobójczy,test,True
+Grandex Max,Insektycyd,test,False
+Grandex Twin,Insektycyd,dev,False
+Grangello 025 FS,Fungicyd,test,False
+Grano 050 FS,Fungicyd,dev,True
+Granprotec,Insektycyd,dev,True
+Granstar SX 50 SG,Chwastobójczy,test,True
+Granstar Ultra SX 50 SG,Chwastobójczy,test,True
+Graphite,Fungicyd,test,True
+Grasidim,Chwastobójczy,test,False
+Grasser 100 EC,Chwastobójczy,test,True
+Grassrooter,Regulator wzrostu,test,True
+Grastop 150 EC,Chwastobójczy,test,True
+Grecale,Fungicyd,test,False
+Green Doctor OD,Fungicyd,test,False
+Greenfly Gun AE,Insektycyd,dev,True
+Greenlook 250 SC,Fungicyd,test,True
+Grenova,Fungicyd,dev,True
+Greteg,Fungicyd,dev,True
+Grifon SC,"Bakteriocyd, Fungicyd",dev,False
+Grizzly 500 SC,Chwastobójczy,dev,False
+Grodyl 75 WG,Chwastobójczy,test,True
+Gusto 30 GB,Moluskocyd,dev,True
+Hadar 360 CS,Chwastobójczy,test,True
+Hadden 550 WG,Chwastobójczy,test,True
+Hades 250 EW,Fungicyd,test,True
+Hadican,Chwastobójczy,test,True
+Hajduk 250 EW,Fungicyd,test,True
+Hajmon 250 EC,Fungicyd,dev,True
+Haksar +,Chwastobójczy,test,False
+Haksar Top 565 SG,Chwastobójczy,dev,False
+Halny 200 EC,Fungicyd,test,True
+Halvar 250 EC,Fungicyd,dev,False
+Halvetic,Chwastobójczy,test,True
+Hamil 250 EC,Regulator wzrostu,dev,True
+Hapi 250 EC,Chwastobójczy,test,False
+Harviga,Fungicyd,dev,True
+Harvinta Flex,Fungicyd,test,True
+"Hector Max 66,5 WG",Chwastobójczy,test,True
+Heksal 100 WG,Regulator wzrostu,test,False
+Helgran 75 WG,Chwastobójczy,test,False
+Helicovex,Insektycyd,test,False
+Helicur 250 EW,Fungicyd,test,True
+Helion 300 SL,Chwastobójczy,dev,False
+Helm Tribi 75 WG,Chwastobójczy,test,False
+Helm-Flurox 200 EC,Chwastobójczy,test,True
+Helmstar 75 WG,Chwastobójczy,dev,False
+Heltar 250 EC,Regulator wzrostu,test,True
+Heltrin 250 EC,Regulator wzrostu,test,True
+Henik 50 SG,Chwastobójczy,test,True
+Henik Extra 040 OD,Chwastobójczy,dev,True
+Heptal 200 EC,Chwastobójczy,test,True
+Hera 300 EC,Fungicyd,test,False
+Herbiclean Koncentrat,Chwastobójczy,test,False
+Herbiclean Spray,Chwastobójczy,test,False
+Herbiflor 50 SC,Chwastobójczy,test,False
+Herbikill Green,Chwastobójczy,dev,True
+Herbistar 200 EC,Chwastobójczy,test,True
+Herbos 110 EC,Chwastobójczy,test,True
+Herbos Max 110 EC,Chwastobójczy,test,False
+Herbos Twist 069 EW,Chwastobójczy,test,False
+Hercyd 306 SE,Chwastobójczy,dev,True
+Herkules 75 SG,Chwastobójczy,test,False
+Hermen 103 SC,Chwastobójczy,test,False
+Hermes 069 EW,Chwastobójczy,test,True
+Hero 424 EC,Chwastobójczy,dev,False
+Herold 600 SC,Chwastobójczy,test,True
+Heros 450 SC,Fungicyd,test,True
+Herpende 150 WG,Chwastobójczy,test,True
+Herubin 500 SC,Chwastobójczy,test,True
+Hexypyr 200 EC,Chwastobójczy,test,True
+Hierro,Moluskocyd,test,False
+Hifen,Chwastobójczy,test,False
+Highland HL 480 SL,Chwastobójczy,test,False
+Hill-Star,Fungicyd,test,False
+Himalaya 80 SG,Regulator wzrostu,test,True
+Hingios 75 OD,Regulator wzrostu,test,False
+Hinode,Insektycyd,test,True
+Hinoki,Chwastobójczy,test,False
+Hint,Fungicyd,dev,True
+Hiperkan 500 SC,Chwastobójczy,test,True
+Hitro 100 EC,Chwastobójczy,test,False
+Honsiu 50 EW,Fungicyd,dev,False
+Hopper Clean 360 SL,Chwastobójczy,test,True
+Horizon 250 EW,Fungicyd,test,True
+Hudson 200 EC,Chwastobójczy,test,True
+Hukkata 500 SC,Chwastobójczy,test,True
+Hukkata QS 500 SC,Chwastobójczy,test,False
+Hurler 200 EC,Chwastobójczy,test,True
+Huron 574 SC,Chwastobójczy,test,False
+Hutton,Fungicyd,test,True
+Huzar Activ Plus,Chwastobójczy,dev,True
+Huzar Plus,Chwastobójczy,test,False
+Huzar Star,Chwastobójczy,test,True
+Hycop,Fungicyd,test,False
+ILA 250 EC,Fungicyd,test,True
+Idrox 25 WG,Fungicyd,test,False
+Iguana,Chwastobójczy,test,True
+Ikaherb 040 OD,Chwastobójczy,test,True
+Ikanos 040 OD,Chwastobójczy,test,True
+Ikar,Chwastobójczy,test,False
+Imatra,Fungicyd,dev,False
+Imbrex XE,Fungicyd,dev,True
+Imox 45 WG,Fungicyd,test,False
+Impesco 416 SC,Chwastobójczy,test,True
+Impreza 040 OD,Chwastobójczy,test,True
+Improvit,Regulator wzrostu,test,False
+Imprus,Insektycyd,test,False
+Inazuma 130 WG,Insektycyd,test,True
+Incelo,Chwastobójczy,dev,True
+Inconiq,Fungicyd,test,False
+Inecor 200 SC,Insektycyd,test,False
+"Infinito 687,5 SC",Fungicyd,dev,True
+Inigo 500 SC,Chwastobójczy,test,True
+Inker 500 SC,Chwastobójczy,test,True
+Innovate 240 SC,Chwastobójczy,test,True
+Innox,Fungicyd,test,False
+Innzar 500 SC,Fungicyd,test,True
+Inovis Flex,Fungicyd,dev,True
+Inovor Uno,Fungicyd,test,True
+Inpower 130 WG,Insektycyd,test,True
+Input 460 EC,Fungicyd,test,True
+Input Triple,Fungicyd,test,True
+Insecol Sprint RTU,Insektycyd,test,False
+Insectystop,Insektycyd,test,False
+Insignia,Fungicyd,test,False
+Integral Pro,Fungicyd,test,True
+Interest,Fungicyd,test,True
+Intervio 750 EC,Fungicyd,test,False
+Intuity 250 SC,Fungicyd,test,True
+Intuity Plus,Fungicyd,test,False
+Inventor 500 SC,Chwastobójczy,test,True
+Investo 100 EC,Chwastobójczy,test,True
+Invister 300 SL,Regulator wzrostu,test,True
+Ipanema 040 OD,Chwastobójczy,dev,True
+Irazu 100 SE,Insektycyd,test,False
+Iridion 500 SC,Chwastobójczy,dev,True
+Ironclad,Moluskocyd,test,True
+Ironmax Pro,Moluskocyd,test,True
+Iroxx,Moluskocyd,test,False
+Iryd,Fungicyd,test,False
+Iseran,Chwastobójczy,test,True
+Isomate CLS,Atraktant,test,True
+Isomate CTT,Atraktant,dev,True
+Isonet Z,Atraktant,test,True
+Itaple 306 SE,Chwastobójczy,test,False
+Itcan SL 270,Regulator wzrostu,test,False
+Jade,Fungicyd,test,True
+Jadex-O-720 SL,Regulator wzrostu,test,True
+Jamur 100 WG,Regulator wzrostu,dev,False
+Janero 480 SL,Chwastobójczy,test,False
+Jenot 100 EC,Chwastobójczy,test,True
+Jenot Twist 050 EC,Chwastobójczy,test,False
+Jockey 387 OD,Chwastobójczy,test,False
+Jotamun 650 WG,Chwastobójczy,test,False
+Joust 250 EC,Fungicyd,test,False
+Joust Pro 300 SC,Fungicyd,test,False
+Joystick,Chwastobójczy,test,False
+Judo 050 CS,Insektycyd,test,True
+Judym 300 EC,Fungicyd,test,True
+Jugo 250 EC,Regulator wzrostu,test,True
+Julietta,Fungicyd,test,True
+Julius 424 EC,Chwastobójczy,test,True
+Juniper Max 240 EC,Chwastobójczy,test,False
+Jupiter 700 SC,Chwastobójczy,test,True
+Jura EC,Chwastobójczy,dev,False
+Jura Max,Chwastobójczy,test,False
+Juwel Extra,Fungicyd,test,False
+Juzan 100 SC,Chwastobójczy,test,False
+Juzan Extra 100 SC,Chwastobójczy,test,False
+Juzan Mx 100 SC,Chwastobójczy,dev,False
+K-Obiol Max,Insektycyd,test,True
+Kabuki,Desykant,test,False
+Kagura,Chwastobójczy,test,False
+Kalamos 100 EC,Chwastobójczy,dev,False
+Kaliber 240 EW,Insektycyd,dev,True
+Kalif 360 CS,Chwastobójczy,test,True
+Kalif 480 EC,Chwastobójczy,test,True
+Kalif Mega 283 ZC,Chwastobójczy,test,True
+Kallarat 240 EC,Fungicyd,test,True
+Kaltor 750 SG,Chwastobójczy,dev,True
+Kanemite 150 SC,Akarycyd,dev,True
+Kanonik 300 EC,Fungicyd,test,True
+Kanonik Extra 240 EC,Fungicyd,test,False
+Kantor 050 SC,Chwastobójczy,test,True
+Kantor Forte 195 SE,Chwastobójczy,test,True
+"Kapduo ReNovo 72,5 WG",Fungicyd,test,True
+Kapelan 80 WG,Fungicyd,test,True
+Kaper 80 WG,Fungicyd,test,True
+Kapman 80 WG,Fungicyd,test,True
+Kapshar 80 WG,Fungicyd,test,True
+"Kaptan Plus ReNovo 72,5 WG",Fungicyd,test,True
+Kaptan Zawiesinowy 50 WP,Fungicyd,test,True
+Kapłan 80 WG,Fungicyd,test,True
+Karate 0.4 GR,Insektycyd,test,False
+Karate Gold,Insektycyd,test,True
+Karate Spray,Insektycyd,test,True
+Karate Zeon 050 CS,Insektycyd,test,True
+Karbicure SP,Fungicyd,test,False
+Karitsu,Fungicyd,test,False
+Karpen 480 SC,Fungicyd,test,True
+Kayak Era,Fungicyd,test,False
+Kayak Next,Fungicyd,test,False
+Kedu 30 EC,Insektycyd,test,True
+Kelsos 500 SC,Fungicyd,dev,False
+Kelvin Ultra 4 SC,Chwastobójczy,test,True
+Kemiron Koncentrat 500 SC,Chwastobójczy,test,True
+Kendo 50 EW,Fungicyd,test,True
+Kenja 400 SC,Fungicyd,test,True
+Kenofen 600 SC,Chwastobójczy,test,True
+Kerb 400 SC,Chwastobójczy,test,True
+Kestrel 200 SL,Insektycyd,test,False
+Khamsin 750 SG,Chwastobójczy,test,False
+Kicker 250 EC,Fungicyd,dev,True
+Kier 450 SC,Fungicyd,test,True
+Kier Pro 375 SC,Fungicyd,test,False
+Kileo 400 SL,Chwastobójczy,test,True
+Kinara 500 SC,Chwastobójczy,test,True
+Kingsley 750 SG,Chwastobójczy,test,True
+Kinkel 750 SG,Chwastobójczy,test,True
+Kinto Plus,Fungicyd,dev,True
+Kinvara,Chwastobójczy,test,False
+Kivi 040 SC,Chwastobójczy,dev,True
+Kivi Extra 6 OD,Chwastobójczy,test,True
+Kix 250 EC,Fungicyd,test,True
+Kix XL,Fungicyd,test,False
+Klapton 33 WG,Fungicyd,test,False
+Klemens 250 SC,Fungicyd,test,True
+Kleo 240 EC,Chwastobójczy,dev,True
+Kleopatra 120 EC,Chwastobójczy,test,False
+Klex 120 EC,Chwastobójczy,dev,False
+Klinik Up 360 SL,Chwastobójczy,test,False
+Klinik Up Trans 360 SL,Chwastobójczy,test,False
+Klinik Xtreme 540 SL,Chwastobójczy,test,True
+Kliper,Chwastobójczy,test,True
+Koban 600 EC,Chwastobójczy,test,True
+Kobe 20 SP,Insektycyd,test,True
+Kobra 510 SL,Regulator wzrostu,test,True
+Kobra Twist 480 SL,Regulator wzrostu,test,False
+Kobral 480 SL,Regulator wzrostu,test,True
+Kocide 2000 35 WG,Fungicyd,dev,True
+Kocide Progress,Fungicyd,test,True
+Koncept 360 CS,Chwastobójczy,test,True
+Konik 306 SE,Chwastobójczy,test,False
+Koralit,Chwastobójczy,test,False
+Korazzo 250 SC,Fungicyd,test,True
+Korekt 510 SL,Regulator wzrostu,test,True
+Korekt Twist 480 SL,Regulator wzrostu,test,False
+Korit 420 FS,Repelent,test,True
+Kornet 33 WG,Fungicyd,test,False
+Kornic 060 OD,Chwastobójczy,dev,True
+Koromite 10 EC,Akarycyd,test,True
+Koron 100 SC,Insektycyd,test,True
+Korvetto,Chwastobójczy,dev,False
+Korydex 500 SC,Chwastobójczy,test,False
+Kosa 250 EW,Fungicyd,test,True
+Kosmo 33 WG,Fungicyd,test,False
+Kowboj 200 SL,Insektycyd,test,False
+Kowboj Super 200 SL,Insektycyd,test,False
+Koyote 360K,Chwastobójczy,test,False
+Krokus 500 SC,Chwastobójczy,test,False
+Kronos 12 OD,Chwastobójczy,test,False
+Kroton,Fungicyd,test,True
+Krug Flow,Fungicyd,test,True
+Krum 800,Chwastobójczy,dev,True
+Krum QS 800,Chwastobójczy,test,False
+Kryor,Fungicyd,dev,False
+Krypt 540,Chwastobójczy,test,True
+Kudos,Regulator wzrostu,test,True
+Kulisa,Chwastobójczy,test,False
+Kumak 283 SE,Chwastobójczy,test,True
+Kumicho 750 SG,Chwastobójczy,test,False
+Kunshi 625 WG,Fungicyd,dev,True
+Kusti 050 CS,Insektycyd,test,True
+LBG-01F34,Fungicyd,test,False
+LS Cypro 375-Fludio 250,Fungicyd,test,False
+LS Cypro-Fludio,Fungicyd,test,False
+LS Difeno,Fungicyd,test,False
+LS Prothio-Tebuc,Fungicyd,dev,False
+LS-Azoxy,Fungicyd,test,False
+LS-Clomaz,Chwastobójczy,test,False
+La Zina 500 SC,Chwastobójczy,test,False
+LaCoorna 103 SC,Chwastobójczy,test,False
+LaDiva,Chwastobójczy,test,False
+Labamba,Insektycyd,test,False
+Labrador 05 EC,Chwastobójczy,test,True
+Labrador Extra 50 EC,Chwastobójczy,dev,True
+Labrador Pro,Chwastobójczy,test,True
+Lagor 480 SL,Regulator wzrostu,test,True
+Laguna,Insektycyd,test,False
+Laiba 250 SC,Fungicyd,test,True
+Laitane,Fungicyd,test,False
+Lalguard M52 GR NON-PROF,Insektycyd,test,False
+Lalguard M52 GR PROF,Insektycyd,test,False
+Lalstop Contans WG,Fungicyd,test,True
+Lamardor 400 FS,Fungicyd,test,True
+Lamardor Pro,Fungicyd,test,True
+Lambdamax,Insektycyd,test,False
+"Lamdex Extra 2,5 WG",Insektycyd,test,True
+Laminone,Stymulator odporności,test,True
+Lampart 05 EC,Chwastobójczy,test,True
+Lancet Plus 125 WG,Chwastobójczy,test,True
+Landmaster Clean 360 SL,Chwastobójczy,test,True
+Landscaper Pro Weed control + Fertilizer,Chwastobójczy,test,True
+Lanmos 20 SP,Insektycyd,test,True
+Latifa 250 SC,Fungicyd,dev,True
+Latifam,Fungicyd,test,True
+Latifam Extra,Fungicyd,test,True
+Latitude XL,Fungicyd,test,False
+Laudis 20 WG,Chwastobójczy,dev,True
+Laudis 44 OD,Chwastobójczy,test,True
+Laurel,Fungicyd,test,False
+Leander 750 EC,Fungicyd,test,True
+Leaxo 200 SL,Insektycyd,dev,False
+Lector Delta 550 SC,Chwastobójczy,test,False
+Lector Max 80 WG,Chwastobójczy,dev,False
+Lees 800 EC,Chwastobójczy,test,False
+Legado,Fungicyd,test,True
+Legato 500 SC,Chwastobójczy,test,True
+Legato Pro 425 SC,Chwastobójczy,test,True
+Legend 250 EW,Fungicyd,test,True
+Legion,Chwastobójczy,test,True
+Leimay 200 SC,Fungicyd,test,True
+Lekaro 80 WG,Fungicyd,test,True
+Lentagran 45 WP,Chwastobójczy,dev,False
+Lentem 45 WP,Chwastobójczy,test,True
+Lentipur Flo 500 SC,Chwastobójczy,dev,True
+Lenvyor,Fungicyd,test,True
+Leon 200 SL,Insektycyd,test,False
+Leopard Extra 05 EC,Chwastobójczy,test,True
+Lepinox Plus,Insektycyd,test,True
+Leptosar 200 SL,Insektycyd,test,False
+Lerak 200 EC,Fungicyd,test,True
+Libeccio 360 CS,Chwastobójczy,dev,True
+Librax,Fungicyd,test,True
+Libreto,Fungicyd,dev,False
+Libretto 600 SC,Chwastobójczy,test,False
+Lider 300 SL,Chwastobójczy,test,True
+Lider 750 SL,Chwastobójczy,test,True
+Lider D 750 SL,Chwastobójczy,test,True
+Lieto 66 WG,Fungicyd,dev,False
+Lifter,Chwastobójczy,dev,True
+Lima Oro 3 GB,Moluskocyd,test,True
+Lima Oro 5 GB,Moluskocyd,test,True
+Limgol 5 GB,Moluskocyd,dev,True
+Limocide,"Akarycyd, Fungicyd, Insektycyd",test,True
+Lipostar 090 EC,Fungicyd,test,False
+Lisere 600 EC,Chwastobójczy,test,True
+Liskam 500 SC,Chwastobójczy,dev,True
+Livarti,Fungicyd,test,False
+Locumba,Fungicyd,dev,False
+Locus 700 WG,Chwastobójczy,test,True
+Logik 240 EC,Chwastobójczy,test,True
+Lontrel 300 SL,Chwastobójczy,test,False
+Looma 750 WG,Chwastobójczy,dev,True
+Loop,Chwastobójczy,test,True
+Los Ovados 200 SE,Insektycyd,test,True
+Lozzare Pro,Fungicyd,dev,False
+Lumacid,Moluskocyd,test,False
+Lumax Duo,Chwastobójczy,dev,False
+Lumax Next,Chwastobójczy,test,False
+Lumer 50 WG,Chwastobójczy,test,True
+Lumiposa 625 FS,Insektycyd,test,True
+Lumiposa Xtra OSR,Insektycyd,test,False
+"Luna Care 71,6 WG",Fungicyd,test,True
+Luna Experience 400 SC,Fungicyd,test,True
+Luna Sensation 500 SC,Fungicyd,test,False
+Luxigard,Chwastobójczy,test,False
+MCPA 300 SL,Chwastobójczy,test,True
+MCPA Plus 340 SL,Chwastobójczy,test,True
+MET-NEX 500 SC,Chwastobójczy,dev,True
+Macamba 480 SL,Chwastobójczy,test,False
+Maceta 100,Chwastobójczy,dev,True
+Maceta 50,Chwastobójczy,test,True
+Macho 500 SC,Chwastobójczy,test,True
+Madex Max,Insektycyd,test,False
+Madex Twin,Insektycyd,test,False
+Madison,Fungicyd,test,False
+Madoka 100 SC,Chwastobójczy,test,False
+Madron 50 FS,Fungicyd,test,True
+Mag 50 WG,"Bakteriocyd, Fungicyd",test,True
+Maganic,Fungicyd,test,False
+Magic,Fungicyd,dev,True
+Magnamus Plus,Fungicyd,test,False
+Magnello 350 EC,Fungicyd,dev,True
+Magnicur Energy,Fungicyd,test,True
+Magnicur One-Day,Fungicyd,test,True
+Magus 200 SC,Akarycyd,test,True
+Mahak 800,Chwastobójczy,test,False
+Mainman 50 WG,Insektycyd,test,True
+Mainspring,Insektycyd,test,True
+Maisot 100 SC,Chwastobójczy,test,False
+Maister 310 WG,Chwastobójczy,dev,True
+"Maister Power 42,5 OD",Chwastobójczy,dev,True
+Major 300 SL,Chwastobójczy,test,False
+Makler 250 SE,Fungicyd,test,True
+Makler Plus 250 SC,Fungicyd,test,True
+Maksymus 40 OD,Chwastobójczy,test,True
+Malton 200 SE,Chwastobójczy,test,True
+Malton Twist 100 SC,Chwastobójczy,test,False
+Malvin 80 WDG,Fungicyd,test,True
+Maran 100 SC,Chwastobójczy,dev,True
+Marker 360 SL,Chwastobójczy,test,False
+Marlok 350 SE,Fungicyd,dev,True
+Marmot,Fungicyd,test,False
+Marpica,Fungicyd,test,True
+Marqis 360 CS,Chwastobójczy,test,True
+"Mars 62,50 WG",Fungicyd,test,True
+Martiste 240 EC,Fungicyd,test,True
+Mateno Duo,Chwastobójczy,test,True
+Mateno One,Chwastobójczy,test,False
+Matlam,Chwastobójczy,test,False
+Matrican 100 SC,Chwastobójczy,test,True
+"Matrix 2,5 EC",Insektycyd,test,True
+Mattera,Chwastobójczy,test,True
+Mavita 250 EC,Fungicyd,test,True
+Mavrik 240 EW,Insektycyd,test,True
+MaxCel,Regulator wzrostu,dev,True
+Maxentis,Fungicyd,dev,False
+Maxim 025 FS,Fungicyd,test,True
+Maxim 480 FS,Fungicyd,test,True
+Maxim Power,Fungicyd,dev,True
+Maxior,Fungicyd,test,True
+Maxtima,Fungicyd,test,False
+Mazzam 40 SL,Chwastobójczy,dev,False
+Mcoy 500 SC,Fungicyd,dev,False
+Mecenas 60 SL,Fungicyd,test,False
+Mecorn 100 SC,Chwastobójczy,dev,False
+Medal 3 GB,Moluskocyd,test,True
+Medalista 60 SG,Chwastobójczy,test,True
+Medax Max,Regulator wzrostu,test,True
+Medax Top 350 SC,Regulator wzrostu,dev,True
+Medistar Extra Miedź,Fungicyd,test,True
+MeetBeet 700 SC,Chwastobójczy,test,False
+Mekong 500 SC,Chwastobójczy,dev,False
+Melvar Start,Fungicyd,test,False
+Mendel 500 WG,Chwastobójczy,test,True
+Menno Florades 90 SL,INNY - (środek odkażający),test,True
+Mentalist,Fungicyd,test,False
+Mentor,"Fungicyd, Regulator wzrostu",test,True
+Mentum 040 OD,Chwastobójczy,test,True
+Mepcy,Regulator wzrostu,test,False
+Mepengo 150 WG,Chwastobójczy,test,True
+Mepik 300 SL,Regulator wzrostu,test,True
+Mepisha,Regulator wzrostu,test,False
+Merces 50 EW,Fungicyd,dev,True
+MeriFlex 500 SC,Chwastobójczy,dev,False
+Meristo Plus,Chwastobójczy,test,False
+Merlin Duo Flexx,Chwastobójczy,test,False
+Merlin Flexx 480 SC,Chwastobójczy,test,False
+Merpan 80 WDG,Fungicyd,test,True
+Mertil 600 SC,Chwastobójczy,test,True
+Mertop 80 WDG,Fungicyd,test,True
+Meso-Iodo OD-Life,Chwastobójczy,test,False
+Mesocore 100 SC,Chwastobójczy,test,False
+MesotriGuard,Chwastobójczy,test,False
+Mestar 100 SC,Chwastobójczy,dev,False
+Mesulam,Chwastobójczy,test,False
+Metafix 700 SC,Chwastobójczy,test,True
+Metafol Pro,Chwastobójczy,test,True
+"Metarex M 2,5 RB",Moluskocyd,test,True
+Metax 500 SC,Chwastobójczy,test,True
+Metaz 500 SC,Chwastobójczy,test,True
+Metazanex 500 SC,Chwastobójczy,test,True
+Metco-Prothio-Mix Life,Fungicyd,dev,False
+Metcona 60 SL,Fungicyd,test,True
+Metfin,Fungicyd,test,True
+Metida Plus 250 SC,Chwastobójczy,test,False
+Metkan 500 SC,Chwastobójczy,test,True
+Metkol 5 GB,Moluskocyd,test,True
+Metkon 100 SL,Fungicyd,test,True
+Metkon Twist 60 EC,Fungicyd,dev,True
+Metodus 650 WG,Chwastobójczy,test,False
+Metron 700 SC,Chwastobójczy,dev,True
+Metropolitan,Chwastobójczy,test,False
+Metso,Fungicyd,test,True
+Mevalone,Fungicyd,test,False
+Mevit 100 SC,Chwastobójczy,test,False
+Mezayo 72 OD,Chwastobójczy,test,False
+Mezoflor 103 SC,Chwastobójczy,dev,False
+Mezoksan 100 SC,Chwastobójczy,test,False
+Mezon,Chwastobójczy,test,True
+Mezonir 340 WG,Chwastobójczy,test,True
+Mezot 100 SC,Chwastobójczy,test,False
+Mezotop 500 SC,Chwastobójczy,test,True
+Mezox 6 WG,Chwastobójczy,test,False
+Mezzo 500 SC,Chwastobójczy,test,True
+Mezzuri 100 SL,Fungicyd,test,True
+Mia 800 EC,Chwastobójczy,test,False
+Micam,Chwastobójczy,test,True
+Microsofral,Fungicyd,test,False
+Midgard 250 EC,Fungicyd,test,True
+Miedzian 50 WP,Fungicyd,test,False
+Miedzian Extra 350 SC,Fungicyd,dev,False
+Mighty,Chwastobójczy,test,False
+Milagro Neo,Chwastobójczy,dev,False
+Milbeknock 10 EC,Akarycyd,test,True
+Mimic,Insektycyd,test,False
+Minixx,Moluskocyd,dev,False
+Minnesota 100 SC,Chwastobójczy,test,False
+Minstrel,Chwastobójczy,dev,True
+Mirador 250 SC,Fungicyd,test,True
+Miralon,Fungicyd,test,False
+Mirror 500 SC,Fungicyd,test,True
+Misha,Fungicyd,test,False
+Missisipi 300 EC,Fungicyd,test,False
+Mizona,Fungicyd,test,True
+Mizuki,Chwastobójczy,test,False
+Mlecz,Chwastobójczy,dev,True
+Mniszek 02 GR - nawóz z odchwaszczaczem do trawnika,Chwastobójczy,dev,False
+Mniszek 390 SL,Chwastobójczy,test,True
+Mniszek Ultra 070 EW,Chwastobójczy,test,True
+Mniszek Ultra Hobby AL,Chwastobójczy,test,True
+Moc-Legenda 250 EC,Fungicyd,dev,True
+Modan 250 EC,Regulator wzrostu,test,True
+Moddus 250 EC,Regulator wzrostu,test,True
+Moddus Flexi,Regulator wzrostu,test,True
+Moddus Start 250 DC,Regulator wzrostu,test,True
+Modem,Fungicyd,test,False
+Mofat 500 WG,Chwastobójczy,test,True
+Moguard,Regulator wzrostu,dev,False
+Mojang 600 EC,Chwastobójczy,test,False
+Mollis 450 SC,Fungicyd,test,True
+Molufries 5 GB,Moluskocyd,dev,True
+Molusar,Moluskocyd,test,False
+Monarchi 110 EC,Chwastobójczy,dev,True
+Moncut 460 SC,Fungicyd,test,True
+Moncut Na Sucho,Fungicyd,test,True
+Monex,Regulator wzrostu,test,True
+Monogra 700 SC,Chwastobójczy,test,True
+"Monolith 11,25 WG",Chwastobójczy,test,False
+Monosate G,Chwastobójczy,test,False
+Monsoon Active,Chwastobójczy,test,True
+Morgatin 700 SC,Chwastobójczy,test,False
+Mospilan 20 SP,Insektycyd,test,True
+Mospilan Classic,Insektycyd,dev,False
+Mospilan Mizu,Insektycyd,test,True
+Mota,Chwastobójczy,test,False
+Movegra,Fungicyd,test,True
+Moxa 250 EC,Regulator wzrostu,test,True
+Moxato 450 WG,Fungicyd,test,True
+Mozzar,Chwastobójczy,test,True
+Mulan 700 WG,Fungicyd,test,True
+Mullomo 700 WG,Fungicyd,test,True
+Multicap,Fungicyd,test,True
+Multirose,"Fungicyd, Insektycyd",test,True
+Multivo 500 SC,Fungicyd,test,False
+Munesis,Chwastobójczy,test,False
+Mustang 306 SE,Chwastobójczy,test,True
+Mustang Forte 195 SE,Chwastobójczy,test,True
+Mycotal,Insektycyd,test,False
+Myresa Pro,Fungicyd,test,True
+Myvero 424 EC,Chwastobójczy,test,False
+NEMguard DE,Nematocyd,test,True
+NEUDOSAN środek przeciwko mszycom,Insektycyd,dev,False
+Nabana 250 SC,Fungicyd,dev,False
+Nabana Plus,Fungicyd,dev,False
+Naceto SC,Chwastobójczy,dev,True
+Nando 500 SC,Fungicyd,dev,True
+Napramid 450,Chwastobójczy,dev,False
+Naprem 80 WG,Fungicyd,test,True
+Narita 250 EC,Fungicyd,test,True
+Narita XL,Fungicyd,test,False
+Narval 040 OD,Chwastobójczy,test,True
+Naspar 500 SC,Chwastobójczy,test,True
+Naspar Solo 500,Chwastobójczy,test,True
+Naturalis,Insektycyd,test,True
+Nautius WG,Chwastobójczy,test,True
+Navigator 360 SL,Chwastobójczy,test,True
+Naxel 75 WG,Chwastobójczy,test,False
+Nealta,Akarycyd,test,True
+Nebbia Alpha,Fungicyd,dev,False
+Nebbia Boost,Fungicyd,test,False
+NeemAzal-T/S,Insektycyd,test,True
+NeemPro,Insektycyd,dev,False
+Neerion,Fungicyd,test,False
+Nemasol 510 SL,"Fungicyd, Nematocyd",test,True
+Nemathorin 10 GR,Akarycyd,test,True
+Neodif,Fungicyd,test,False
+Neola,Fungicyd,test,False
+"Neoram 37,5 WG","Bakteriocyd, Fungicyd",test,False
+Nepal 130 WG,Insektycyd,test,True
+Nero 424 EC,Chwastobójczy,dev,True
+Netrin 250 SC,Fungicyd,dev,True
+Neudosan,Insektycyd,test,False
+Nexa 500 EC,Regulator wzrostu,dev,True
+Nexsuba,Insektycyd,test,False
+Next,Regulator wzrostu,test,True
+Nezal,Fungicyd,test,False
+NicoGuard OD,Chwastobójczy,dev,True
+Nicofuron,Chwastobójczy,test,False
+Nicogan 040 OD,Chwastobójczy,dev,True
+Nicoil 040,Chwastobójczy,test,True
+Nicorn 40 OD,Chwastobójczy,test,True
+Nicorn Grande 060 OD,Chwastobójczy,dev,False
+"Nikita 562,5 WG",Chwastobójczy,test,False
+Niko 40 OD,Chwastobójczy,test,True
+Niko Super 60 OD,Chwastobójczy,test,False
+Nikoplon,Chwastobójczy,dev,False
+Nikosar 060 OD,Chwastobójczy,test,True
+Nikosh 040 OD,Chwastobójczy,dev,True
+Nikosub,Chwastobójczy,test,False
+Nikosulfuron 40 OD,Chwastobójczy,test,True
+Nil 250 EC,Regulator wzrostu,test,False
+Nimrod 250 EC,Fungicyd,test,True
+Ninja 050 CS,Insektycyd,test,True
+Nisha 040 OD,Chwastobójczy,test,True
+Nisshin 040 SC,Chwastobójczy,test,True
+Nisshin Extra 6 OD,Chwastobójczy,test,True
+Nissorun Strong 250 SC,Akarycyd,test,True
+Nitya 040 OD,Chwastobójczy,test,True
+Nixemad,Chwastobójczy,test,False
+Nixon 50 SG,Chwastobójczy,test,True
+Nixon Extra 040 OD,Chwastobójczy,test,True
+Nocoron,Insektycyd,test,False
+Nokaut,Insektycyd,test,False
+Nomad 75 WG,Chwastobójczy,test,True
+Nordox 75 WG,Fungicyd,dev,False
+Norton 069 EW,Chwastobójczy,test,True
+Notos Max 100 SC,Chwastobójczy,test,True
+Novagib 010 SL,Regulator wzrostu,test,True
+Novel 240 SC,Chwastobójczy,test,True
+Nuance 75 WG,Chwastobójczy,test,False
+Nucleus 600 SC,Chwastobójczy,test,True
+Nuke 250 EC,Chwastobójczy,dev,False
+Nuri,Chwastobójczy,test,False
+Nutivax,Stymulator odporności,test,True
+Nutox Turbo 750 SL,Chwastobójczy,test,True
+Nuyard,Insektycyd,test,False
+Oasis 5 EC,Insektycyd,dev,False
+Obelisk,Chwastobójczy,test,False
+Oblix 500 SC,Chwastobójczy,test,True
+Oblix MT 500 SC,Chwastobójczy,test,True
+Observer,Fungicyd,dev,False
+Observer Pro,Fungicyd,test,False
+Obsydian Plus,Insektycyd,test,True
+Obtemil 120 EC,Chwastobójczy,test,False
+Oceal 700 SG,Chwastobójczy,dev,True
+Ognik 500 SC,Fungicyd,test,False
+Olivier,Fungicyd,test,False
+Omnera LQM,Chwastobójczy,test,True
+Omnix 025 FS,Fungicyd,test,True
+Omnix Power,Fungicyd,test,True
+Onepro,Chwastobójczy,test,False
+Onyx 600 EC,Chwastobójczy,test,True
+Onyx Extra,Chwastobójczy,test,True
+Opal 500 SC,Chwastobójczy,test,True
+Opal QS 500 SC,Chwastobójczy,dev,False
+Optimus 175 EC,Regulator wzrostu,dev,True
+Optivor,Chwastobójczy,test,False
+Ordago Pro 440 SC,Chwastobójczy,test,True
+Organic Carboxid,"Akarycyd, Insektycyd",test,False
+Orinoco,Insektycyd,dev,False
+Orionova,Chwastobójczy,test,False
+Orius 200 EW,Fungicyd,dev,False
+Orius Extra 250 EW,Fungicyd,test,True
+Orkan 350 SL,Chwastobójczy,test,False
+Ormet,Regulator wzrostu,test,True
+Ormet Extra,Regulator wzrostu,test,True
+Orocide Plus,"Akarycyd, Insektycyd",dev,True
+Orondis Evo,Fungicyd,test,False
+Orondis Plus,Fungicyd,test,True
+Orondis VIP,Fungicyd,dev,False
+Orpen 102 SE,Chwastobójczy,dev,True
+Orson 30 SL,Chwastobójczy,dev,False
+Ortiva Max,Fungicyd,test,False
+Ortiva Prime,Fungicyd,test,False
+Ortiva Top 325 SC,Fungicyd,test,True
+Ortofin,Fungicyd,test,True
+Ortus 05 SC,Akarycyd,test,True
+Osiris Revy,Fungicyd,test,False
+Osnova 600 SL,Chwastobójczy,test,True
+Osorno 480 SC,Chwastobójczy,test,True
+Osorno SC,Chwastobójczy,test,True
+Osprey 480 SC,Chwastobójczy,dev,True
+Ossetia,Chwastobójczy,test,True
+Othos,Fungicyd,test,False
+Overtake,Chwastobójczy,test,False
+"Oxycur 377,5 SC",Fungicyd,test,True
+Ozark,Fungicyd,dev,False
+Ozzi 75 WG,Fungicyd,test,True
+PMV-01,Induktor odporności,test,True
+PPZ-400 SC,Chwastobójczy,test,False
+Pabi 300 EC,Fungicyd,test,True
+Pablo 250 SC,Fungicyd,test,True
+Pacyfik 30 OD,Chwastobójczy,dev,False
+Padelli,Fungicyd,test,False
+Palisade 480 SC,Chwastobójczy,dev,True
+Pallene,Fungicyd,test,False
+Pampa 040 SC,Chwastobójczy,test,True
+Pampa Extra 6 OD,Chwastobójczy,test,True
+Panarex 040 EC,Chwastobójczy,test,True
+Panexion,Chwastobójczy,test,False
+Paniri 200 SC,Insektycyd,test,False
+Panorama,Fungicyd,test,False
+Pantani 040 OD,Chwastobójczy,test,True
+Pantera 040 EC,Chwastobójczy,dev,True
+Parcan AE,Insektycyd,dev,True
+Parcan AL,Insektycyd,test,True
+Parsan 500 SC,Chwastobójczy,test,True
+Pasat 400 SL,Chwastobójczy,test,True
+Pascal,Regulator wzrostu,dev,False
+Passerelle,Fungicyd,dev,False
+Passivo,Fungicyd,test,False
+Pastor 80 WG,Fungicyd,test,True
+Patel 300 EC,Fungicyd,dev,False
+Patel Max,Fungicyd,test,False
+Patras,Fungicyd,test,True
+Patton Alpha,Fungicyd,test,False
+Patton Boost,Fungicyd,test,False
+Patton Supra,Fungicyd,test,False
+Peacoq,Fungicyd,test,False
+Peak 75 WG,Chwastobójczy,test,False
+Pecari 300 EC,Fungicyd,test,True
+Pegas 306 SE,Chwastobójczy,dev,True
+Penalpina,Chwastobójczy,test,False
+Penbotec 400 SC,Fungicyd,test,True
+Pencot 330 EC,Chwastobójczy,test,True
+Pendifin 400 SC,Chwastobójczy,dev,True
+Pendigan Strong 400 SC,Chwastobójczy,dev,False
+Penfox 330 EC,Chwastobójczy,test,True
+Penpol 400 SC,Chwastobójczy,dev,True
+Penshui,Chwastobójczy,test,False
+Pentagon,Chwastobójczy,test,False
+Percival,Regulator wzrostu,dev,True
+Pergado,Fungicyd,test,False
+Pergovia,Fungicyd,dev,False
+Pergovia Star,Fungicyd,dev,False
+Peridion 250 EC,Fungicyd,test,False
+Perlan,Regulator wzrostu,test,True
+Permuson 416 SC,Chwastobójczy,test,True
+Pesmus,Fungicyd,dev,True
+Pesonia,Fungicyd,dev,False
+Pesticol,"Akarycyd, Fungicyd, Insektycyd",test,True
+Pełzakol Extra GR,Moluskocyd,test,True
+Pełzakol Max,Moluskocyd,test,False
+Phabia,Fungicyd,test,False
+Pheromaze Tuta,Atraktant,test,False
+Philon 250 SC,Fungicyd,test,True
+Phoenix 500 SC,Fungicyd,test,True
+Phostoxin Bag,Insektycyd,test,True
+Phostoxin Tablet,Insektycyd,test,True
+Phytosarcan,Fungicyd,test,False
+Piastun 250 SC,Fungicyd,dev,True
+Pico,Chwastobójczy,dev,False
+Picona,Chwastobójczy,test,False
+Pictor Active,Fungicyd,test,True
+Pictor Revy,Fungicyd,test,False
+Pielik 95 SP,Chwastobójczy,test,False
+Pikas 300 SL,Chwastobójczy,test,True
+Pike 20 WG,Chwastobójczy,test,True
+Pike Max 20 WG,Chwastobójczy,dev,False
+Pilgro 100 SC,Insektycyd,test,True
+Pilot 10 EC,Chwastobójczy,test,True
+Pilot Max 10 EC,Chwastobójczy,test,True
+Pinoil 012 AL,Insektycyd,test,True
+Pioli,Fungicyd,test,False
+Piorun 200 SL,Insektycyd,test,False
+Pirat,Fungicyd,dev,False
+Pirigold 500 WG,Insektycyd,dev,True
+Pirimix Nowy AE,Insektycyd,test,True
+Pirimor 500 WG,Insektycyd,test,True
+Pirlanko,Fungicyd,test,False
+Piroseo,Chwastobójczy,test,False
+Pirouette,Regulator wzrostu,test,True
+Pirox 05 SC,Akarycyd,test,False
+Pirtius 018 EC,"Akarycyd, Insektycyd",test,True
+Pixxaro,Chwastobójczy,test,True
+Pixxela,Moluskocyd,test,False
+Planet,Chwastobójczy,test,False
+Plantivax,Stymulator odporności,test,True
+Plantline C99,"Akarycyd, Insektycyd",dev,False
+Plaza 25 WG,Chwastobójczy,test,False
+Pleban 75 WG,Chwastobójczy,test,False
+Plexeo 60 EC,Fungicyd,test,True
+Plexus,Fungicyd,test,True
+Plonarius 100 SC,Chwastobójczy,test,True
+Podstawa 300 EC,Fungicyd,test,True
+"Poleci 2,5 EC",Insektycyd,test,True
+Poleposition 300 EC,Fungicyd,dev,True
+Polsimo,Fungicyd,dev,False
+Polygandron TTP,Fungicyd,test,False
+Polygandron WP,Fungicyd,test,False
+Polygreen Fungicide WP,Fungicyd,test,True
+Polyseed,Fungicyd,test,False
+Polyversum OD,Fungicyd,test,False
+Polyversum WP,Fungicyd,dev,False
+Pomax SC,Fungicyd,test,True
+Pomina,Regulator wzrostu,test,False
+Pomonellix,Insektycyd,dev,True
+Pomonellix Ultra,Insektycyd,dev,False
+Pomrowik,Moluskocyd,test,False
+Pomtheros,Regulator wzrostu,test,False
+Pontos,Chwastobójczy,test,True
+Pony 306 SE,Chwastobójczy,test,False
+Porafam,Chwastobójczy,test,False
+Porafam Titan,Chwastobójczy,test,False
+Poragor,Chwastobójczy,dev,False
+Poragor Titan,Chwastobójczy,dev,False
+Porter 250 EC,Fungicyd,test,True
+Povesi,Fungicyd,test,False
+Power Grain 250 EC,Regulator wzrostu,test,True
+Powerdrive,Fungicyd,dev,False
+Powerdrive Max,Fungicyd,test,False
+Powertwin 400 SC,Chwastobójczy,dev,True
+Powsys,Fungicyd,test,False
+Prabha,Fungicyd,test,True
+Praktis,Fungicyd,test,True
+PreFeRal,Insektycyd,test,True
+Precyzer 500 SC,Chwastobójczy,dev,False
+Premazor Sad 500 SC,Chwastobójczy,test,True
+Premazor Turbo SC,Chwastobójczy,test,True
+Premier 300 SL,Chwastobójczy,dev,True
+Premier 500 SL,Chwastobójczy,test,True
+Premier 750 SL,Chwastobójczy,test,True
+Premier D 750 SL,Chwastobójczy,test,True
+Premis 025 FS,Fungicyd,test,True
+Premis Plus,Fungicyd,test,True
+Prepper,Fungicyd,test,True
+Presidium K-Plus,Fungicyd,test,False
+Prestop WP,Fungicyd,test,False
+Pretil,Fungicyd,test,False
+Pretor 469 SC,Fungicyd,dev,True
+Prev-Gold,"Fungicyd, Insektycyd",test,False
+Prev-Gold Garden,"Akarycyd, Insektycyd",dev,True
+Previcur Energy 840 SL,Fungicyd,dev,True
+Priaxor,Fungicyd,test,True
+Primary MX,Chwastobójczy,test,False
+Primasol,Fungicyd,test,True
+Primstar 20 SG,Chwastobójczy,test,False
+Principal Flex,Chwastobójczy,test,False
+Prize,Chwastobójczy,test,True
+ProFume,Insektycyd,test,True
+ProSto 300 SL,Chwastobójczy,test,False
+Problad,Fungicyd,test,False
+Procer 300 EC,Fungicyd,test,True
+Procer Extra 240 EC,Fungicyd,test,False
+Procion 700 SC,Chwastobójczy,test,True
+Proclaim,Insektycyd,test,True
+Proclus,Chwastobójczy,test,True
+Procort Duo,Fungicyd,test,True
+Professional,Chwastobójczy,test,True
+Profi Aclo 600 SC,Chwastobójczy,test,False
+Profinity 180 SC,Fungicyd,test,True
+Profusa Duo,Fungicyd,test,False
+Profuso,Fungicyd,dev,True
+Prokill,Insektycyd,test,True
+Prokontra 040 OD,Chwastobójczy,test,True
+Prolate,Fungicyd,dev,False
+Proliant,Regulator wzrostu,test,False
+Proline Max 460 EC,Fungicyd,test,True
+Promalin,Regulator wzrostu,dev,True
+Proman 500 SC,Chwastobójczy,test,True
+Promanal 60 EC,Insektycyd,test,True
+Promanal 60 RTU,Insektycyd,test,True
+Promesa,Fungicyd,test,True
+Prometeus 700 SC,Chwastobójczy,test,True
+Promino 300 EC,Fungicyd,test,True
+Promino Extra 240 EC,Fungicyd,test,False
+Promungu 700 SC,Chwastobójczy,test,True
+Proof,Chwastobójczy,test,True
+Property 180 SC,Fungicyd,test,True
+Proplant 722 SL,Fungicyd,test,True
+Propulse 250 SE,Fungicyd,test,True
+Propyzaflash SC,Chwastobójczy,test,False
+Proradix,Fungicyd,test,True
+Prosaro 250 EC,Fungicyd,test,True
+Proseed 050 FS,Fungicyd,test,True
+Prosim,Fungicyd,test,False
+Prosperace 200 SL,Insektycyd,test,False
+Protarion 300 EC,Fungicyd,test,False
+Protaris 300 EC,Fungicyd,test,False
+Proteb 250 EC,Fungicyd,test,True
+Protefin,Fungicyd,test,True
+Proteg 250 EC,Regulator wzrostu,test,True
+Proteg Start,Regulator wzrostu,test,True
+Protendo 300 EC,Fungicyd,test,True
+Protendo Extra,Fungicyd,test,True
+Protendo Max,Fungicyd,dev,False
+Protikon 250 EC,Fungicyd,dev,True
+Protio-Spirox-Life,Fungicyd,test,False
+Protio-Tebu-Life,Fungicyd,test,False
+Protiostar,Fungicyd,dev,True
+Provati 460 EC,Fungicyd,test,False
+Proviso,Fungicyd,test,False
+Prowl,Chwastobójczy,test,True
+Proxanil,Fungicyd,test,True
+"Puenta 62,50 WG",Fungicyd,test,True
+Pulsar 40,Chwastobójczy,test,False
+Pulsar Plus,Chwastobójczy,test,False
+Puma Uniwersal 069 EW,Chwastobójczy,test,True
+Puro 50 EW,Fungicyd,test,False
+Puro Maxx,Chwastobójczy,test,True
+Push 5 GB,Moluskocyd,test,True
+Puskas,Fungicyd,dev,False
+Pygmee 550 WG,Chwastobójczy,test,True
+Pygrain New,Insektycyd,test,False
+Pyramid,Fungicyd,test,True
+Pyranica 20 WP,Akarycyd,dev,True
+Pyranil 400 SC,Fungicyd,test,True
+Pyregard,Insektycyd,dev,True
+Pyrifos Ade 280 SC,Insektycyd,dev,False
+Pyrix 20 SL,Insektycyd,test,False
+Pyrogal,Fungicyd,test,False
+Pyrol 500 SC,Fungicyd,test,True
+Pyrus 400 SC,Fungicyd,dev,True
+Pythie,Fungicyd,test,False
+Qash,Fungicyd,dev,False
+Qeranova,Chwastobójczy,test,False
+Qorn 162 OD,Chwastobójczy,test,False
+Quadris Gold,Fungicyd,test,True
+Quadris Max,Fungicyd,test,False
+Quadris Prime,Fungicyd,test,False
+Queen,Fungicyd,test,False
+Quelex,Chwastobójczy,dev,True
+Questar,Fungicyd,dev,False
+Quick 05 EC,Chwastobójczy,test,True
+Quickphos Bags,"Fumigant, Insektycyd",test,False
+Quickphos Pellets 56 GE,"Fumigant, Zoocyd",test,True
+Quickphos Tablets 56 GE,"Fumigant, Zoocyd",test,True
+RAK 3,Atraktant,test,False
+RAK 3+4,Atraktant,test,False
+Racer 250 CS,Chwastobójczy,test,False
+Racer 250 EC,Chwastobójczy,test,True
+Raikiri 100 SC,Chwastobójczy,test,False
+Raldico 300 SL,Chwastobójczy,test,True
+Ramtic 500 SC,Chwastobójczy,test,True
+Ramzes 25 WG,Chwastobójczy,test,True
+Randacol 680 EC,Chwastobójczy,dev,True
+Randil Fast 680 EC,Chwastobójczy,test,True
+Ranga 75 WG,Chwastobójczy,test,False
+Ranger 100 OD,Chwastobójczy,dev,True
+Rango 040 EC,Chwastobójczy,test,True
+Ranman Top 160 SC,Fungicyd,test,False
+Raper 500 SC,Chwastobójczy,test,True
+Raper Solo 500,Chwastobójczy,test,True
+Rapex 500 SC,Chwastobójczy,test,True
+Rapsan 500 SC,Chwastobójczy,test,True
+Rapsan Gold,Chwastobójczy,test,False
+Rapsan Plus,Chwastobójczy,test,True
+Rapsan Solo 500,Chwastobójczy,test,True
+Rapsan Turbo,Chwastobójczy,test,True
+Rapuzi 500 SC,Chwastobójczy,test,True
+Rasput,Fungicyd,test,False
+Rassel 100 SC,Chwastobójczy,dev,True
+Ratron GL,Rodentycyd,test,True
+Ratron GW,Rodentycyd,dev,False
+Ratron ST,Rodentycyd,test,True
+Rayzan,Fungicyd,test,False
+Reactor 360 CS,Chwastobójczy,test,True
+Reactor 480 EC,Chwastobójczy,dev,True
+Reactor Plus 480 EC,Chwastobójczy,dev,True
+Ready,Chwastobójczy,test,True
+Real 025 FS,Fungicyd,test,True
+Real Plus,Fungicyd,test,True
+Reboot 66 WG,Fungicyd,test,False
+Recudo,Fungicyd,dev,False
+Redigo M 120 FS,Fungicyd,test,True
+Redigo Pro 170 FS,Fungicyd,test,True
+Regalis Plus 10 WG,Regulator wzrostu,test,True
+Regalon,Fungicyd,test,True
+Regno,"Fungicyd, Regulator wzrostu",test,False
+Rego 500 SC,Chwastobójczy,test,True
+Regulato 300 SL,Regulator wzrostu,test,True
+Regulex 10 SG,Regulator wzrostu,test,True
+Regullo 500 EC,Regulator wzrostu,test,True
+Regullo Twist 250 EC,Regulator wzrostu,test,False
+Rekin 250 EC,Fungicyd,test,True
+Reksio Turbo,Chwastobójczy,test,False
+Relenya,Fungicyd,test,False
+Reliance 600 SC,Chwastobójczy,test,True
+Remedier,Fungicyd,test,True
+Remocco 60,Fungicyd,dev,False
+Remora,Fungicyd,dev,True
+Renitar,Chwastobójczy,test,True
+Renoki,Insektycyd,test,False
+Rento 150 EC,Chwastobójczy,test,True
+Repentol 6 PA,Repelent,dev,False
+Repentol 6 PA Bis,Repelent,test,False
+Resolva 24h,Chwastobójczy,test,True
+Restrain,Regulator wzrostu,test,True
+Retar 480 SL,Regulator wzrostu,test,True
+Retengo,Fungicyd,test,True
+Revus 250 SC,Fungicyd,test,True
+Revus Pro,Fungicyd,test,False
+RevyFlex Plus,Fungicyd,test,False
+RevyPro,Fungicyd,dev,False
+Revycare,Fungicyd,test,True
+Revydas,Fungicyd,test,False
+Revyona,Fungicyd,test,True
+Revysky,Fungicyd,test,True
+Revytur,Fungicyd,test,False
+Revyvit,Fungicyd,test,True
+Rewers 80 WG,Fungicyd,test,True
+Rexade,Chwastobójczy,test,True
+Rexxan SC,Chwastobójczy,test,True
+Rhapsody,"Bakteriocyd, Fungicyd",test,False
+Rhapsody Soil Activ,Fungicyd,test,False
+"Rhizopon AA proszek 0,5%",Regulator wzrostu,dev,True
+Rhizopon AA proszek 1%,Regulator wzrostu,test,True
+Rhizopon AA proszek 2%,Regulator wzrostu,test,True
+Rhizopon AA tabletki,Regulator wzrostu,test,True
+RiNiDi WG,Chwastobójczy,test,True
+Ridomil Gold R,Fungicyd,test,False
+Righteh 060 OD,Chwastobójczy,test,False
+Rigid NT 250 EC,Regulator wzrostu,test,True
+Rim 25 WG,Chwastobójczy,test,True
+Rimel 25 SG,Chwastobójczy,test,True
+Rimuron 25 WG,Chwastobójczy,test,True
+Rincon 25 SG,Chwastobójczy,test,True
+Rinpode,Chwastobójczy,test,False
+Rio 500 SC,Fungicyd,test,False
+Ripon 480 SL,Regulator wzrostu,test,True
+Riposta 500 WG,Insektycyd,test,True
+Rival,Fungicyd,dev,True
+Rival Duo,Fungicyd,test,True
+Rivior,Fungicyd,test,True
+Robava,Fungicyd,test,False
+Robin 250 SC,Fungicyd,test,True
+Rocky,Fungicyd,test,False
+Rodeo Plus,Chwastobójczy,test,False
+Romeo,Fungicyd,test,True
+Ronin,Regulator wzrostu,test,True
+Rosate Clean 360 SL,Chwastobójczy,test,True
+Roslix 200 SL,Insektycyd,test,False
+Rotab 250 SC,Fungicyd,dev,False
+Rotstop WP,Fungicyd,test,True
+Roundup 360 Plus,Chwastobójczy,test,False
+Roundup Dynamic,Chwastobójczy,test,False
+Roundup Naturalny Szybko Działający 1H,Chwastobójczy,dev,True
+Roundup PowerMax 720,Chwastobójczy,test,True
+Roundup TransEnergy 450 SL,Chwastobójczy,test,True
+Roxy 800 EC,Chwastobójczy,test,True
+Roxy XL,Chwastobójczy,test,False
+Royalty,Fungicyd,test,True
+Rubin SX 50 SG,Chwastobójczy,test,True
+Ruler,Akarycyd,test,False
+Ruler 10 EC,Akarycyd,test,False
+Rumba 069 EW,Chwastobójczy,dev,True
+Rumezo 200 SE,Chwastobójczy,test,True
+Rumezo Twist 100 SC,Chwastobójczy,test,False
+Runway,Chwastobójczy,test,True
+RyzUp,Regulator wzrostu,test,False
+SAPROL Naturen Warzywa Owoce,Fungicyd,test,True
+SIMAROL GB na ślimaki,Moluskocyd,test,True
+SUBSTRAL Długo Działający Kwiaty Kompleksowa Ochrona,"Fungicyd, Insektycyd",dev,True
+SUBSTRAL Naturen Ślimakol,Moluskocyd,test,False
+Sabarun,Fungicyd,test,False
+Sacron WG,Fungicyd,test,True
+Safinex,Fungicyd,dev,False
+Safran 018 EC,"Akarycyd, Insektycyd",test,True
+Sakura 274 EC,Fungicyd,test,True
+Samar,Fungicyd,test,False
+Samar Hobby,Fungicyd,dev,False
+Samiron,Fungicyd,test,False
+Samson 040 SC,Chwastobójczy,dev,True
+Samson 6 OD,Chwastobójczy,test,True
+Sanium AL,Insektycyd,dev,True
+Sanium PIN,Insektycyd,test,True
+Sanium System,Insektycyd,test,True
+Sankari,Insektycyd,test,False
+Sanmite 10 SC,Akarycyd,test,True
+Sansa,Chwastobójczy,dev,True
+Saper 500 SC,Chwastobójczy,test,True
+Sapporo 20 SP,Insektycyd,test,False
+Saprol Hobby Długo Działający,Fungicyd,dev,True
+Saracen 050 SC,Chwastobójczy,test,True
+Saracen Delta 550 SC,Chwastobójczy,dev,True
+Saracen Max 80 WG,Chwastobójczy,dev,True
+Sarby 800,Chwastobójczy,dev,False
+Sarfenox 69 EW,Chwastobójczy,test,True
+Saroksypyr 250 EC,Chwastobójczy,test,True
+Sarplant 480 SL,Regulator wzrostu,test,True
+Sasmi,Chwastobójczy,test,False
+Saturion 325 SC,Fungicyd,test,False
+Savial Forte,Fungicyd,dev,False
+Scab 480 SC,Fungicyd,test,True
+Scab 80 WG,Fungicyd,test,True
+Scala,Fungicyd,test,True
+Scalar 200 EC,Chwastobójczy,test,True
+Scatto,Insektycyd,test,True
+Scenic 080 FS,Fungicyd,test,True
+Scenic Gold,Fungicyd,test,True
+Scholar,Fungicyd,test,True
+Score 250 EC,Fungicyd,test,True
+Scorpion 325 SC,Fungicyd,test,True
+Scriven 050 SC,Chwastobójczy,test,True
+Sculptor Plus,Regulator wzrostu,test,True
+Sedextra 025 FS,Fungicyd,test,False
+Sedextra Power,Fungicyd,test,True
+Sedim 120,Chwastobójczy,dev,False
+Segador,Fungicyd,dev,False
+Sekator 125 OD,Chwastobójczy,test,False
+Sekator Plus,Chwastobójczy,test,True
+Sekil 20 SP,Insektycyd,test,True
+Select Super 120 EC,Chwastobójczy,test,True
+Selytor,Fungicyd,dev,True
+Sempra 500 SC,Chwastobójczy,dev,True
+Sentrallas LQM,Chwastobójczy,dev,False
+Sequoia,Insektycyd,test,True
+Serbot 015 EW,Insektycyd,test,True
+Sercadis,Fungicyd,test,True
+Serenade ASO,"Bakteriocyd, Fungicyd",dev,True
+Serenium,Regulator wzrostu,dev,True
+Serenva,Fungicyd,dev,True
+Serifel,Fungicyd,test,True
+Serpent,Fungicyd,test,False
+Shalimar,Fungicyd,test,True
+Shardif 250 EC,Fungicyd,test,True
+Sharfen,Chwastobójczy,test,True
+Sharmet 5 GB,Moluskocyd,test,True
+Sharpen 330 EC,Chwastobójczy,test,True
+Sharpen 400 SC,Chwastobójczy,test,True
+"Shavit Gold 72,5 WG",Fungicyd,test,True
+Shelter 500 SC,Chwastobójczy,test,True
+Shenzi 200 SC,Insektycyd,test,False
+Shenzi 400 SC,Insektycyd,dev,False
+Shepherd,Fungicyd,test,True
+Sheriff 250 EC,Fungicyd,dev,False
+Sheriff Pro 300 SC,Fungicyd,dev,False
+Sherpa 100 EC,Insektycyd,test,True
+Sherpa 100 EW,Insektycyd,test,True
+Sherpa Duo 400 EC,Insektycyd,test,True
+Shield 250 EC,Fungicyd,test,False
+Shirudo 20 WP,Akarycyd,test,False
+Shiver 040 OD,Chwastobójczy,dev,True
+Shlem,Chwastobójczy,dev,False
+Shoori,Insektycyd,dev,False
+Shooter 200 SL,Insektycyd,dev,False
+Shorti 725 SL,Regulator wzrostu,test,True
+Siarkol 80 WG,Fungicyd,test,True
+Siarkol 80 WP,Fungicyd,test,True
+Siarkol 800 SC,Fungicyd,test,True
+Siarkol Bis 80 WG,Fungicyd,test,True
+Siarkol Extra 80 WP,Fungicyd,dev,True
+Sierra 60 SL,Fungicyd,test,False
+Siga 3 GB,Moluskocyd,dev,True
+Signum 33 WG,Fungicyd,dev,True
+Silencium 200 SL,Insektycyd,test,False
+SilicoSec,Insektycyd,test,False
+Silvio,Fungicyd,test,False
+Silvron Xpro,Fungicyd,test,False
+Simba 100 SC,Chwastobójczy,test,False
+Simveris,Fungicyd,test,True
+Singlif 360 SL,Chwastobójczy,test,True
+Sinopia,Chwastobójczy,dev,True
+Sinstar 250 SC,Fungicyd,test,True
+Sirena 60 EC,Fungicyd,test,True
+Sirionova,Chwastobójczy,test,False
+Sirocco,"Fungicyd, Regulator wzrostu",test,False
+Sistemio,Fungicyd,dev,False
+Sitis,Regulator wzrostu,test,True
+Sitofex,Regulator wzrostu,test,False
+Sivanto Energy,Insektycyd,test,False
+Sivanto Prime,Insektycyd,dev,True
+Skaut 75 SG,Chwastobójczy,dev,True
+Skeldon,Fungicyd,test,False
+"Sketch 62,5 WG",Fungicyd,test,False
+Skye,Chwastobójczy,test,True
+SlimKat Agro 3 GB,Moluskocyd,dev,True
+Slipstream,Fungicyd,test,False
+Slug-Off,Moluskocyd,test,True
+SlugKiller granulki,Moluskocyd,test,False
+Sluggo Pro,Moluskocyd,test,False
+Slugicol 3 GB,Moluskocyd,dev,True
+Slugix 3 GB,Moluskocyd,dev,True
+Sluxx HP,Moluskocyd,test,True
+SmartFresh ProTabs,Regulator wzrostu,test,False
+Snacol 3 GB,Moluskocyd,test,True
+Snacol 5 GB,Moluskocyd,test,True
+Snajper 600 SC,Chwastobójczy,test,True
+Sneg 3 GB,Moluskocyd,test,True
+Sniper SL,Chwastobójczy,dev,False
+Society,Fungicyd,test,True
+Socrates,Chwastobójczy,test,False
+"SoilGuard 0,5 GR",Insektycyd,dev,True
+SoilGuard 1.5 GR,Insektycyd,test,True
+"SoilProtect 0,5 GR",Insektycyd,test,False
+Sokół Forte,Fungicyd,test,False
+Sokół Max,Fungicyd,test,True
+Solanis,Chwastobójczy,test,True
+Soleil 274 EC,Fungicyd,test,True
+Soleret 250 EC,Fungicyd,test,False
+Soleto 500 SC,Chwastobójczy,dev,True
+Soligor 425 EC,Fungicyd,test,True
+Solis Max 100 SC,Chwastobójczy,test,True
+Soltex Niezawodny SNAILMAX 05GB trutka na ślimaki w granulacie,Moluskocyd,test,True
+Soltex Niezawodny SuperMax GB,Moluskocyd,dev,False
+Solux 105 OD,Chwastobójczy,dev,True
+Somnus 500 SC,Chwastobójczy,dev,True
+Sonis,Regulator wzrostu,test,True
+Soratel,Fungicyd,test,False
+Soriale,Fungicyd,test,True
+Sorvin,Fungicyd,test,True
+Spade Duo Flexx,Chwastobójczy,test,False
+Spandis 54 WG,Chwastobójczy,dev,False
+Spanner 480 SC,Insektycyd,test,False
+Spannit 800 EC,Chwastobójczy,test,True
+Spark,Chwastobójczy,test,True
+Sparrow,Insektycyd,dev,True
+Sparviero,Insektycyd,test,True
+Spectrum Plus,Chwastobójczy,test,True
+Spekfree 430 SC,Fungicyd,test,True
+Spiculus,Chwastobójczy,test,False
+SpinTor 240 SC,Insektycyd,test,True
+SpinTor 480 SC,Insektycyd,test,True
+Spirotech,Fungicyd,test,False
+Sporax,Fungicyd,dev,False
+Spotlight Plus 060 EO,Chwastobójczy,test,True
+Springbok,Chwastobójczy,test,True
+Springbok Duo,Chwastobójczy,test,True
+Sprinter 350 SL,Chwastobójczy,test,False
+Spruzit Koncentrat Na Szkodniki EC,Insektycyd,dev,True
+Spruzit Spray Na Szkodniki AL,Insektycyd,dev,True
+Spruzit wolny od szkodników,Insektycyd,test,False
+Spyrale 475 EC,Fungicyd,test,True
+Squash 240 SC,Chwastobójczy,test,True
+Stabilan 400 SL,Regulator wzrostu,test,False
+Stabilan 750 SL,Regulator wzrostu,test,True
+Stakato 500 SC,Chwastobójczy,test,True
+Stallion 363 CS,Chwastobójczy,test,False
+Stampa,Fungicyd,dev,False
+Stapler 600 SL,Chwastobójczy,test,True
+Starane 333 EC,Chwastobójczy,dev,True
+Starane Forte,Chwastobójczy,test,False
+Starane Trawniki,Chwastobójczy,test,True
+Starfire 500 SC,Chwastobójczy,dev,True
+Starinta,Fungicyd,dev,False
+Starjet 250 SC,Fungicyd,test,True
+Starjet Super 250 SC,Fungicyd,dev,False
+Starpro 430 SC,Fungicyd,test,True
+Starship Max 100 SC,Chwastobójczy,test,True
+Stembolk,Regulator wzrostu,test,True
+Stemper 175 EC,Regulator wzrostu,dev,False
+Stiff NT 250 EC,Regulator wzrostu,dev,True
+Sting,Fungicyd,test,False
+Stokrotka,Fungicyd,test,False
+Stomp 400 SC,Chwastobójczy,test,False
+Stomp Aqua 455 CS,Chwastobójczy,test,False
+Stoper Grzybobójczy AE,Fungicyd,dev,True
+Storeguard,Regulator wzrostu,test,False
+Stretch,Chwastobójczy,test,True
+Strictor,Chwastobójczy,test,False
+Strobe 250 SC,Fungicyd,test,False
+Strongsar 480 SL,Regulator wzrostu,test,True
+Subigon,Fungicyd,dev,False
+Substral 3 w 1 Complete,Chwastobójczy,test,True
+Substral Kwiaty Kompleksowa Ochrona,"Fungicyd, Insektycyd",test,True
+Substral Kwiaty Kompleksowa Ochrona 2w1 AL,"Akarycyd, Fungicyd, Insektycyd",dev,False
+Substral Polysect Długo Działający,"Akarycyd, Insektycyd",test,False
+Substral Polysect Długo Działający Hobby Naturen,Insektycyd,test,True
+Substral Polysect Długo Działający Naturen,Insektycyd,test,True
+Substral Polysect Szeroki zakres owadów,"Akarycyd, Insektycyd",test,True
+Substral Saprol Naturen Hobby,Fungicyd,test,False
+Substral Saprol Naturen Ultra,Fungicyd,test,False
+Substral. Saprol Długo Działający. Rośliny Ozdobne,Fungicyd,test,True
+Successor 600 EC,Chwastobójczy,dev,True
+"Successor Tx 487,5 SE",Chwastobójczy,test,True
+Sugoi,Fungicyd,test,False
+Sula,Chwastobójczy,test,True
+Sulaflor 80 WG,Chwastobójczy,dev,False
+Sulbari,Fungicyd,test,False
+Sulcotrek 500 SC,Chwastobójczy,test,True
+Sulgran,Fungicyd,test,False
+Sulky,Fungicyd,test,True
+Sultan Top 500 SC,Chwastobójczy,dev,True
+Sumi-Alpha 050 EC,Insektycyd,test,True
+Sumicidin 050 EC,Insektycyd,dev,True
+Sumifly OD,Insektycyd,test,False
+Sumin Pasta Przeciw Zgryzaniu,Repelent,test,False
+Sunda,Chwastobójczy,test,True
+Sunfire 500 SC,Chwastobójczy,test,True
+Sunlight 50 SC,Chwastobójczy,test,True
+Super,Moluskocyd,test,False
+Super Cyper 500 EC,Insektycyd,test,True
+Superb 100 EC,Chwastobójczy,test,True
+Superherb 20 SG,Chwastobójczy,dev,True
+Superic 100 EC,Chwastobójczy,dev,True
+Supero 05 EC,Chwastobójczy,test,True
+Supersect 500 EC,Insektycyd,test,True
+Suprax,Fungicyd,test,True
+Supremum,Fungicyd,test,False
+Surrender,Fungicyd,test,False
+Surround WP Crop Protectant,Repelent,test,False
+Suvisio 200 SC,Insektycyd,test,False
+Swim,Regulator wzrostu,test,True
+"Switch 62,5 WG",Fungicyd,dev,True
+Syllit 544 SC,Fungicyd,dev,True
+Syllit 65 WP,Fungicyd,test,True
+Syrius 02 WS,Fungicyd,dev,True
+Syrius 200 EW,Fungicyd,test,False
+Syrius 250 EW,Fungicyd,test,True
+Systiva 333 FS,Fungicyd,dev,True
+Syzoks 250 SC,Fungicyd,dev,False
+Szabla 480 EC,Chwastobójczy,dev,True
+Szogun 10 EC,Chwastobójczy,test,True
+Taboo 500 SC,Fungicyd,test,True
+Tachigaren 70 WP,Fungicyd,test,True
+Tachigaren LS,Fungicyd,dev,False
+Taegro,Fungicyd,test,True
+Taifree,Insektycyd,test,False
+Taifun 360 SL,Chwastobójczy,test,False
+Taifun Hobby 360 SL,Chwastobójczy,test,False
+Taizza Plus 250 SC,Chwastobójczy,test,False
+Takoba 800 EC,Chwastobójczy,test,True
+Talius 200 EC,Fungicyd,test,True
+Talius Sad,Fungicyd,test,True
+Tamizan 040 OD,Chwastobójczy,test,True
+Tanaris,Chwastobójczy,test,True
+Tandus 200 EC,Chwastobójczy,test,True
+Tanger 600 SC,Chwastobójczy,dev,False
+Tapani 150 EC,Chwastobójczy,dev,True
+Tapinio,Regulator wzrostu,test,True
+Tarcza 060 FS,Fungicyd,dev,True
+Tarcza Plus 250 EW,Fungicyd,dev,True
+Tarcza Łan 250 EW,Fungicyd,test,True
+Tarcza Łan Extra 250 EW,Fungicyd,test,True
+Tarcznik Ultra PR,Insektycyd,test,True
+Targa 10 EC,Chwastobójczy,test,True
+Targa Max 10 EC,Chwastobójczy,test,True
+Targa Super 05 EC,Chwastobójczy,test,True
+Targa flo,Chwastobójczy,test,False
+Target 700 SC,Chwastobójczy,dev,True
+Target Insect Control Duo,Insektycyd,dev,True
+Target Ślimak Control,Moluskocyd,test,False
+Tarlicom,Chwastobójczy,test,False
+Tarracco 700 SC,Chwastobójczy,test,True
+Tartan 360-K,Chwastobójczy,test,False
+Tartan Super 360 SL,Chwastobójczy,test,False
+Tartaros,Fungicyd,dev,False
+Tastudia,Chwastobójczy,test,False
+Taurus 05 EC,Chwastobójczy,test,True
+Taxatum,Chwastobójczy,test,False
+Tayson 464 SL,Chwastobójczy,test,True
+Tazer 250 SC,Fungicyd,test,True
+Tazer Pro 300 SC,Fungicyd,dev,False
+Tazonit 200 SL,Insektycyd,test,False
+Tazoprym 500 SC,Chwastobójczy,test,False
+Tebaro 250 EW,Fungicyd,test,False
+Tebkin 250 EW,Fungicyd,test,True
+Tebu 250 EW,Fungicyd,test,True
+TebuGuard Plus,Fungicyd,test,True
+Tebucur,Fungicyd,dev,True
+Tebusha 250 EW,Fungicyd,dev,True
+Teda,Chwastobójczy,test,False
+Teflix,Insektycyd,test,False
+Tekno 500 SC,Chwastobójczy,test,False
+Teko 250,Fungicyd,test,False
+Telaron Alpha,Fungicyd,test,False
+Telaron Boost,Fungicyd,test,False
+Telaron Supra,Fungicyd,test,False
+Telavex,Chwastobójczy,test,False
+Teldor 500 SC,Fungicyd,test,True
+Telescope,Fungicyd,test,False
+Templier 750 WG,Chwastobójczy,test,True
+Temporis 015 EW,Insektycyd,test,True
+Temsa SC,Chwastobójczy,test,True
+Teppeki 50 WG,Insektycyd,test,True
+Terbusar 500 SC,Chwastobójczy,test,True
+Terbustar 500 SC,Chwastobójczy,dev,True
+Terbut 500 SC,Chwastobójczy,test,False
+Terbyne Extra,Chwastobójczy,test,False
+Tercel 16 WG,Fungicyd,test,True
+Tercero Duo 354 SG,Chwastobójczy,test,False
+Teridox 500 EC,Chwastobójczy,test,True
+Tern 750 EC,Fungicyd,test,True
+Tern Turbo 750 EC,Fungicyd,test,True
+Tesanto,Fungicyd,test,False
+Tetris,Fungicyd,dev,True
+Texas 500 SC,Chwastobójczy,test,False
+Tezosar 500 SC,Chwastobójczy,test,True
+Tezuma 625 WG,Fungicyd,test,True
+Thesorus 460 EC,Fungicyd,test,True
+Thiopron,Fungicyd,test,False
+Thurinox,Insektycyd,test,True
+Tiara 800 EC,Chwastobójczy,test,False
+Tiff 040 OD,Chwastobójczy,test,True
+Tilmor 240 EC,Fungicyd,dev,True
+Timeline FX,Chwastobójczy,test,False
+Tioflow,Fungicyd,test,False
+Tiron 200 EC,Chwastobójczy,dev,True
+Titus 25 WG,Chwastobójczy,test,True
+Tobias Extra 250 EW,Fungicyd,test,False
+Tobias-Pro 250 EW,Fungicyd,test,True
+Tocata Extra,Fungicyd,dev,False
+Tofino,Insektycyd,test,False
+Tokama,Fungicyd,test,False
+Tokura 50 EW,Fungicyd,test,False
+Toledo 250 EW,Fungicyd,test,True
+Toledo Extra 430 SC,Fungicyd,test,True
+Tolurex 500 SC,Chwastobójczy,test,True
+Toluron 700 SC,Chwastobójczy,dev,True
+Toluso,Chwastobójczy,test,True
+Tomahawk 200 EC,Chwastobójczy,test,True
+Tomigan Antra 250 EC,Chwastobójczy,test,True
+"Tomigan Forte 102,5 SE",Chwastobójczy,test,True
+Tomigan S 250 EC,Chwastobójczy,test,True
+Tonale,Chwastobójczy,test,True
+Tonki 50 EW,Fungicyd,test,True
+Tonus 100 EC,Insektycyd,test,False
+Topas 100 EC,Fungicyd,test,True
+Toper,Fungicyd,test,False
+Topgun 050 CS,Insektycyd,test,True
+Topkat,Chwastobójczy,test,True
+Topoxar 250 EW,Fungicyd,test,False
+Topper 10 ST,Regulator wzrostu,test,True
+Toprex 375 SC,"Fungicyd, Regulator wzrostu",dev,True
+Toraya 50 SG,Chwastobójczy,test,True
+Torero 500 SC,Chwastobójczy,test,True
+Tores 250 EC,Fungicyd,test,True
+Torso SC,Chwastobójczy,test,True
+Toscana 75 WG,Chwastobójczy,test,True
+Toscana Top 75 WG,Chwastobójczy,test,False
+Toto 75 SG,Chwastobójczy,test,False
+Touchdown Premium 360 SL,Chwastobójczy,test,True
+Trailer 750 WG,Chwastobójczy,test,False
+Tranbar,Fungicyd,test,False
+Traper 250 EC,Fungicyd,test,True
+Trawers,Chwastobójczy,test,False
+Traxos 50 EC,Chwastobójczy,test,True
+Trebon 30 EC,Insektycyd,dev,True
+Tregus 500 EC,Regulator wzrostu,test,True
+Tregus Twist 250 EC,Regulator wzrostu,dev,False
+Treol 770 EC,"Akarycyd, Insektycyd",test,True
+Trepach,Chwastobójczy,test,True
+Treso,Fungicyd,dev,True
+Tresser 050 FS,Fungicyd,test,True
+Trexstar 250 EC,Regulator wzrostu,test,True
+Trianum-G,Fungicyd,test,True
+Trianum-P,Fungicyd,test,True
+Tribe 75 WG,Chwastobójczy,dev,True
+Triben Super 50 SG,Chwastobójczy,test,True
+Tribex 75 WG,Chwastobójczy,test,False
+Tricera 480 EC,Chwastobójczy,test,False
+Triclo,Chwastobójczy,test,False
+Trico,Repelent,dev,True
+Trico Silva,Repelent,test,False
+Tricoten WP,Fungicyd,test,False
+Tridox 050 FS,Fungicyd,test,True
+Tridus 250 EC,Regulator wzrostu,dev,True
+Triforce,Chwastobójczy,test,False
+Trigof 50 FS,Fungicyd,test,True
+Trilubel,"Fungicyd, Regulator wzrostu",test,False
+Trimaxx 175 EC,Regulator wzrostu,test,False
+TrimetGuard,Chwastobójczy,test,True
+Trinity 590 SC,Chwastobójczy,test,True
+Trinity Pro 400 SC,Chwastobójczy,test,False
+Trion 250 EW,Fungicyd,test,True
+"Tripali 27,1 WG",Chwastobójczy,test,True
+Tristar 50 SG,Chwastobójczy,test,True
+Triter 050 FS,Fungicyd,test,True
+"Trivino 599,5 SC",Chwastobójczy,dev,False
+Troping 700 WG,Chwastobójczy,dev,True
+Trovoris,Fungicyd,dev,True
+Trustee Hi-Aktiv SL,Chwastobójczy,test,False
+Trustee Xtra 450 SL,Chwastobójczy,dev,False
+Tsunami 200 SL,Insektycyd,test,False
+Tucana,Fungicyd,dev,True
+Tudor 114 OD,Chwastobójczy,test,True
+Turango 250 EC,Chwastobójczy,test,False
+TurboPropyz SC,Chwastobójczy,test,False
+Turret 60,Fungicyd,test,True
+Tuta Pro Press,Atraktant,test,False
+Tutatec,Atraktant,test,True
+Twinkle,Fungicyd,test,False
+Tyberius 200 EW,Fungicyd,dev,False
+Tyberius 250 EW,Fungicyd,test,True
+Tyrion 200 SE,Chwastobójczy,test,True
+Tytan 75 SG,Chwastobójczy,dev,False
+Ukulele 500 SC,Chwastobójczy,test,True
+Ultegra 050 SC,Chwastobójczy,test,True
+Ultraca 250 EC,Fungicyd,test,False
+Ultracent 460 EC,Fungicyd,test,False
+Ultralegend 250 EC,Fungicyd,test,True
+Ulysses 430 SC,Fungicyd,test,True
+Umbret 750 EC,Fungicyd,test,True
+Undito 650 WG,Chwastobójczy,test,False
+Unix 75 WG,Fungicyd,dev,True
+Uppercut 30 EC,Insektycyd,test,True
+Upton 050 SC,Chwastobójczy,test,True
+Uri,Chwastobójczy,test,False
+V-Dim 240 EC,Chwastobójczy,dev,True
+V-Sate 500 SC,Chwastobójczy,dev,False
+V-Tron,Chwastobójczy,test,True
+V10,Środek mikrobiologiczny,test,True
+V5,Środek mikrobiologiczny,test,True
+Vaita,Fungicyd,test,False
+Valcure,Fungicyd,test,False
+Valdor Flex,Chwastobójczy,test,True
+Valentia 102 SE,Chwastobójczy,test,True
+Valor 250 EC,Fungicyd,test,True
+Vangard 75 WG,Fungicyd,test,True
+Vannes,Chwastobójczy,test,False
+Variano Xpro 190 EC,Fungicyd,dev,True
+Variant 500 SC,Chwastobójczy,test,False
+Vaxiplant SL,Stymulator odporności,test,True
+Vayo,Fungicyd,test,False
+Vazanti,Fungicyd,test,False
+Vega,Chwastobójczy,test,False
+Velifer,Insektycyd,dev,True
+Velmeri 500 WG,Insektycyd,test,False
+Velogy Plus,Fungicyd,test,False
+Velonta Plus,Regulator wzrostu,test,True
+Velorum,Fungicyd,test,False
+Veludo 450 WG,Fungicyd,test,True
+Velum Prime,Nematocyd,test,True
+Vendetta 525 SC,Fungicyd,test,True
+Ventoux 430 SC,Fungicyd,test,True
+Ventto 040 OD,Chwastobójczy,test,True
+Venzar 500 SC,Chwastobójczy,test,True
+Venzar 80 WP,Chwastobójczy,dev,True
+Verben,Fungicyd,test,True
+Vergil 100 EC,Chwastobójczy,test,False
+Verimark 200 SC,Insektycyd,test,True
+Vermeil 700 SG,Chwastobójczy,test,True
+Verydor,Fungicyd,dev,True
+Vesticor 200 SC,Insektycyd,test,False
+VextaDim 240 EC,Chwastobójczy,dev,True
+VextaMitron 700 SC,Chwastobójczy,test,True
+Viares,Insektycyd,test,False
+Vibrance 500 FS,Fungicyd,test,True
+Vibrance Duo,Fungicyd,dev,True
+Vibrance Duo 050 FS,Fungicyd,test,True
+Vibrance Gold 100 FS,Fungicyd,test,True
+Vibrance Opti,Fungicyd,test,True
+Vibrance Pro,Fungicyd,test,True
+Vibrance Star,Fungicyd,test,True
+Vibrance Star 070 FS,Fungicyd,test,True
+Vibrance Trio 060 FS,Fungicyd,test,True
+Victosar 250 EW,Fungicyd,test,True
+Victus 040 OD,Chwastobójczy,test,True
+Vidal 30 OD,Chwastobójczy,dev,False
+Vigofun 250 EC,Fungicyd,dev,True
+Viking 75 WG,Chwastobójczy,test,False
+Viking Delta 550 SC,Chwastobójczy,test,False
+Viking Max 80 WG,Chwastobójczy,dev,False
+Vintec,Fungicyd,test,True
+Violan 500 SC,Chwastobójczy,test,True
+Viper,Chwastobójczy,test,True
+Virid 250 EC,Fungicyd,dev,True
+Visigoth 100 SC,Chwastobójczy,test,False
+VitiProtect,Fungicyd,test,False
+VitiSan,Fungicyd,test,False
+Vitissimo,Fungicyd,test,True
+Vitong,Chwastobójczy,test,False
+Vitrol GB,Moluskocyd,test,True
+Vivando,Fungicyd,test,True
+Vivendi 300 SL,Chwastobójczy,test,False
+Volare,Fungicyd,test,False
+Voliam,Insektycyd,test,True
+Volkete Max,Insektycyd,test,False
+Volt 306 SE,Chwastobójczy,dev,True
+Vorona 500 SC,Fungicyd,dev,False
+Voyager,Fungicyd,test,False
+Vulcanus,Chwastobójczy,dev,True
+Vynyty Tuta Press,Atraktant,test,False
+WAM Extra PA,Repelent,test,False
+Wadera 300 EC,Fungicyd,dev,True
+Wadera Extra 240 EC,Fungicyd,test,False
+Walkover Trio,Chwastobójczy,test,False
+Wasan,Fungicyd,dev,False
+Wezen 250 EC,Fungicyd,test,True
+Whitable,Fungicyd,test,True
+Wicher 500 SC,Chwastobójczy,test,True
+Wikary 200 EC,Chwastobójczy,test,True
+Winby,Fungicyd,test,True
+Windsar 250 EC,Regulator wzrostu,test,True
+"Wing P 462,5 EC",Chwastobójczy,test,True
+Winnetou 20 WG,Chwastobójczy,test,True
+Winnetou Max 20 WG,Chwastobójczy,test,False
+Wirtuoz Pro,Fungicyd,dev,True
+Wish Top,Chwastobójczy,test,False
+Wiwat 250 EC,Chwastobójczy,test,False
+Wizard,Chwastobójczy,dev,False
+Wizjer 50 EC,Chwastobójczy,test,True
+Wolfram 100 SC,Chwastobójczy,test,False
+Wyczyn 6 WG,Chwastobójczy,test,False
+X-MET Twist 60 EC,Fungicyd,dev,True
+X-Met 100 SL,Fungicyd,test,True
+Xabrax,Chwastobójczy,dev,False
+Xanadu,Chwastobójczy,test,True
+Xapiro 05 SC,Akarycyd,test,True
+Xedamint,Regulator wzrostu,test,False
+Xedathane-HN,Fungicyd,test,True
+XenTari WG,Insektycyd,test,True
+Xerton,Chwastobójczy,test,True
+Xilon,Fungicyd,test,True
+Xiren GB,Moluskocyd,dev,True
+Xiren HG GB,Moluskocyd,test,False
+Xiren TS GB,Moluskocyd,test,False
+Xiren na Ślimaki,Moluskocyd,test,False
+Yanarox,Chwastobójczy,dev,False
+Yearling,Fungicyd,test,False
+Yodo 100 OD,Chwastobójczy,dev,True
+Yukon,Fungicyd,test,True
+Zaftra AZT 250 SC,Fungicyd,test,True
+Zaftra SC,Fungicyd,test,True
+Zakeo 250 SC,Fungicyd,test,True
+Zakopan,Fungicyd,test,False
+Zampro Pro,Fungicyd,test,False
+Zamzar,Chwastobójczy,test,True
+Zantara 216 EC,Fungicyd,test,True
+Zaprawa Domnic 060 FS,Fungicyd,test,True
+Zaprawa Nasienna 050 FS,Fungicyd,test,False
+Zaprawa Nasienna D,Fungicyd,test,False
+Zaprawa Sarfun 025 FS,Fungicyd,test,True
+Zaprawa Zbożowa Orius 060 FS,Fungicyd,test,True
+Zaprawa Zbożowa Orius Extra 02 WS,Fungicyd,test,True
+Zaprawian 050 FS,Fungicyd,test,True
+Zarolis,Fungicyd,dev,False
+Zato 50 WG,Fungicyd,test,False
+Zbierz 250 EC,Fungicyd,dev,True
+"Zeango 562,5 WG",Chwastobójczy,dev,False
+Zedix 480 EC,Chwastobójczy,dev,False
+Zemax 40 SL,Chwastobójczy,dev,False
+Zenby,Fungicyd,test,True
+Zeppos,Chwastobójczy,test,False
+Zestlink,Chwastobójczy,test,False
+Zetrola 100 EC,Chwastobójczy,test,True
+Zeus 208 WG,Chwastobójczy,test,False
+Zevio,Chwastobójczy,test,False
+Zevomo,Fungicyd,dev,False
+Ziarno Zatrute Fosforkiem Cynkowym 01 AB,Rodentycyd,test,True
+Zignal 500 SC,Fungicyd,test,True
+Zingaro Extra 250 SC,Fungicyd,test,False
+Zintal,Chwastobójczy,test,False
+Zintal Forte,Chwastobójczy,test,False
+Ziper 700 SC,Chwastobójczy,test,False
+Zizan 500 SC,Fungicyd,test,True
+Znachor 500 SC,Chwastobójczy,test,True
+Zoomba 469 SC,Fungicyd,test,True
+Zorro 300 SL,Chwastobójczy,test,True
+Zorvec Enicade,Fungicyd,test,True
+Zorvec Entecta,Fungicyd,test,False
+Zoxi,Fungicyd,test,False
+Zoxis 250 SC,Fungicyd,test,True
+Zypar,Chwastobójczy,test,True
+Złotosar 500 SC,Chwastobójczy,test,True
+Łucznik,Chwastobójczy,dev,True
+ŚlimKat GB,Moluskocyd,test,False
+Ślimak Bloker,Moluskocyd,test,False
+Ślimakol Ultra,Moluskocyd,test,False
+Ślimatox 5 GB,Moluskocyd,test,True
+Ślimatox Fe,Moluskocyd,test,False
+Ślimax Agro Plus GB,Moluskocyd,test,True

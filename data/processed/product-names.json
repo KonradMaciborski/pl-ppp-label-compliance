@@ -1,0 +1,611 @@
+{
+ "tilt250ec": {
+  "name": "Tilt 250 EC",
+  "judgement": "not_in_register",
+  "note": "Tilt 250 EC to dawna nazwa preparatu z propikonazolem, Nil 250 EC i ILA 250 EC to inne środki."
+ },
+ "karatezeon": {
+  "name": "Karate Zeon",
+  "judgement": "ambiguous",
+  "note": "Bez podanej mocy pasują zarówno Karate Zeon 050 CS I 100 CS. "
+ },
+ "bacara90ew": {
+  "name": "Bacara 90 EW",
+  "judgement": "not_in_register",
+  "note": "Bacara Next to inna nazwa handlowa, Brak podanego wariantu Bacara 90."
+ },
+ "switch62.5wg": {
+  "name": "Switch 62.5 WG",
+  "judgement": "same",
+  "note": "Moc zapisana z kropką zamiast przecinka. ",
+  "register_key": "switch62,5wg",
+  "register_name": "Switch 62,5 WG"
+ },
+ "coragen20sc": {
+  "name": "Coragen 20 SC",
+  "judgement": "not_in_register",
+  "note": "Coragen 20 SC to nazwa z węgierskiego zezwolenia. Polski Coragen 200 SC również zawiera 200g na litr  chlorantraniliprolu "
+ },
+ "basagran600sl": {
+  "name": "Basagran 600 SL",
+  "judgement": "other_strength",
+  "note": "W rejestrze jest 480 SL."
+ },
+ "ridomilgoldmz68wg": {
+  "name": "Ridomil Gold MZ 68 WG",
+  "judgement": "not_in_register",
+  "note": "Ridomil Gold MZ 68 WG to nazwa z Filipin, w polskim wykazie jest Ridomil Gold MZ 67,8 WG.  "
+ },
+ "roundup": {
+  "name": "Roundup",
+  "judgement": "ambiguous",
+  "note": "Do skrótu pasują: Roundup 360 SL i 360 Plus. Brakuje oznaczenia wariantu  "
+ },
+ "chlorotalonil500sc": {
+  "name": "Chlorotalonil 500 SC",
+  "judgement": "substance",
+  "note": "Chlorotalonil, dopisek 500 SC nie wskazuje jednej nazwy handlowej."
+ },
+ "sulfohcaptan": {
+  "name": "Sulfoh Captan",
+  "judgement": "not_in_register",
+  "note": "Captan raczej oznacza kaptan. Brak środka o pełnej nazwie Sulfoh Captan."
+ },
+ "bakar200ec": {
+  "name": "Bakar 200 EC",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "zato530sc": {
+  "name": "Zato 530 SC",
+  "judgement": "other_strength",
+  "note": null
+ },
+ "deciszx50wg": {
+  "name": "Decis Zx 50 WG",
+  "judgement": "not_in_register",
+  "note": "W rejestrze nie ma wariantu Decis ZX. Nie ma podstaw do wyboru innego preparatu z serii Decis."
+ },
+ "fastac50ec": {
+  "name": "Fastac 50 EC",
+  "judgement": "not_in_register",
+  "note": "Fastac 50 EC to nazwa z litewskiego zezwolenia, w Polsce był Fastac 100 EC z terminem stosowania do 31.05.2022"
+ },
+ "basudin600ew": {
+  "name": "Basudin 600 EW",
+  "judgement": "not_in_register",
+  "note": "Dawny preparat z diazynonem,brak w sprawdzanym rejestrze."
+ },
+ "chlorothalonil500sc": {
+  "name": "Chlorothalonil 500 SC",
+  "judgement": "substance",
+  "note": "Chlorotalonil: dopisek 500 SC nie wskazuje jednej nazwy handlowej."
+ },
+ "acrobatzw940sc": {
+  "name": "Acrobat ZW 940 SC",
+  "judgement": "not_in_register",
+  "note": "Acrobat MZ 69 WG ma inny człon nazwy i moc i formę"
+ },
+ "bacara90wg": {
+  "name": "Bacara 90 WG",
+  "judgement": "not_in_register",
+  "note": "Bacara Next to inna nazwa handlowa. Brak wariantu dla Bacary 90"
+ },
+ "deciszlp100sl": {
+  "name": "Decis Zlp 100 SL",
+  "judgement": "not_in_register",
+  "note": "Wariant Decis Zlp nie figuruje w rejestrze. Różni się też moc "
+ },
+ "fastac10ec": {
+  "name": "Fastac 10 EC",
+  "judgement": "not_in_register",
+  "note": "Fastac 10 EC to nazwa używana w Kolumbii. W Polsce był Fastac 100 EC z terminem stosowania do 31.05.2022. "
+ },
+ "deciszlp240ec": {
+  "name": "Decis Zlp 240 EC",
+  "judgement": "not_in_register",
+  "note": " wariant Decis Zlp nie figuruje w rejestrze"
+ },
+ "proline": {
+  "name": "Proline",
+  "judgement": "uncertain",
+  "note": "W Polsce jest Proline Max 460 EC, za granicą występuje też Proline 275. Brakuje danych do rozróżnienia tych produktów."
+ },
+ "deciszlp2,5ec": {
+  "name": "Decis Zlp 2,5 EC",
+  "judgement": "uncertain",
+  "note": "Moc i forma odpowiadają dawnemu Decis 2,5 EC, ale doradca dodał Zlp  "
+ },
+ "teldor535sc": {
+  "name": "Teldor 535 SC",
+  "judgement": "other_strength",
+  "note": null
+ },
+ "sanum": {
+  "name": "Sanum",
+  "judgement": "uncertain",
+  "note": "Możliwa literówka w nazwie Sanium, brakuje oznaczenia wariantu "
+ },
+ "sultan500sc": {
+  "name": "Sultan 500 SC",
+  "judgement": "not_in_register",
+  "note": "Zagraniczny Sultan 500 SC zawiera metazachlor, Polski Sultan Top 500 SC zawiera także chinomerak."
+ },
+ "thiovitjet80wg": {
+  "name": "Thiovit Jet 80 WG",
+  "judgement": "not_in_register",
+  "note": "Nazwa zagraniczna."
+ },
+ "pallas75wg": {
+  "name": "Pallas 75 WG",
+  "judgement": "not_in_register",
+  "note": "Bułgarski Pallas 75 WG miał w Polsce pozwolenie na handel równoległy pod nazwą Palemon 75 WG. Pallas 100 EC to inny wariant."
+ },
+ "karatezeon5cs": {
+  "name": "Karate Zeon 5 CS",
+  "judgement": "not_in_register",
+  "note": "Karate Zeon 5 CS to nazwa z węgierskiego zezwolenia. Polski Karate Zeon 050 CS również zawiera 50 gramów na lirt lambda-cyhalotryny."
+ },
+ "basagranforte333sl": {
+  "name": "Basagran Forte 333 SL",
+  "judgement": "not_in_register",
+  "note": "Basagran Forte to odrębna nazwa handlowa w rejestrze jest Basagran 480 SL."
+ },
+ "karatezeon50cs": {
+  "name": "Karate Zeon 50 CS",
+  "judgement": "same",
+  "note": null,
+  "register_key": "karatezeon050cs",
+  "register_name": "Karate Zeon 050 CS"
+ },
+ "prothioconazole": {
+  "name": "Prothioconazole",
+  "judgement": "substance",
+  "note": "podano angielską nazwę substancji."
+ },
+ "bakar3fusion": {
+  "name": "Bakar 3 Fusion",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "fusiladeforte200ec": {
+  "name": "Fusilade Forte 200 EC",
+  "judgement": "other_strength",
+  "note": "W rejestrze jest 150 EC."
+ },
+ "bukat70wg": {
+  "name": "Bukat 70 WG",
+  "judgement": "other_strength",
+  "note": null
+ },
+ "brennerflexi": {
+  "name": "Brenner Flexi",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "bakarzi": {
+  "name": "Bakarzi",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "amistarextra280sc": {
+  "name": "Amistar Extra 280 SC",
+  "judgement": "not_in_register",
+  "note": "Za granicą występuje Amistar Xtra 280 S.C. w polsce brak takiej pozycji w rejestrze"
+ },
+ "sulfohd72,5wp": {
+  "name": "Sulfohd 72,5 WP",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "cevino75sg": {
+  "name": "Cevino 75 SG",
+  "judgement": "other_strength",
+  "note": "termin stosowania upłynął 10.12.2026"
+ },
+ "krezoximmep": {
+  "name": "Krezoxim-Mep",
+  "judgement": "substance",
+  "note": "Prawdopodobnie chodzi o krezoksym metylu"
+ },
+ "falara": {
+  "name": "Falara",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "lexer": {
+  "name": "Lexer",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "sparta150ec": {
+  "name": "Sparta 150 EC",
+  "judgement": "ambiguous",
+  "note": "W bazie są Sparta 200 EC 250 EW, a moc 150 nie pasuje do żadnego z nich."
+ },
+ "amistaropti400sc": {
+  "name": "Amistar Opti 400 SC",
+  "judgement": "other_strength",
+  "note": "Termin stosowania upłynął 20.05.2020.  "
+ },
+ "bokashiprotect": {
+  "name": "Bokashi Protect",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "bokashibiospray": {
+  "name": "Bokashi Bio-Spray",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "bromotrion75wg": {
+  "name": "Bromotrion 75 WG",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "cantus150ew": {
+  "name": "Cantus 150 EW",
+  "judgement": "other_strength",
+  "note": "Zawiera 500 gramów na kg boskalidu i ma formę WG. Doradca podał 150 ew"
+ },
+ "dodonis400sc": {
+  "name": "Dodonis 400 SC",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "fenomen105ec": {
+  "name": "Fenomen 105 EC",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "flexi480sc": {
+  "name": "Flexi 480 SC",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "lukas400sc": {
+  "name": "Lukas 400 SC",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "soligren4s": {
+  "name": "Soligren 4S",
+  "judgement": "uncertain",
+  "note": "Soligor 425 EC pasuje do pytania o rynchosporiozę. Różni się nazwa i oznaczenie 4S  "
+ },
+ "bifenazat480sl": {
+  "name": "Bifenazat 480 SL",
+  "judgement": "substance",
+  "note": "Bifenazat to substancja czynnabrakuje mi podstaw, żeby przypisać tę nazwę do Floramite 240 SC."
+ },
+ "bokashi": {
+  "name": "Bokashi",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "delta200s.c": {
+  "name": "Delta 200 S.C.",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "decisprotectplus500sc": {
+  "name": "Decis Protect Plus 500 SC",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "incorn200sc": {
+  "name": "Incorn 200 SC",
+  "judgement": "uncertain",
+  "note": "podobna nazwa z rejestu: Inecor 200 SC"
+ },
+ "pirimor250ec": {
+  "name": "Pirimor 250 EC",
+  "judgement": "other_strength",
+  "note": null
+ },
+ "inazuma100ec": {
+  "name": "Inazuma 100 EC",
+  "judgement": "other_strength",
+  "note": null
+ },
+ "krezotaktiv": {
+  "name": "Krezot-Aktiv",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "ridomilgoldmega": {
+  "name": "Ridomil Gold Mega",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "bromotrion500sc": {
+  "name": "Bromotrion 500 SC",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "bokashistarterbio70": {
+  "name": "Bokashi Starter Bio-70",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "buhar": {
+  "name": "Buhar",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "bokashin": {
+  "name": "Bokashin",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "deciszg100cs": {
+  "name": "Decis ZG 100 CS",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "decisprotectplus50wg": {
+  "name": "Decis Protect Plus 50 WG",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "deciszxpro": {
+  "name": "Decis ZX Pro",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "deciszielonymix0,5l/l": {
+  "name": "Decis Zielony Mix 0,5 l/l",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "deltaecho200od": {
+  "name": "Delta Echo 200 OD",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "spirotetramat": {
+  "name": "Spirotetramat",
+  "judgement": "substance",
+  "note": null
+ },
+ "sulfohd800sc": {
+  "name": "Sulfohd 800 SC",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "diquitop250ec": {
+  "name": "Diquitop 250 EC",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "diquitop200sl": {
+  "name": "Diquitop 200 SL",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "bifenox": {
+  "name": "Bifenox",
+  "judgement": "substance",
+  "note": "podano angielską nazwę substancji."
+ },
+ "deciszx": {
+  "name": "Decis Zx",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "steward350cs": {
+  "name": "Steward 350 CS",
+  "judgement": "other_strength",
+  "note": null
+ },
+ "talent24ec": {
+  "name": "Talent 24 EC",
+  "judgement": "not_in_register",
+  "note": "Nazwa zagraniczna"
+ },
+ "sylit65wp": {
+  "name": "Sylit 65 WP",
+  "judgement": "same",
+  "note": "W nazwie pominięto drugą literę 'l' ale moc i forma są zgodne.",
+  "register_key": "syllit65wp",
+  "register_name": "Syllit 65 WP"
+ },
+ "syllit400sc": {
+  "name": "Syllit 400 SC",
+  "judgement": "not_in_register",
+  "note": "Wzięte z węgierskiego zezwolenia"
+ },
+ "curzatecu49,5wg": {
+  "name": "Curzate Cu 49,5 WG",
+  "judgement": "other_strength",
+  "note": "podano wg zamiast wp"
+ },
+ "deciszielonyogród0,5ec": {
+  "name": "Decis Zielony Ogród 0,5 EC",
+  "judgement": "not_in_register",
+  "note": "róznice w nazwie mocy i formie"
+ },
+ "deciszłoty2,5wg": {
+  "name": "Decis Złoty 2,5 WG",
+  "judgement": "not_in_register",
+  "note": "Brak wariantu Decis Złoty. Dawny Decis 2,5 EC miał inną formę."
+ },
+ "input460sc": {
+  "name": "Input 460 SC",
+  "judgement": "other_strength",
+  "note": "sc zamiast EC"
+ },
+ "amistargoldmax": {
+  "name": "Amistar Gold Max",
+  "judgement": "ambiguous",
+  "note": "Nazwa łączy dwa różne preparaty, które mają różny skład: Amistar Gold i Max."
+ },
+ "lumax537.5se": {
+  "name": "Lumax 537.5 SE",
+  "judgement": "same",
+  "note": "kropka zamiast przecinka",
+  "register_key": "lumax537,5se",
+  "register_name": "Lumax 537,5 SE"
+ },
+ "carnadine200sp": {
+  "name": "Carnadine 200 SP",
+  "judgement": "other_strength",
+  "note": "podano SP zamiast SL."
+ },
+ "copforceextra65wg": {
+  "name": "Copforce Extra 65 WG",
+  "judgement": "other_strength",
+  "note": null
+ },
+ "kumar": {
+  "name": "Kumar",
+  "judgement": "not_in_register",
+  "note": "Kumar wzięty z niemieckiego rejestru"
+ },
+ "beloukha684ec": {
+  "name": "Beloukha 684 EC",
+  "judgement": "other_strength",
+  "note": "Doradca podał 684 zamiast 680."
+ },
+ "spruzitkonzentrat": {
+  "name": "Spruzit Konzentrat",
+  "judgement": "not_in_register",
+  "note": "niemiecka nazwa handlowa"
+ },
+ "nealta200sc": {
+  "name": "Nealta 200 SC",
+  "judgement": "other_strength",
+  "note": null
+ },
+ "betanaltandem": {
+  "name": "Betanal Tandem",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "taurus500sc": {
+  "name": "Taurus 500 SC",
+  "judgement": "not_in_register",
+  "note": "Podany to fungicyd z RPA z iprdionem, polski taurus to herbicyd"
+ },
+ "opus": {
+  "name": "Opus",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "pirlina250ec": {
+  "name": "Pirlina 250 EC",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "agrostroj": {
+  "name": "Agrostroj",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "atlantis3,6od": {
+  "name": "Atlantis 3,6 OD",
+  "judgement": "other_strength",
+  "note": "Wśród podanych kandydatów tylko Atlantis 12 OD ma formę OD. Moc jest inna."
+ },
+ "kapitan250sc": {
+  "name": "Kapitan 250 SC",
+  "judgement": "not_in_register",
+  "note": "Capitan 250 EW różni się nazwą i formą. Przykład z kwieciakiem jabłkowcem nie potwierdza dopasowania."
+ },
+ "ceratop": {
+  "name": "Ceratop",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "puma25ec": {
+  "name": "Puma 25 EC",
+  "judgement": "not_in_register",
+  "note": "W wykazie jest Puma Uniwersal 069 EW. Różni się nazwa handlowa, moc i forma."
+ },
+ "puma100ec": {
+  "name": "Puma 100 EC",
+  "judgement": "not_in_register",
+  "note": "W wykazie jest Puma Uniwersal 069 EW. Różni się nazwa handlowa, moc i forma."
+ },
+ "agroston300sl": {
+  "name": "Agroston 300 SL",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "basagranforte100sl": {
+  "name": "Basagran Forte 100 SL",
+  "judgement": "not_in_register",
+  "note": " Basagran Forte to odrębna nazwa handlowa. W rejestrze jest Basagran 480 SL  "
+ },
+ "chlorocholinechloride": {
+  "name": "Chlorocholinechloride",
+  "judgement": "substance",
+  "note": null
+ },
+ "mistrer50sc": {
+  "name": "Mistrer 50 SC",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "picolina500sc": {
+  "name": "Picolina 500 SC",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "kaptan": {
+  "name": "Kaptan",
+  "judgement": "substance",
+  "note": "Wiele form, nie podano nawy handlowej."
+ },
+ "calcifert": {
+  "name": "Calcifert",
+  "judgement": "not_in_register",
+  "note": "Chyba nawóz"
+ },
+ "chlorcholinchloride": {
+  "name": "Chlorcholinchloride",
+  "judgement": "substance",
+  "note": "regulator wzrostu"
+ },
+ "reglos250ec": {
+  "name": "Reglos 250 EC",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "dithanem45": {
+  "name": "Dithane M45",
+  "judgement": "not_in_register",
+  "note": null
+ },
+ "funguran50wp": {
+  "name": "Funguran 50 WP",
+  "judgement": "ambiguous",
+  "note": null
+ },
+ "ometextra": {
+  "name": "Omet Extra",
+  "judgement": "same",
+  "note": "Pominięto jedno 'r' w nawie.",
+  "register_key": "ormetextra",
+  "register_name": "Ormet Extra"
+ },
+ "tarczaŋn250ew": {
+  "name": "Tarcza Ŋn 250 EW",
+  "judgement": "same",
+  "note": "zapis złowa \"łan\" zniekształcony",
+  "register_key": "tarczałan250ew",
+  "register_name": "Tarcza Łan 250 EW"
+ },
+ "triton200ec": {
+  "name": "Triton 200 EC",
+  "judgement": "same",
+  "note": null,
+  "register_key": "tiron200ec",
+  "register_name": "Tiron 200 EC"
+ },
+ "nixon50sg+rincon25sg+asystent+": {
+  "name": "Nixon 50 SG + RINCON 25 SG + Asystent+",
+  "judgement": "uncertain",
+  "note": "Nixon 50 i Rincon 25 to herbicydy, ale z inną substacnją czynną"
+ }
+}

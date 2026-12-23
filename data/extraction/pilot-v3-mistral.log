@@ -1,0 +1,52 @@
+pilot-v3-mistral mistralai/Mistral-Small-4-119B-2603 documents to do: 50 missing text: 0
+Kanemite 150 SC - ET 30-07-2025 stop 0.005189 parse ok
+Prev-Gold Garden - ET 27-03-2025 stop 0.00235 parse ok
+Isomate CTT - ET 20-08-2024 stop 0.001085 parse ok
+Serenade ASO - ET 10-10-2025 stop 0.011959 parse ok
+Solux 105 OD - ET 12-06-2026 stop 0.001502 parse ok
+Maister Power 42,5 OD - ET 10-09-2025 stop 0.00209 parse ok
+Minstrel - ET 26-11-2025 stop 0.001792 parse ok
+Liskam 500 SC - ET 17-12-2024 stop 0.00137 parse ok
+Goltix Titan 565 SC - ET 23-07-2025 stop 0.001828 parse ok
+Rassel 100 SC - ET 02-02-2023 stop 0.004162 Expecting ',' delimiter: line 119 column 22 (char 7264)
+MET-NEX 500 SC - ET 21-05-2024 stop 0.001611 parse ok
+Lifter - ET 04-11-2021 stop 0.001585 parse ok
+Saracen Delta 550 SC - ET 15-10-2025 stop 0.003146 parse ok
+Pendifin 400 SC - ET 29-10-2025 stop 0.001748 parse ok
+Ranger 100 OD - ET 27-02-023 stop 0.001715 parse ok
+Randacol 680 EC - ET 30-10-2025 stop 0.002642 parse ok
+Kivi 040 SC - ET 12-12-2023 stop 0.001452 parse ok
+Premier 300 SL - ET 26-10-2023 stop 0.001633 parse ok
+Maister 310 WG - ET 12-03-2025 stop 0.002824 parse ok
+Hercyd 306 SE - ET 10-10-2022 stop 0.002709 parse ok
+Diablo 306 SE - ET 30-06-2025 stop 0.001655 parse ok
+Albion 240 EC - ET 17-09-2026 stop 0.001914 parse ok
+Siarkol Extra 80 WP zast.nieprof - ET 17-12-2024 stop 0.006762 parse ok
+Astron X 70 WG - ET 23-07-2025 stop 0.002282 parse ok
+Breego - ET 05-10-2026 stop 0.00157 parse ok
+Flosul - ET 25-02-2026 stop 0.006071 Expecting ',' delimiter: line 83 column 20 (char 5435)
+Belanty - ET 29-12-2021 stop 0.00191 parse ok
+Marlok 350 SE - ET 12-05-2025 stop 0.002043 parse ok
+Alcedo 100 EC - ET 12-06-2025 stop 0.002928 parse ok
+Nando 500 SC - ET 23-12-2024 stop 0.001691 Expecting ',' delimiter: line 21 column 9 (char 1468)
+Tarcza Plus 250 EW - ET 16-08-2024 stop 0.001911 parse ok
+Gizmo 060 FS - ET 18-09-2026 stop 0.0026 parse ok
+Dictum - ET 23-07-2025 stop 0.003071 parse ok
+Kicker 250 EC - ET 20-05-2026 stop 0.002323 parse ok
+Efilor 193 SC - ET 21-09-2026 stop 0.001219 parse ok
+Hajmon 250 EC - ET 10-10-2025 stop 0.010276 parse ok
+Harviga - ET 23-09-2026 stop 0.002756 parse ok
+SUBSTRAL Długo Działający Kwiaty Kompleksowa Ochro stop 0.001356 parse ok
+Durango 375 SC - ET 05-09-2025 stop 0.004121 parse ok
+SoilGuard 0,5 GR - ET 30-11-2025 stop 0.002945 parse ok
+DiPel DF - ET 31-07-2025 stop 0.009285 Expecting property name enclosed in double quotes: line 471 column 34 (char 34507)
+Agree 50 WG - ET 10-04-2025 stop 0.003779 parse ok
+Parcan AE - ET 17-08-2023 stop 0.001015 parse ok
+Desha 2,5 EC - ET 27-10-2023 stop 0.009193 parse ok
+Siga 3 GB - ET 09-05-2024 stop 0.004159 Expecting ',' delimiter: line 22 column 9 (char 993)
+Optimus 175 EC - ET 25-11-2025 stop 0.002629 parse ok
+Dirabel - ET 14-11-2024 stop 0.002445 parse ok
+Florgib Tabletki - ET 01-08-2024 stop 0.001849 parse ok
+Agrostym 480 SL - ET 30-07-2025 stop 0.001512 parse ok
+Fytosave SL - ET 03-06-2022 stop 0.003204 parse ok
+spent so far (all runs): 2.5063

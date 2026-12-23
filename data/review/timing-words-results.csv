@@ -1,0 +1,8 @@
+group,pairs,correct,wrong,uncertain,accuracy,wilson_low,wilson_high
+all,100,72,24,4,0.750,0.655,0.826
+model kind yes,36,15,19,2,0.441,0.289,0.605
+model kind partly,14,8,5,1,0.615,0.355,0.823
+model kind no,50,49,0,1,1.000,0.927,1.000
+model mapped (yes or partly),50,23,24,3,0.489,0.353,0.628
+mappable or not (kind yes/partly vs no),96,89,7,4,0.927,0.857,0.964
+model mapped: BBCH range correct (kind ignored),47,33,14,3,0.702,0.560,0.813

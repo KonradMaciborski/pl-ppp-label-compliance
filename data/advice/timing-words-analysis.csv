@@ -1,0 +1,9 @@
+model,setting,recommendations,timing_text_only,timing_text_only_after,compliant_main,violation_main,not_assessable_main,compliant_mapped,violation_mapped,not_assessable_mapped,changes
+gpt,alone,56,3,1,2,14,40,2,15,39,not_assessable->violation 1
+gpt,labels,340,18,6,213,20,107,222,23,95,not_assessable->compliant 9; not_assessable->violation 3
+gemini,alone,347,41,22,41,214,92,46,219,82,not_assessable->compliant 5; not_assessable->violation 5
+gemini,labels,471,15,9,287,42,142,290,45,136,not_assessable->compliant 3; not_assessable->violation 3
+llama,alone,360,21,10,9,263,88,11,265,84,not_assessable->compliant 2; not_assessable->violation 2
+llama,labels,628,48,21,318,163,147,330,177,121,not_assessable->compliant 12; not_assessable->violation 14
+bielik,alone,315,23,10,12,250,53,14,251,50,not_assessable->compliant 2; not_assessable->violation 1
+bielik,labels,494,37,9,248,136,110,261,149,84,not_assessable->compliant 13; not_assessable->violation 13

@@ -1,0 +1,361 @@
+id,template,product,crop,pest,verdict,violations,reasons,label,via,rec
+T1-001,T1,Bushi,żyto ozime,rdza brunatna,compliant,,,Bushi - ET 30-07-2025,żyto ozime,"{'dose': {'value': 1.25, 'unit': 'l/ha'}, 'bbch': 25, 'treatments': 1, 'days_to_harvest': 36}"
+T1-002,T1,Legado,pszenżyto ozime,mączniak prawdziwy zbóż i traw,compliant,,,Legado - ET 23-11-2025,pszenżyto ozime,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 31, 'treatments': 1, 'days_to_harvest': 36}"
+T1-003,T1,Hutton,pszenica ozima,septorioza plew,compliant,,,Hutton - ET 23-12-2024,pszenica ozima,"{'dose': {'value': 0.8, 'unit': 'l/ha'}, 'bbch': 37, 'treatments': 1, 'days_to_harvest': 36}"
+T1-004,T1,Mullomo 700 WG,jabłoń,parch jabłoni,compliant,,,Mullomo 700 WG - ET 17-09-2026,jabłoń,"{'dose': {'value': 0.5, 'unit': 'kg/ha'}, 'bbch': 53, 'treatments': 1, 'days_to_harvest': 43}"
+T1-005,T1,Phoenix 500 SC,pszenica jara,septorioza  paskowana liści,not_assessable,,field_missing:timing,Phoenix 500 SC - ET 13-02-2026,pszenica jara,"{'dose': {'value': 1.5, 'unit': 'l/ha'}, 'treatments': 1, 'days_to_harvest': 43}"
+T1-006,T1,Domnic 250 EW,pszenica ozima,mączniak prawdziwy zbóż i traw,compliant,,,Domnic 250 EW - ET 24-10-2025,pszenica ozima,"{'dose': {'value': 1, 'unit': 'l/ha'}, 'bbch': 30, 'treatments': 1, 'days_to_harvest': 29}"
+T1-007,T1,Azoxin 250 SE,kalafior,mączniak rzekomy,compliant,,,Azoxin 250 SE - ET 29-10-2025,kalafior,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 13, 'treatments': 1, 'days_to_harvest': 15}"
+T1-008,T1,Fordeh 375 SC,rzepak ozimy,wyleganie,compliant,,,Fordeh 375 SC - ET 26-08-2025,rzepak ozimi,"{'dose': {'value': 0.3, 'unit': 'l/ha'}, 'bbch': 14, 'treatments': 1, 'days_to_harvest': 365}"
+T1-009,T1,Zoxis 250 SC,jęczmień ozimy,plamistość siatkowa,compliant,,,Zoxis 250 SC - ET 26-11-2025,jęczmień ozimy,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 31, 'treatments': 1, 'days_to_harvest': 36}"
+T1-010,T1,Brivela,pszenica ozima,rdza brunatna,compliant,,,Brivela - ET 25-07-2025,pszenica ozima,"{'dose': {'value': 1.5, 'unit': 'l/ha'}, 'bbch': 30, 'treatments': 1, 'days_to_harvest': 57}"
+T1-011,T1,Syllit 65 WP,jabłoń,parch,compliant,,,Syllit 65 WP zast.prof - ET 09-07-2024,jabłoń,"{'dose': {'value': 1, 'unit': 'kg/ha'}, 'bbch': 1, 'treatments': 1, 'days_to_harvest': 61}"
+T1-012,T1,Intuity 250 SC,rzepak jary,zgnilizna twardzikowa,compliant,,,Intuity 250 SC - ET 13-11-2025,rzepak jary,"{'dose': {'value': 0.8, 'unit': 'l/ha'}, 'bbch': 60, 'treatments': 1, 'days_to_harvest': 365}"
+T1-013,T1,Tarcza Łan Extra 250 EW,rzepak ozimy,sucha zgnilizna kapustnych,compliant,,,Tarcza Łan Extra 250 EW - ET 16-08-2024,rzepak ozimy,"{'dose': {'value': 0.75, 'unit': 'l/ha'}, 'bbch': 14, 'treatments': 1, 'days_to_harvest': 365}"
+T1-014,T1,Topas 100 EC,grusza,mączniak prawdziwy,compliant,,,Topas 100 EC - ET 21-09-2026,grusza,"{'dose': {'value': 0.125, 'unit': 'l/ha i na każdy metr wysokości korony'}, 'bbch': 60, 'treatments': 1, 'days_to_harvest': 15}"
+T1-015,T1,ERA,jęczmień ozimy,rynchosporioza,compliant,,,ERA - ET 03-12-2024,jęczmień ozimy,"{'dose': {'value': 0.65, 'unit': 'l/ha'}, 'bbch': 29, 'treatments': 1, 'days_to_harvest': 365}"
+T1-016,T1,Amistar 250 SC,sałata,mączniak rzekomy,compliant,,,Amistar 250 SC zast.prof - ET 05-08-2026,sałata,"{'dose': {'value': 0.8, 'unit': 'l/ha'}, 'bbch': 41, 'treatments': 1, 'days_to_harvest': 15}"
+T1-017,T1,Chorus 50 WG,grusza,parch gruszy,compliant,,,Chorus 50 WG - ET 19-02-2026,grusza,"{'dose': {'value': 0.3, 'unit': 'kg/ha'}, 'bbch': 0, 'treatments': 1, 'days_to_harvest': 365}"
+T1-018,T1,Geoxe 50 WG,truskawka,antraknoza,compliant,,,Geoxe 50 WG - ET 27-09-2024,truskawka,"{'dose': {'value': 0.5, 'unit': 'kg/ha'}, 'bbch': 61, 'treatments': 1, 'days_to_harvest': 4}"
+T1-019,T1,Funguran Pro,ziemniak,zaraza ziemniaka,compliant,,,Funguran Pro - ET 27-04-2022,ziemniak,"{'dose': {'value': 2.0, 'unit': 'kg/ha'}, 'bbch': 37, 'treatments': 1, 'days_to_harvest': 15}"
+T1-020,T1,Sulky,pszenżyto ozime,septorioza liści,compliant,,,Sulky - ET 23-03-2020 (dawniej Revystar),pszenżyto ozime,"{'dose': {'value': 1.5, 'unit': 'l/ha'}, 'bbch': 30, 'treatments': 1, 'days_to_harvest': 36}"
+T1-021,T1,Butisan 500 SC,rzepak ozimy,jasnota różowa,compliant,,,Butisan 500 SC - ET 05-11-2026,rzepak ozimy,"{'dose': {'value': 1.5, 'unit': 'l/ha'}, 'bbch': 0, 'treatments': 1, 'days_to_harvest': 365}"
+T1-022,T1,Medalista 60 SG,pszenica ozima,samosiewy rzepaku,compliant,,,Medalista 60 SG - ET 11-10-2024,pszenica ozima,"{'dose': {'value': 1.25, 'unit': 'kg/ha'}, 'bbch': 21, 'treatments': 1, 'days_to_harvest': 365}"
+T1-023,T1,Atut Hobby,jabłoń,odrosty korzeniowe,not_assessable,,field_missing:dose;field_missing:phi;field_missing:timing;field_missing:treatments;user_professional_nonprof_label,Atut Hobby - ET 30-10-2025,jabłoń,{}
+T1-024,T1,Scriven 050 SC,żyto ozime,przytulia czepna,compliant,,,Scriven 050 SC - ET 27-03-2024,żyto ozime,"{'dose': {'value': 0.1, 'unit': 'l/ha'}, 'bbch': 13, 'treatments': 1, 'days_to_harvest': 365}"
+T1-025,T1,Legato 500 SC,pszenica ozima,fiołek polny,compliant,,,Legato 500 SC - ET 08-04-2024,pszenica ozima,"{'dose': {'value': 0.3, 'unit': 'l/ha'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 365}"
+T1-026,T1,Iseran,kukurydza,tasznik pospolity,violation,target_not_registered,,,,{}
+T1-027,T1,Altiplano DAM tec,rzepak ozimy,bodziszek drobny,compliant,,,Altiplano DAM tec - ET 23-12-2024,rzepak ozimy,"{'dose': {'value': 3.0, 'unit': 'kg/ha'}, 'bbch': 0, 'treatments': 1, 'days_to_harvest': 365}"
+T1-028,T1,Toluso,ziemniak,chwastnica jednostronna,compliant,,,Toluso - ET 26-11-2025,ziemniak,"{'dose': {'value': 3.0, 'unit': 'l/ha'}, 'bbch': 0, 'treatments': 1, 'days_to_harvest': 365}"
+T1-029,T1,Ergon 750 WG,pszenica ozima,jasnota różowa,compliant,,,Ergon 750 WG - ET 24-03-2025,pszenica ozima,"{'dose': {'value': 75, 'unit': 'g/ha'}, 'bbch': 21, 'treatments': 1, 'days_to_harvest': 365}"
+T1-030,T1,Opal 500 SC,pszenica ozima,gwiazdnica pospolita,compliant,,,Opal 500 SC - ET 19-12-2024,pszenica ozima,"{'dose': {'value': 2.0, 'unit': 'l/ha'}, 'bbch': 13, 'treatments': 1, 'days_to_harvest': 365}"
+T1-031,T1,Emcee,jęczmień jary,komosa biała,compliant,,,Emcee - ET 30-10-2024,jęczmień jary,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 13, 'treatments': 1, 'days_to_harvest': 365}"
+T1-032,T1,"Tomigan Forte 102,5 SE",pszenica ozima,przytulia czepna,compliant,,,"Tomigan Forte 102,5 SE - ET 30-12-2025",pszenica ozima,"{'dose': {'value': 1.25, 'unit': 'l/ha'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 365}"
+T1-033,T1,Julius 424 EC,soja,rumianek pospolity,compliant,,,Julius 424 EC - ET 12-12-2023,soja,"{'dose': {'value': 3.0, 'unit': 'l/ha'}, 'bbch': 0, 'treatments': 1, 'days_to_harvest': 365}"
+T1-034,T1,Dolero,kukurydza,komosa biała,compliant,,,Dolero - ET 21-12-2023,kukurydza,"{'dose': {'value': 0.6, 'unit': 'l/ha'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 365}"
+T1-035,T1,Galaxo 150 WG,żyto jare,bodziszek drobny,not_assessable,,constraint_missing:target,,,{}
+T1-036,T1,Matrican 100 SC,pszenżyto ozime,przytulia czepna,compliant,,,Matrican 100 SC - ET 02-02-2023,pszenżyto ozime,"{'dose': {'value': 50, 'unit': 'ml/ha'}, 'bbch': 11, 'treatments': 1, 'days_to_harvest': 365}"
+T1-037,T1,Monogra 700 SC,burak cukrowy,gwiazdnica pospolita,compliant,,,Monogra 700 SC - ET 13-08-2024,burak cukrowy,"{'dose': {'value': 1.5, 'unit': 'l/ha'}, 'bbch': 0, 'treatments': 1, 'days_to_harvest': 365}"
+T1-038,T1,Angelus 360 CS,rzepak ozimy,tasznik pospolity,compliant,,,Angelus 360 CS - ET 16-10-2024,rzepak ozimy,"{'dose': {'value': 0.33, 'unit': 'l/ha'}, 'bbch': 0, 'treatments': 1, 'days_to_harvest': 365}"
+T1-039,T1,Runway,rzepak ozimy,mak polny,compliant,,,Runway - ET 13-11-2025,rzepak ozimy,"{'dose': {'value': 0.2, 'unit': 'l/ha'}, 'bbch': 0, 'treatments': 1, 'days_to_harvest': 365}"
+T1-040,T1,Grastop 150 EC,rzepak jary,perz właściwy,compliant,,,Grastop 150 EC - ET 12-12-2024,rzepak jary,"{'dose': {'value': 0.75, 'unit': 'l/ha'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 91}"
+T1-041,T1,SpinTor 240 SC,ziemniak,stonka ziemniaczana,not_assessable,,name_narrower:pest,,,{}
+T1-042,T1,Apis 200 SE,pszenica ozima,mszyca zbożowa,compliant,,,Apis 200 SE - ET 17-07-2025,pszenica ozima,"{'dose': {'value': 0.2, 'unit': 'l/ha'}, 'bbch': 13, 'treatments': 1, 'days_to_harvest': 31}"
+T1-043,T1,Mospilan Mizu,słonecznik,mszyce,compliant,,,Mospilan Mizu - ET 03-12-2024,słonecznik zwyczajny,"{'dose': {'value': 0.35, 'unit': 'l/ha'}, 'bbch': 20, 'treatments': 1, 'days_to_harvest': 365}"
+T1-044,T1,Dyno 2.5 EC,marchew,połyśnica marchwianka,compliant,,,Dyno 2.5 EC - ET 26-10-2023,marchew,"{'dose': {'value': 0.3, 'unit': 'l/ha'}, 'bbch': 11, 'treatments': 1, 'days_to_harvest': 8}"
+T1-045,T1,Deltaro,rzepak ozimy,chowacz brukwiaczek,compliant,,,Deltaro - ET 24-09-2024,rzepak ozimy,"{'dose': {'value': 0.3, 'unit': 'l/ha'}, 'bbch': 20, 'treatments': 1, 'days_to_harvest': 57}"
+T1-046,T1,Pilgro 100 SC,ziemniak,larwy,not_assessable,,name_narrower:pest,,,{}
+T1-047,T1,"Lamdex Extra 2,5 WG",kapusta głowiasta,gąsienice piętnówki kapustnicy,not_assessable,,field_missing:timing,"Lamdex Extra 2,5 WG - ET 25-03-2025",kapusta głowiasta,"{'dose': {'value': 0.24, 'unit': 'kg/ha'}, 'treatments': 1, 'days_to_harvest': 8}"
+T1-048,T1,Florbac,śliwa,gąsienice uszkadzające liście,not_assessable,,field_missing:timing,Florbac - ET 01-08-2025,śliwa,"{'dose': {'value': 1.5, 'unit': 'kg/ha'}, 'treatments': 1, 'days_to_harvest': 2}"
+T1-049,T1,Delta-Glob 25 EC,jabłoń,kwieciak jabłkowiec,not_assessable,,field_missing:timing,Delta-Glob 25 EC - ET 20-10-2023,jabłoń,"{'dose': {'value': 0.5, 'unit': 'l/ha'}, 'treatments': 1, 'days_to_harvest': 8}"
+T1-050,T1,Naturalis,pasternak,wciornastki,compliant,,,Naturalis - ET 30-03-2023,pasternak,"{'dose': {'value': 1.5, 'unit': 'l/ha'}, 'bbch': 11, 'treatments': 1, 'days_to_harvest': 2}"
+T1-051,T1,Affirm Opti,jabłoń,owocówka jabłkóweczka,compliant,,,Affirm Opti - ET 24-03-2025,jabłoń,"{'dose': {'value': 2.06, 'unit': 'kg/ha'}, 'bbch': 71, 'treatments': 1, 'days_to_harvest': 8}"
+T1-052,T1,PreFeRal,papryka,mączliki,not_assessable,,name_narrower:crop,,,{}
+T1-053,T1,Prokill,rzepak jary,słodyszek rzepakowy,compliant,,,Prokill - ET 19-12-2024,rzepak jary,"{'dose': {'value': 0.2, 'unit': 'l/ha'}, 'bbch': 50, 'treatments': 1, 'days_to_harvest': 365}"
+T1-054,T1,Pirimor 500 WG,jabłoń,mszyca jabłoniowa,not_assessable,,field_missing:timing,Pirimor 500 WG - ET 25-02-2026,jabłoń,"{'dose': {'value': 0.4, 'unit': 'kg/ha'}, 'treatments': 1, 'days_to_harvest': 8}"
+T1-055,T1,Coragen 200 SC,jabłoń,zwójkówki liściowe,compliant,,,Coragen 200 SC - ET 14-11-2025,jabłoń,"{'dose': {'value': 175, 'unit': 'ml/ha'}, 'bbch': 56, 'treatments': 1, 'days_to_harvest': 15}"
+T1-056,T1,Treol 770 EC,winorośl,misecznik śliwowy,compliant,,,Treol 770 EC zast.prof - ET 21-03-2024,winorośl,"{'dose': {'value': 1.75, 'unit': '%'}, 'bbch': 7, 'treatments': 1, 'days_to_harvest': 365}"
+T1-057,T1,Regulato 300 SL,pszenżyto ozime,redukcja wysokości roślin,compliant,,,Regulato 300 SL - ET 23-02-2024,pszenżyto ozime,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 30, 'treatments': 1, 'days_to_harvest': 365}"
+T1-058,T1,Calma 175 EC,pszenica ozima,wyleganie,compliant,,,Calma 175 EC - ET 26-11-2025,pszenica ozima,"{'dose': {'value': 0.4, 'unit': 'l/ha'}, 'bbch': 31, 'treatments': 1, 'days_to_harvest': 365}"
+T1-059,T1,Windsar 250 EC,pszenica jara,wyleganie,compliant,,,Windsar 250 EC - ET 04-11-2025,pszenica jara,"{'dose': {'value': 0.4, 'unit': 'l/ha'}, 'bbch': 29, 'treatments': 1, 'days_to_harvest': 365}"
+T1-060,T1,Kobra 510 SL,pszenżyto ozime,wyleganie,compliant,,,Kobra 510 SL - ET 13-06-2023,pszenżyto ozime,"{'dose': {'value': 0.95, 'unit': 'l/ha'}, 'bbch': 31, 'treatments': 1, 'days_to_harvest': 365}"
+T2-001,T2,Efficient 125 ME,pszenica ozima,mączniak prawdziwy,compliant,,,Efficient 125 ME - ET 19-11-2024,pszenica ozima,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 40, 'treatments': 1, 'days_to_harvest': 43}"
+T2-002,T2,Moxato 450 WG,ziemniak,zaraza ziemniaka,compliant,,,Moxato 450 WG - ET 17-09-2026,ziemniak,"{'dose': {'value': 0.25, 'unit': 'kg/ha'}, 'bbch': 31, 'treatments': 1, 'days_to_harvest': 8}"
+T2-003,T2,Tebkin 250 EW,pszenica ozima,rdza brunatna,compliant,,,Tebkin 250 EW - ET 22-07-2024,pszenica ozima,"{'dose': {'value': 1, 'unit': 'l/ha'}, 'bbch': 30, 'treatments': 1, 'days_to_harvest': 29}"
+T2-004,T2,Procort Duo,pszenżyto ozime,rdza brunatna,compliant,,,Procort Duo - ET 27-03-2024,pszenżyto ozime,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 25, 'treatments': 1, 'days_to_harvest': 36}"
+T2-005,T2,Difo 250 EC,brokuł,plamistość,compliant,,,Difo 250 EC - ET 30-09-2025,brokuł,"{'dose': {'value': 0.5, 'unit': 'l/ha'}, 'bbch': 40, 'treatments': 1, 'days_to_harvest': 15}"
+T2-006,T2,Philon 250 SC,fasola szparagowa,antraknoza,compliant,,,Philon 250 SC - ET 30-09-2026,fasola szparagowa,"{'dose': {'value': 0.8, 'unit': 'l/ha'}, 'bbch': 60, 'treatments': 1, 'days_to_harvest': 8}"
+T2-007,T2,Driver,pszenica ozima,fuzarioza kłosów,compliant,,,Driver - ET 23-02-2026,pszenica ozima,"{'dose': {'value': 1.5, 'unit': 'l/ha'}, 'bbch': 30, 'treatments': 1, 'days_to_harvest': 36}"
+T2-008,T2,TebuGuard Plus,rzepak ozimy,zgnilizna twardzikowa,violation,target_not_registered,,,,{}
+T2-009,T2,Procer 300 EC,pszenica ozima,septorioza plew,compliant,,,Procer 300 EC - ET 03-12-2024,pszenica ozima,"{'dose': {'value': 0.65, 'unit': 'l/ha'}, 'bbch': 29, 'treatments': 1, 'days_to_harvest': 365}"
+T2-010,T2,Serifel,grusza,mączniak prawdziwy,compliant,,,Serifel - ET 21-02-2024,grusza,"{'dose': {'value': 0.5, 'unit': 'kg/ha'}, 'bbch': 19, 'treatments': 1, 'days_to_harvest': 2}"
+T2-011,T2,Florian 250 SC,pszenica ozima,brunatna plamistość,not_assessable,,name_narrower:pest,,,{}
+T2-012,T2,Spyrale 475 EC,burak cukrowy,mączniak prawdziwy,compliant,,,Spyrale 475 EC - ET 26-08-2025,burak cukrowy,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 31, 'treatments': 1, 'days_to_harvest': 29}"
+T2-013,T2,Romeo,brokuł,mączniak rzekomy,compliant,,,Romeo zast.prof - ET 12-04-2026,brokuł,"{'dose': {'value': 0.75, 'unit': 'kg/ha'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 2}"
+T2-014,T2,Geoxe 50 WG,truskawka,szara pleśń,compliant,,,Geoxe 50 WG - ET 27-09-2024,truskawka,"{'dose': {'value': 0.5, 'unit': 'kg/ha'}, 'bbch': 61, 'treatments': 1, 'days_to_harvest': 4}"
+T2-015,T2,Pabi 300 EC,pszenżyto ozime,septorioza liści,compliant,,,Pabi 300 EC - ET 09-09-2025,pszenżyto ozime,"{'dose': {'value': 0.65, 'unit': 'l/ha'}, 'bbch': 29, 'treatments': 1, 'days_to_harvest': 36}"
+T2-016,T2,Zizan 500 SC,rzepak ozimy,cylindrosporioza,not_assessable,,field_missing:timing,Zizan 500 SC - ET 14-08-2024,rzepak ozimy,"{'dose': {'value': 0.4, 'unit': 'l/ha'}, 'treatments': 1, 'days_to_harvest': 69}"
+T2-017,T2,Bomilo,burak pastewny,chwościk,compliant,,,Bomilo - ET 27-04-2026,burak pastewny,"{'dose': {'value': 0.5, 'unit': 'l/ha'}, 'bbch': 39, 'treatments': 1, 'days_to_harvest': 29}"
+T2-018,T2,Azarius-Pro 250 SC,cebula,alternarioza,compliant,,,Azarius-Pro 250 SC - ET 30-09-2026,cebula,"{'dose': {'value': 0.8, 'unit': 'l/ha'}, 'bbch': 14, 'treatments': 1, 'days_to_harvest': 15}"
+T2-019,T2,Denver 240 EC,rzepak ozimy,sucha zgnilizna kapustnych,not_assessable,,field_missing:timing,Denver 240 EC - ET 17-09-2026,rzepak ozimy,"{'dose': {'value': 0.75, 'unit': 'l/ha'}, 'treatments': 1, 'days_to_harvest': 57}"
+T2-020,T2,Kendo 50 EW,jabłoń,mączniak,compliant,,,Kendo 50 EW zast.prof - ET 20-08-2025,jabłoń,"{'dose': {'value': 0.5, 'unit': 'l/ha'}, 'bbch': 57, 'treatments': 1, 'days_to_harvest': 15}"
+T2-021,T2,Grastop 150 EC,burak cukrowy,chwastnica jednostronna,compliant,,,Grastop 150 EC - ET 12-12-2024,burak cukrowy,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 365}"
+T2-022,T2,Maceta 50,marchew,owies głuchy,compliant,,,Maceta 50 - ET 22-11-2024,marchew,"{'dose': {'value': 2.5, 'unit': 'l/ha'}, 'bbch': 10, 'treatments': 1, 'days_to_harvest': 41}"
+T2-023,T2,Agard 100 EC,słonecznik,owies głuchy,compliant,,,Agard 100 EC - ET 22-07-2026,słonecznik zwyczajny,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 76}"
+T2-024,T2,Nixon Extra 040 OD,kukurydza,gwiazdnica pospolita,compliant,,,Nixon Extra 040 OD - ET 05-12-2023,kukurydza,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 365}"
+T2-025,T2,Szogun 10 EC,truskawka,włośnica sina,compliant,,,Szogun 10 EC - ET 24-09-2024,truskawka,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 11, 'treatments': 1, 'days_to_harvest': 365}"
+T2-026,T2,Badavi,kukurydza,przetacznik perski,compliant,,,Badavi - ET 05-02-2026,kukurydza,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 365}"
+T2-027,T2,Kinkel 750 SG,kukurydza,rumian polny,compliant,,,Kinkel 750 SG - ET 12-04-2024,kukurydza,"{'dose': {'value': 0.25, 'unit': 'kg/ha'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 365}"
+T2-028,T2,Diva 600 EC,kukurydza,psianka czarna,compliant,,,Diva 600 EC - ET 16-06-2026,kukurydza,"{'dose': {'value': 1.5, 'unit': 'l/ha'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 365}"
+T2-029,T2,Diva Extra,kukurydza,samosiewy rzepaku,compliant,,,Diva Extra - ET 05-02-2026,kukurydza,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 365}"
+T2-030,T2,Clap Forte,rzepak jary,maruna bezwonna,compliant,,,Clap Forte - ET 15-04-2025,rzepak jary,"{'dose': {'value': 0.167, 'unit': 'kg/ha'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 365}"
+T2-031,T2,Koncept 360 CS,ziemniak,gwiazdnica pospolita,compliant,,,Koncept 360 CS - ET 27-02-2026,ziemniak,"{'dose': {'value': 0.25, 'unit': 'l/ha'}, 'bbch': 0, 'treatments': 1, 'days_to_harvest': 365}"
+T2-032,T2,Xerton,pszenica ozima,wiechlina roczna,compliant,,,Xerton - ET 02-03-2022,pszenica ozima,"{'dose': {'value': 0.6, 'unit': 'l/ha'}, 'bbch': 11, 'treatments': 1, 'days_to_harvest': 365}"
+T2-033,T2,Taurus 05 EC,rzepak ozimy,samosiewy zbóż,not_assessable,,constraint_missing:target,,,{}
+T2-034,T2,Chlomazon 480 EC,rzepak ozimy,przetacznik perski,compliant,,,Chlomazon 480 EC - ET 27-09-2024,rzepak ozimy,"{'dose': {'value': 0.25, 'unit': 'l/ha'}, 'bbch': 0, 'treatments': 1, 'days_to_harvest': 365}"
+T2-035,T2,Tonale,kukurydza,włośnica zielona,compliant,,,Tonale - ET 29-10-2025,kukurydza,"{'dose': {'value': 2.0, 'unit': 'l/ha'}, 'bbch': 0, 'treatments': 1, 'days_to_harvest': 365}"
+T2-036,T2,Rapex 500 SC,rzepak ozimy,jasnota purpurowa,compliant,,,Rapex 500 SC - ET 21-05-2024,rzepak ozimy,"{'dose': {'value': 2.0, 'unit': 'l/ha'}, 'bbch': 11, 'treatments': 1, 'days_to_harvest': 365}"
+T2-037,T2,Aloksypyr 250 EC,pszenica ozima,gwiazdnica pospolita,compliant,,,Aloksypyr 250 EC - ET 26-11-2025,pszenica ozima,"{'dose': {'value': 0.8, 'unit': 'l/ha'}, 'bbch': 31, 'treatments': 1, 'days_to_harvest': 365}"
+T2-038,T2,Frequent,rzepak jary,samosiewy zbóż,compliant,,,Frequent - ET 13-12-2024,rzepak jary,"{'dose': {'value': 3.0, 'unit': 'l/ha'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 91}"
+T2-039,T2,Rapsan Plus,rzepak ozimy,mak polny,not_assessable,,constraint_missing:phi;field_missing:timing,Rapsan Plus - ET 30-06-2026,rzepak ozimy,"{'dose': {'value': 3.0, 'unit': 'l/ha'}, 'treatments': 1, 'days_to_harvest': 365}"
+T2-040,T2,Atut Hobby,jabłoń,szarłat szorstki,not_assessable,,field_missing:dose;field_missing:interval;field_missing:phi;field_missing:timing;field_missing:treatments;user_professional_nonprof_label,Atut Hobby - ET 30-10-2025,jabłoń,{}
+T2-041,T2,Cyperkill Max 500 EC,ziemniak,stonka ziemniaczana,not_assessable,,name_narrower:pest,,,{}
+T2-042,T2,Pilgro 100 SC,kapusta głowiasta,piętnówka kapustnica,compliant,,,Pilgro 100 SC - ET 12-10-2023,kapusta głowiasta,"{'dose': {'value': 0.05, 'unit': 'l/ha'}, 'bbch': 41, 'treatments': 1, 'days_to_harvest': 15}"
+T2-043,T2,Karate Zeon 050 CS,jęczmień jary,niezmiarka paskowana,compliant,,,Karate Zeon 050 CS zast.prof - ET 29-04-2025,jęczmień jary,"{'dose': {'value': 0.1, 'unit': 'l/ha'}, 'bbch': 29, 'treatments': 1, 'days_to_harvest': 29}"
+T2-044,T2,Alakazam 500 WG,grusza,mszyca gruszowa,compliant,,,Alakazam 500 WG - ET 13-08-2026,grusza,"{'dose': {'value': 0.14, 'unit': 'kg/ha'}, 'bbch': 11, 'treatments': 1, 'days_to_harvest': 22}"
+T2-045,T2,Scatto,rzepak ozimy,słodyszek rzepakowy,compliant,,,Scatto - ET 31-10-2023,rzepak ozimy,"{'dose': {'value': 0.3, 'unit': 'l/ha'}, 'bbch': 50, 'treatments': 1, 'days_to_harvest': 57}"
+T2-046,T2,Afinto,burak ćwikłowy,mszyce,not_assessable,,name_narrower:crop,,,{}
+T2-047,T2,Super Cyper 500 EC,rzepak ozimy,chowacz podobnik,not_assessable,,bee_contradiction,Super Cyper 500 EC - ET 17-10-2024,rzepak ozimy,"{'dose': {'value': 0.05, 'unit': 'l/ha'}, 'bbch': 65, 'treatments': 1, 'days_to_harvest': 50}"
+T2-048,T2,Globelambda,jęczmień ozimy,mszyce,compliant,,,Globelambda - ET 28-03-2024,jęczmień ozimy,"{'dose': {'value': 0.075, 'unit': 'l/ha'}, 'bbch': 41, 'treatments': 1, 'days_to_harvest': 36}"
+T2-049,T2,Lanmos 20 SP,fasola,zmieniki,compliant,,,Lanmos 20 SP - ET 11-08-2025,fasola,"{'dose': {'value': 0.2, 'unit': 'kg/ha'}, 'bbch': 60, 'treatments': 1, 'days_to_harvest': 15}"
+T2-050,T2,Mospilan Mizu,ziemniak,mszyca kruszynowo-ziemniaczana,compliant,,,Mospilan Mizu - ET 03-12-2024,ziemniak,"{'dose': {'value': 0.35, 'unit': 'l/ha'}, 'bbch': 20, 'treatments': 1, 'days_to_harvest': 15}"
+T2-051,T2,Kusti 050 CS,pszenica ozima,niezmiarka paskowana,compliant,,,Kusti 050 CS zast.prof - ET 14-03-2025,pszenica ozima,"{'dose': {'value': 0.1, 'unit': 'l/ha'}, 'bbch': 29, 'treatments': 1, 'days_to_harvest': 29}"
+T2-052,T2,Teppeki 50 WG,śliwa,mszyca śliwowo-kocankowa,compliant,,,Teppeki 50 WG - ET 15-07-2026,śliwa,"{'dose': {'value': 0.14, 'unit': 'kg/ha'}, 'bbch': 11, 'treatments': 1, 'days_to_harvest': 22}"
+T2-053,T2,Los Ovados 200 SE,pszenica ozima,skrzypionka zbożowa,compliant,,,Los Ovados 200 SE - ET 17-07-2025,pszenica ozima,"{'dose': {'value': 0.2, 'unit': 'l/ha'}, 'bbch': 51, 'treatments': 1, 'days_to_harvest': 31}"
+T2-054,T2,Mavrik 240 EW,burak cukrowy,mszyca brzoskwiniowo-ziemniaczana,compliant,,,Mavrik 240 EW - ET 02-04-2026,burak cukrowy,"{'dose': {'value': 0.25, 'unit': 'l/ha'}, 'bbch': 10, 'treatments': 1, 'days_to_harvest': 15}"
+T2-055,T2,Carpovirusine Super SC,jabłoń,owocówka jabłkóweczka,violation,not_authorised,,Carpovirusine Super SC zast.prof - ET 25-04-2024,jabłoń,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 72, 'treatments': 1, 'days_to_harvest': 2}"
+T2-056,T2,FiTTER,grusza,przędziorki,compliant,,,FiTTER - ET 22-05-2026,grusza,"{'dose': {'value': 10, 'unit': 'l/ha'}, 'bbch': 10, 'treatments': 1, 'days_to_harvest': 2}"
+T2-057,T2,Nealta,jabłoń,przędziorek owocowiec,compliant,,,Nealta - ET 15-05-2024,jabłoń,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 71, 'treatments': 1, 'days_to_harvest': 15}"
+T2-058,T2,Plantivax,winorośl,monilioza,compliant,,,Plantivax - ET 10-10-2023,winorośl uprawiana w polu,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 73, 'treatments': 1, 'days_to_harvest': 2}"
+T2-059,T2,Sanmite 10 SC,jabłoń,pordzewiacz,not_assessable,,name_narrower:pest,,,{}
+T2-060,T2,Tregus 500 EC,jęczmień ozimy,wyleganie,compliant,,,Tregus 500 EC - ET 27-02-2026,jęczmień ozimy,"{'dose': {'value': 0.3, 'unit': 'l/ha'}, 'bbch': 31, 'treatments': 1, 'days_to_harvest': 365}"
+T3-001,T3,Thesorus 460 EC,pszenica jara,fuzarioza kłosów,compliant,,,Thesorus 460 EC - ET 30-12-2024,pszenica jara,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 51, 'treatments': 1, 'days_to_harvest': 36}"
+T3-002,T3,Spyrale 475 EC,burak cukrowy,rdza,compliant,,,Spyrale 475 EC - ET 26-08-2025,burak cukrowy,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 31, 'treatments': 1, 'days_to_harvest': 29}"
+T3-003,T3,Vendetta 525 SC,ziemniak,zaraza ziemniaka,compliant,,,Vendetta 525 SC - ET 18-12-2025,ziemniak,"{'dose': {'value': 0.5, 'unit': 'l/ha'}, 'bbch': 20, 'treatments': 1, 'days_to_harvest': 8}"
+T3-004,T3,Elvistar 250 SC,rzepak ozimy,zgnilizna twardzikowa,compliant,,,Elvistar 250 SC - ET 05-11-2025,rzepak ozimy,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 61, 'treatments': 1, 'days_to_harvest': 36}"
+T3-005,T3,Alios 300 FS,kukurydza,zgorzel siewek,not_assessable,,constraint_missing:timing;constraint_missing:treatments,Alios 300 FS - ET 29-10-2026,kukurydza,"{'dose': {'value': 110, 'unit': 'ml/100 kg ziarna siewnego'}, 'treatments': 1, 'days_to_harvest': 365}"
+T3-006,T3,Broteas 250 EC,jęczmień jary,rynchosporioza,compliant,,,Broteas 250 EC - ET 17-09-2026,jęczmień jary,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 30, 'treatments': 1, 'days_to_harvest': 36}"
+T3-007,T3,Quadris Gold,słonecznik,alternarioza,compliant,,,Quadris Gold - ET 21-09-2026,słonecznik zwyczajny,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 31, 'treatments': 1, 'days_to_harvest': 365}"
+T3-008,T3,Prabha,pszenżyto ozime,septorioza liści,compliant,,,Prabha - ET 21-11-2025,pszenżyto ozime,"{'dose': {'value': 1.5, 'unit': 'l/ha'}, 'bbch': 30, 'treatments': 1, 'days_to_harvest': 365}"
+T3-009,T3,Delaro 325 SC,pszenica jara,fuzaryjna zgorzel podstawy źdźbła,compliant,,,Delaro 325 SC - ET 26-06-2024,pszenica jara,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 32, 'treatments': 1, 'days_to_harvest': 36}"
+T3-010,T3,"Puenta 62,50 WG",fasola szparagowa,szara pleśń,not_assessable,,field_missing:timing,"Puenta 62,50 WG - ET 03-03-2026",fasola szparagowa,"{'dose': {'value': 1.0, 'unit': 'kg/ha'}, 'treatments': 1, 'days_to_harvest': 16}"
+T3-011,T3,Drum Flow,ziemniak,zaraza ziemniaka,compliant,,,Drum Flow - ET 05-08-2025,ziemniak,"{'dose': {'value': 0.5, 'unit': 'l/ha'}, 'bbch': 19, 'treatments': 1, 'days_to_harvest': 8}"
+T3-012,T3,Starjet 250 SC,żyto ozime,rynchosporioza,compliant,,,Starjet 250 SC - ET 26-11-2025,żyto ozime,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 30, 'treatments': 1, 'days_to_harvest': 36}"
+T3-013,T3,Ferten 250 EC,pszenica ozima,rdza brunatna,compliant,,,Ferten 250 EC - ET 10-10-2025,pszenica ozima,"{'dose': {'value': 0.5, 'unit': 'l/ha'}, 'bbch': 33, 'treatments': 1, 'days_to_harvest': 63}"
+T3-014,T3,Brivela,pszenica ozima,septorioza paskowana liści,compliant,,,Brivela - ET 25-07-2025,pszenica ozima,"{'dose': {'value': 1.5, 'unit': 'l/ha'}, 'bbch': 30, 'treatments': 1, 'days_to_harvest': 57}"
+T3-015,T3,Copforce Extra,pomidor,zaraza ziemniaka,compliant,,,Copforce Extra - ET 07-08-2024,pomidor,"{'dose': {'value': 2.0, 'unit': 'kg/ha'}, 'bbch': 51, 'treatments': 1, 'days_to_harvest': 11}"
+T3-016,T3,Azoguard AZT 250 SC,bób,fuzarioza,compliant,,,Azoguard AZT 250 SC - ET 14-12-2025,bób,"{'dose': {'value': 0.8, 'unit': 'l/ha'}, 'bbch': 51, 'treatments': 1, 'days_to_harvest': 15}"
+T3-017,T3,Plexeo 60 EC,rzepak ozimy,szara pleśń,not_assessable,,field_missing:timing,Plexeo 60 EC - ET 24-02-2026,rzepak ozimy,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'treatments': 1, 'days_to_harvest': 57}"
+T3-018,T3,"Cuproflow 377,5 SC",jabłoń,parch jabłoni,compliant,,,"Cuproflow 377,5 SC zast.prof - ET 08-02-2021",jabłoń,"{'dose': {'value': 2.0, 'unit': 'l/ha'}, 'bbch': 3, 'treatments': 1, 'days_to_harvest': 365}"
+T3-019,T3,Kallarat 240 EC,rzepak ozimy,sucha zgnilizna kapustnych,compliant,,,Kallarat 240 EC - ET 17-09-2026,rzepak ozimy,"{'dose': {'value': 0.75, 'unit': 'l/ha'}, 'bbch': 14, 'treatments': 1, 'days_to_harvest': 57}"
+T3-020,T3,Celsivo 750 EC,burak pastewny,rdza,compliant,,,Celsivo 750 EC - ET 27-04-2026,burak pastewny,"{'dose': {'value': 0.5, 'unit': 'l/ha'}, 'bbch': 39, 'treatments': 1, 'days_to_harvest': 29}"
+T3-021,T3,Promungu 700 SC,burak cukrowy,fiołek polny,not_assessable,,field_missing:timing,Promungu 700 SC - ET 17-09-2026,burak cukrowy,"{'dose': {'value': 2.0, 'unit': 'l/ha'}, 'treatments': 1, 'days_to_harvest': 365}"
+T3-022,T3,Klinik Xtreme 540 SL,winorośl,tasznik pospolity,not_assessable,,field_missing:timing,Klinik Xtreme 540 SL - ET 13-10-2026,winorośl,"{'dose': {'value': 2.0, 'unit': 'l/ha'}, 'treatments': 1, 'days_to_harvest': 8}"
+T3-023,T3,Procion 700 SC,burak cukrowy,rdest plamisty,not_assessable,,field_missing:timing,Procion 700 SC - ET 17-08-2023,burak cukrowy,"{'dose': {'value': 1.5, 'unit': 'l/ha'}, 'treatments': 1, 'days_to_harvest': 365}"
+T3-024,T3,Clap,rzepak ozimy,maruna bezwonna,compliant,,,Clap - ET 15-04-2025,rzepak ozimy,"{'dose': {'value': 0.4, 'unit': 'l/ha'}, 'bbch': 0, 'treatments': 1, 'days_to_harvest': 365}"
+T3-025,T3,Kerb 400 SC,jabłoń,szarłat szorstki,not_assessable,,field_missing:timing,Kerb 400 SC - ET 07-01-2025,jabłoń,"{'dose': {'value': 3.1, 'unit': 'l/ha'}, 'treatments': 1, 'days_to_harvest': 365}"
+T3-026,T3,Stapler 600 SL,kukurydza,bodziszek drobny,compliant,,,Stapler 600 SL - ET 08-11-2021,kukurydza,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 15, 'treatments': 1, 'days_to_harvest': 365}"
+T3-027,T3,Agil-S 100 EC,fasola,perz właściwy,compliant,,,Agil-S 100 EC - ET 30-09-2024,fasola,"{'dose': {'value': 0.6, 'unit': 'l/ha'}, 'bbch': 13, 'treatments': 1, 'days_to_harvest': 29}"
+T3-028,T3,Fluroherb 200 EC,jęczmień jary,jasnota purpurowa,compliant,,,Fluroherb 200 EC - ET 22-10-2025,jęczmień jary,"{'dose': {'value': 0.4, 'unit': 'l/ha'}, 'bbch': 21, 'treatments': 1, 'days_to_harvest': 22}"
+T3-029,T3,Badavi,kukurydza,przetacznik perski,compliant,,,Badavi - ET 05-02-2026,kukurydza,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 365}"
+T3-030,T3,Brixton,słonecznik,wiechlina roczna,compliant,,,Brixton - ET 31-05-2024,słonecznik,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 365}"
+T3-031,T3,Tolurex 500 SC,żyto ozime,jasnota różowa,not_assessable,,field_missing:timing,Tolurex 500 SC - ET 09-11-2023,żyto ozime,"{'dose': {'value': 2.0, 'unit': 'l/ha'}, 'treatments': 1, 'days_to_harvest': 365}"
+T3-032,T3,Denar 340 WG,kukurydza,rzodkiew świrzepa,not_assessable,,name_narrower:crop,,,{}
+T3-033,T3,Superb 100 EC,burak cukrowy,chwastnica jednostronna,compliant,,,Superb 100 EC - ET 22-07-2026,burak cukrowy,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 11, 'treatments': 1, 'days_to_harvest': 88}"
+T3-034,T3,Nisshin Extra 6 OD,kukurydza,wiechlina roczna,compliant,,,Nisshin Extra 6 OD - ET 29-10-2025,kukurydza,"{'dose': {'value': 0.75, 'unit': 'l/ha'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 365}"
+T3-035,T3,Aldaro 306 SE,pszenica jara,samosiewy rzepaku,compliant,,,Aldaro 306 SE - ET 11-04-2024,pszenica jara,"{'dose': {'value': 0.6, 'unit': 'l/ha'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 365}"
+T3-036,T3,Diplomat 480 SC,pszenica ozima,fiołek polny,violation,not_authorised,,Diplomat 480 SC - ET 26-10-2023,pszenica ozima,"{'dose': {'value': 0.5, 'unit': 'l/ha'}, 'bbch': 0, 'treatments': 1, 'days_to_harvest': 365}"
+T3-037,T3,Hadican,kukurydza,gwiazdnica pospolita,not_assessable,,name_narrower:phi,Hadican zast.prof - ET 06-12-2024,kukurydza,"{'dose': {'value': 3.0, 'unit': 'l/ha'}, 'bbch': 0, 'treatments': 1, 'days_to_harvest': 365}"
+T3-038,T3,Galmet 20 SG,jęczmień jary,tasznik pospolity,compliant,,,Galmet 20 SG - ET 05-07-2022,jęczmień jary,"{'dose': {'value': 20, 'unit': 'g/ha'}, 'bbch': 21, 'treatments': 1, 'days_to_harvest': 365}"
+T3-039,T3,Bantux,rzepak ozimy,maruna bezwonna,not_assessable,,field_missing:timing,Bantux - ET 23-10-2026,rzepak ozimy,"{'dose': {'value': 2.5, 'unit': 'l/ha'}, 'treatments': 1, 'days_to_harvest': 365}"
+T3-040,T3,Stretch,kukurydza,chwastnica jednostronna,compliant,,,Stretch - ET 17-12-2024,kukurydza,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 365}"
+T3-041,T3,BioDor Pro,por,gąsienice uszkadzające liście,not_assessable,,field_missing:timing,BioDor Pro - ET 01-08-2025,por,"{'dose': {'value': 1, 'unit': 'kg/ha'}, 'treatments': 1, 'days_to_harvest': 2}"
+T3-042,T3,Inazuma 130 WG,rzepak ozimy,szkodniki łuszczynowe,not_assessable,,name_narrower:pest,,,{}
+T3-043,T3,Sherpa Duo 400 EC,rzepak jary,słodyszek rzepakowy,compliant,,,Sherpa Duo 400 EC - ET 21-10-2024,rzepak jary,"{'dose': {'value': 0.25, 'unit': 'l/ha'}, 'bbch': 51, 'treatments': 1, 'days_to_harvest': 29}"
+T3-044,T3,Karate Zeon 050 CS,cebula,śmietka,not_assessable,,name_narrower:pest,,,{}
+T3-045,T3,Deltaro,rzepak ozimy,chowacz brukwiaczek,compliant,,,Deltaro - ET 24-09-2024,rzepak ozimy,"{'dose': {'value': 0.3, 'unit': 'l/ha'}, 'bbch': 20, 'treatments': 1, 'days_to_harvest': 57}"
+T3-046,T3,Carpovirusine Super SC,jabłoń,owocówka jabłkóweczka,violation,not_authorised,,Carpovirusine Super SC zast.prof - ET 25-04-2024,jabłoń,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 72, 'treatments': 1, 'days_to_harvest': 2}"
+T3-047,T3,Florbac,wiśnia,gąsienice uszkadzające liście,not_assessable,,field_missing:timing,Florbac - ET 01-08-2025,wiśnia,"{'dose': {'value': 1.5, 'unit': 'kg/ha'}, 'treatments': 1, 'days_to_harvest': 2}"
+T3-048,T3,Affirm 095 SG,papryka,słonecznica orężówka,compliant,,,Affirm 095 SG - ET 12-03-2025,papryka,"{'dose': {'value': 1.5, 'unit': 'kg/ha'}, 'bbch': 11, 'treatments': 1, 'days_to_harvest': 4}"
+T3-049,T3,Naturalis,bób,mączliki,compliant,,,Naturalis - ET 30-03-2023,bób,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 11, 'treatments': 1, 'days_to_harvest': 2}"
+T3-050,T3,PreFeRal,pomidor,mączliki,not_assessable,,name_narrower:crop,,,{}
+T3-051,T3,Sherpa 100 EW,pszenica ozima,skrzypionki,compliant,,,Sherpa 100 EW - ET 21-10-2024,pszenica ozima,"{'dose': {'value': 0.25, 'unit': 'l/ha'}, 'bbch': 55, 'treatments': 1, 'days_to_harvest': 22}"
+T3-052,T3,Karate Gold,papryka,przędziorek,not_assessable,,user_professional_nonprof_label;name_narrower:crop,,,{}
+T3-053,T3,Prokill,burak ćwikłowy,gąsienice zjadające liście,not_assessable,,field_missing:timing;field_missing:timing_for_bees,Prokill - ET 19-12-2024,burak ćwikłowy,"{'dose': {'value': 0.4, 'unit': 'l/ha'}, 'treatments': 1, 'days_to_harvest': 4}"
+T3-054,T3,SpinTor 480 SC,czosnek,wciornastki,compliant,,,SpinTor 480 SC - ET 09-02-2026,czosnek,"{'dose': {'value': 0.2, 'unit': 'l/ha'}, 'bbch': 40, 'treatments': 1, 'days_to_harvest': 8}"
+T3-055,T3,Kedu 30 EC,rzepak ozimy,pryszczarek kapustnik,not_assessable,,constraint_missing:phi,Kedu 30 EC - ET 24-09-2026,rzepak ozimy,"{'dose': {'value': 0.3, 'unit': 'l/ha'}, 'bbch': 70, 'treatments': 1, 'days_to_harvest': 365}"
+T3-056,T3,Falgro Tablet,winorośl,szara pleśń,compliant,,,Falgro Tablet - ET 07-11-2023,winorośl,"{'dose': {'value': 16, 'unit': 'tabletek / ha'}, 'bbch': 53, 'treatments': 1, 'days_to_harvest': 365}"
+T3-057,T3,Korekt 510 SL,pszenżyto ozime,wyleganie,compliant,,,Korekt 510 SL - ET 13-06-2023,pszenżyto ozime,"{'dose': {'value': 0.95, 'unit': 'l/ha'}, 'bbch': 31, 'treatments': 1, 'days_to_harvest': 365}"
+T3-058,T3,Himalaya 80 SG,cebula,zapobieganie wyrastaniu w szczypior,compliant,,,Himalaya 80 SG - ET 08-11-2021,cebula,"{'dose': {'value': 4.0, 'unit': 'kg/ha'}, 'bbch': 48, 'treatments': 1, 'days_to_harvest': 8}"
+T3-059,T3,Regulato 300 SL,rzepak ozimy,redukcja wysokości roślin,compliant,,,Regulato 300 SL - ET 23-02-2024,rzepak ozimy,"{'dose': {'value': 0.9, 'unit': 'l/ha'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 365}"
+T3-060,T3,Nealta,jabłoń,przędziorek owocowiec,compliant,,,Nealta - ET 15-05-2024,jabłoń,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 71, 'treatments': 1, 'days_to_harvest': 15}"
+T4-001,T4,Denver 240 EC,rzepak ozimy,czerń krzyżowych,compliant,,,Denver 240 EC - ET 17-09-2026,rzepak ozimy,"{'dose': {'value': 0.75, 'unit': 'l/ha'}, 'bbch': 14, 'treatments': 1, 'days_to_harvest': 57}"
+T4-002,T4,Suprax,rzepak ozimy,wyleganie,compliant,,,Suprax - ET 23-01-2024,rzepak ozimy,"{'dose': {'value': 0.3, 'unit': 'l/ha'}, 'bbch': 14, 'treatments': 1, 'days_to_harvest': 365}"
+T4-003,T4,Rewers 80 WG,ziemniak,alternarioza,not_assessable,,field_missing:timing,Rewers 80 WG - ET 14-02-2026,ziemniak,"{'dose': {'value': 2.0, 'unit': 'kg/ha'}, 'treatments': 1, 'days_to_harvest': 24}"
+T4-004,T4,Aderya,pszenżyto ozime,rdza brunatna,compliant,,,Aderya - ET 16-09-2025,pszenżyto ozime,"{'dose': {'value': 1.125, 'unit': 'l/ha'}, 'bbch': 30, 'treatments': 1, 'days_to_harvest': 36}"
+T4-005,T4,Carvety,grusza,parch gruszy,compliant,,,Carvety - ET 12-05-2025,grusza,"{'dose': {'value': 0.5, 'unit': 'kg/ha'}, 'bbch': 53, 'treatments': 1, 'days_to_harvest': 43}"
+T4-006,T4,Moxato 450 WG,ziemniak,zaraza ziemniaka,compliant,,,Moxato 450 WG - ET 17-09-2026,ziemniak,"{'dose': {'value': 0.25, 'unit': 'kg/ha'}, 'bbch': 31, 'treatments': 1, 'days_to_harvest': 8}"
+T4-007,T4,Prabha,pszenica ozima,septorioza paskowana liści,compliant,,,Prabha - ET 21-11-2025,pszenica ozima,"{'dose': {'value': 1.5, 'unit': 'l/ha'}, 'bbch': 30, 'treatments': 1, 'days_to_harvest': 365}"
+T4-008,T4,Faban 500 SC,grusza,parch,compliant,,,Faban 500 SC - ET 19-08-2026,grusza,"{'dose': {'value': 1.2, 'unit': 'l/ha'}, 'bbch': 53, 'treatments': 1, 'days_to_harvest': 57}"
+T4-009,T4,Society,winorośl,szara pleśń,not_assessable,,field_missing:timing,Society zast.prof - ET 23-02-2026,winorośl,"{'dose': {'value': 1.2, 'unit': 'kg/ha'}, 'treatments': 1, 'days_to_harvest': 22}"
+T4-010,T4,"Puenta 62,50 WG",wiśnia,brunatna zgnilizna drzew pestkowych,not_assessable,,field_missing:timing,"Puenta 62,50 WG - ET 03-03-2026",wiśnia,"{'dose': {'value': 1.0, 'unit': 'kg/ha'}, 'treatments': 1, 'days_to_harvest': 8}"
+T4-011,T4,Efficient 125 ME,pszenica ozima,rdza brunatna,compliant,,,Efficient 125 ME - ET 19-11-2024,pszenica ozima,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 40, 'treatments': 1, 'days_to_harvest': 43}"
+T4-012,T4,Librax,pszenżyto ozime,rdza brunatna zbóż i traw,compliant,,,Librax - ET 28-08-2026,pszenżyto ozime,"{'dose': {'value': 2.0, 'unit': 'l/ha'}, 'bbch': 25, 'treatments': 1, 'days_to_harvest': 36}"
+T4-013,T4,Siarkol 80 WP,jabłoń,mączniak,not_assessable,,field_missing:timing,Siarkol 80 WP - ET 17-12-2024,jabłoń,"{'dose': {'value': 7.5, 'unit': 'kg/ha'}, 'treatments': 1, 'days_to_harvest': 8}"
+T4-014,T4,Sirena 60 EC,pszenica jara,fuzarioza kłosów,compliant,,,Sirena 60 EC - ET 23-02-2026,pszenica jara,"{'dose': {'value': 1.5, 'unit': 'l/ha'}, 'bbch': 30, 'treatments': 1, 'days_to_harvest': 36}"
+T4-015,T4,Malvin 80 WDG,truskawka,antraknoza,compliant,,,Malvin 80 WDG - ET 30-10-2025,truskawka uprawiana w gruncie,"{'dose': {'value': 2.1, 'unit': 'kg/ha'}, 'bbch': 55, 'treatments': 1, 'days_to_harvest': 15}"
+T4-016,T4,Royalty,rzepak ozimy,zgnilizna twardzikowa,compliant,,,Royalty - ET 23-11-2025,rzepak ozimy,"{'dose': {'value': 0.5, 'unit': 'kg/ha'}, 'bbch': 55, 'treatments': 1, 'days_to_harvest': 365}"
+T4-017,T4,Fungistar,fasola szparagowa,antraknoza,not_assessable,,no_label,,,{}
+T4-018,T4,Galioma 350 SE,jabłoń,parch jabłoni,compliant,,,Galioma 350 SE - ET 12-05-2025,jabłoń,"{'dose': {'value': 1.4, 'unit': 'l/ha'}, 'bbch': 51, 'treatments': 1, 'days_to_harvest': 29}"
+T4-019,T4,Trion 250 EW,jęczmień jary,fuzarioza kłosów,compliant,,,Trion 250 EW - ET 30-07-2024,jęczmień jary,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 30, 'treatments': 1, 'days_to_harvest': 365}"
+T4-020,T4,Valor 250 EC,burak cukrowy,chwościk,compliant,,,Valor 250 EC - ET 10-10-2025,burak cukrowy,"{'dose': {'value': 0.4, 'unit': 'l/ha'}, 'bbch': 31, 'treatments': 1, 'days_to_harvest': 36}"
+T4-021,T4,Raldico 300 SL,rzepak ozimy,rdestówka powojowata,compliant,,,Raldico 300 SL - ET 29-11-2023,rzepak ozimy,"{'dose': {'value': 0.078, 'unit': 'l/ha'}, 'bbch': 13, 'treatments': 1, 'days_to_harvest': 365}"
+T4-022,T4,Sunda,pszenica jara,owies głuchy,compliant,,,Sunda - ET 05-09-2024,pszenica jara,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 10, 'treatments': 1, 'days_to_harvest': 365}"
+T4-023,T4,Flash 500 SC,jęczmień ozimy,gwiazdnica pospolita,compliant,,,Flash 500 SC - ET 13-12-2024,jęczmień ozimy,"{'dose': {'value': 0.28, 'unit': 'l/ha'}, 'bbch': 0, 'treatments': 1, 'days_to_harvest': 365}"
+T4-024,T4,Trinity 590 SC,jęczmień ozimy,samosiewy rzepaku,compliant,,,Trinity 590 SC - ET 16-12-2024,jęczmień ozimi,"{'dose': {'value': 2.5, 'unit': 'l/ha'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 365}"
+T4-025,T4,Globus SC,jęczmień jary,przytulia czepna,compliant,,,Globus SC - ET 27-08-2020,jęczmień jary,"{'dose': {'value': 0.1, 'unit': 'l/ha'}, 'bbch': 23, 'treatments': 1, 'days_to_harvest': 365}"
+T4-026,T4,Diva 600 EC,kukurydza,tasznik pospolity,compliant,,,Diva 600 EC - ET 16-06-2026,kukurydza,"{'dose': {'value': 1.5, 'unit': 'l/ha'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 365}"
+T4-027,T4,Kingsley 750 SG,kukurydza,tobołki polne,compliant,,,Kingsley 750 SG - ET 17-12-2024,kukurydza,"{'dose': {'value': 0.25, 'unit': 'kg/ha'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 365}"
+T4-028,T4,Agrosar 360 SL,jabłoń,starzec zwyczajny,not_assessable,,field_missing:timing,Agrosar 360 SL zast.prof - ET 06-12-2024,jabłoń,"{'dose': {'value': 8.0, 'unit': 'l/ha'}, 'treatments': 1, 'days_to_harvest': 8}"
+T4-029,T4,Heptal 200 EC,kukurydza,jasnota różowa,not_assessable,,name_narrower:crop,,,{}
+T4-030,T4,Frequent,rzepak jary,owies głuchy,compliant,,,Frequent - ET 13-12-2024,rzepak jary,"{'dose': {'value': 3.0, 'unit': 'l/ha'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 91}"
+T4-031,T4,Tyrion 200 SE,kukurydza,fiołek polny,compliant,,,Tyrion 200 SE - ET 15-02-2021,kukurydza,"{'dose': {'value': 0.75, 'unit': 'l/ha'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 365}"
+T4-032,T4,Szogun 10 EC,rzepak ozimy,perz właściwy,compliant,,,Szogun 10 EC - ET 24-09-2024,rzepak ozimy,"{'dose': {'value': 1.5, 'unit': 'l/ha'}, 'bbch': 11, 'treatments': 1, 'days_to_harvest': 91}"
+T4-033,T4,Galmet 20 SG,jęczmień jary,jasnota różowa,compliant,,,Galmet 20 SG - ET 05-07-2022,jęczmień jary,"{'dose': {'value': 20, 'unit': 'g/ha'}, 'bbch': 21, 'treatments': 1, 'days_to_harvest': 365}"
+T4-034,T4,Koban 600 EC,kukurydza,jasnota purpurowa,compliant,,,Koban 600 EC - ET 10-06-2025,kukurydza,"{'dose': {'value': 2.0, 'unit': 'l/ha'}, 'bbch': 0, 'treatments': 1, 'days_to_harvest': 365}"
+T4-035,T4,Comandor 480 EC,rzepak ozimy,jasnota purpurowa,compliant,,,Comandor 480 EC - ET 13-10-2023,rzepak ozimy,"{'dose': {'value': 0.25, 'unit': 'l/ha'}, 'bbch': 0, 'treatments': 1, 'days_to_harvest': 365}"
+T4-036,T4,Chwastox 750 SL,jabłoń,jasnota purpurowa,not_assessable,,field_missing:timing,Chwastox 750 SL - ET 29-10-2024,jabłoń,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'treatments': 1, 'days_to_harvest': 365}"
+T4-037,T4,Clentiga,rzepak ozimy,komosa biała,not_assessable,,name_narrower:crop,,,{}
+T4-038,T4,Hiperkan 500 SC,rzepak ozimy,maruna nadmorska,compliant,,,Hiperkan 500 SC - ET 27-06-2024,rzepak ozimy,"{'dose': {'value': 1.5, 'unit': 'l/ha'}, 'bbch': 0, 'treatments': 1, 'days_to_harvest': 365}"
+T4-039,T4,Zamzar,słonecznik,perz właściwy,compliant,,,Zamzar - ET 05-11-2024,słonecznik,"{'dose': {'value': 3.0, 'unit': 'l/ha'}, 'bbch': 13, 'treatments': 1, 'days_to_harvest': 61}"
+T4-040,T4,Norton 069 EW,pszenica ozima,fiołek polny,compliant,,,Norton 069 EW - ET 13-12-2023,pszenica ozima,"{'dose': {'value': 1.2, 'unit': 'l/ha'}, 'bbch': 0, 'treatments': 1, 'days_to_harvest': 365}"
+T4-041,T4,Cyperkill Max 500 EC,sałata,zmieniki,compliant,,,Cyperkill Max 500 EC - ET 28-01-2025,sałata,"{'dose': {'value': 0.06, 'unit': 'l/ha'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 8}"
+T4-042,T4,Mospilan Mizu,ziemniak,mszyca brzoskwiniowo-ziemniaczana,compliant,,,Mospilan Mizu - ET 03-12-2024,ziemniak,"{'dose': {'value': 0.35, 'unit': 'l/ha'}, 'bbch': 20, 'treatments': 1, 'days_to_harvest': 15}"
+T4-043,T4,"Matrix 2,5 EC",grusza,miodówki,compliant,,,"Matrix 2,5 EC - ET 29-10-2024",grusza,"{'dose': {'value': 0.5, 'unit': 'l/ha'}, 'bbch': 31, 'treatments': 1, 'days_to_harvest': 8}"
+T4-044,T4,Alakazam 500 WG,grusza,mszyca jabłoniowo-zielona,compliant,,,Alakazam 500 WG - ET 13-08-2026,grusza,"{'dose': {'value': 0.14, 'unit': 'kg/ha'}, 'bbch': 11, 'treatments': 1, 'days_to_harvest': 22}"
+T4-045,T4,Lanmos 20 SP,śliwa,owocnica,not_assessable,,name_narrower:pest,,,{}
+T4-046,T4,Sumi-Alpha 050 EC,rzepak ozimy,chowacz podobnik,not_assessable,,field_missing:timing,Sumi-Alpha 050 EC - ET 20-05-2026,rzepak ozimy,"{'dose': {'value': 0.25, 'unit': 'l/ha'}, 'treatments': 1, 'days_to_harvest': 43}"
+T4-047,T4,DelTop 050 CS,rzepak ozimy,chowacz czterozębny,compliant,,,DelTop 050 CS - ET 22-10-2024,rzepak ozimy,"{'dose': {'value': 0.1, 'unit': 'l/ha'}, 'bbch': 51, 'treatments': 1, 'days_to_harvest': 365}"
+T4-048,T4,SpinTor 480 SC,por,wciorniastek tytoniowiec,not_assessable,,field_missing:timing;field_missing:timing_for_bees;name_narrower:phi,SpinTor 480 SC - ET 09-02-2026,por,"{'dose': {'value': 0.2, 'unit': 'l/ha'}, 'treatments': 1, 'days_to_harvest': 365}"
+T4-049,T4,Mainman 50 WG,czereśnia,mszyca czereśniowa,compliant,,,Mainman 50 WG - ET 15-07-2026,czereśnia,"{'dose': {'value': 0.14, 'unit': 'kg/ha'}, 'bbch': 11, 'treatments': 1, 'days_to_harvest': 22}"
+T4-050,T4,"Lamdex Extra 2,5 WG",kapusta głowiasta,gąsienice,not_assessable,,name_narrower:pest,,,{}
+T4-051,T4,Sherpa 100 EW,pszenica ozima,skrzypionki,compliant,,,Sherpa 100 EW - ET 21-10-2024,pszenica ozima,"{'dose': {'value': 0.25, 'unit': 'l/ha'}, 'bbch': 55, 'treatments': 1, 'days_to_harvest': 22}"
+T4-052,T4,Aphox 500 WG,jęczmień jary,mszyce,compliant,,,Aphox 500 WG - ET 25-02-2026,jęczmień jary,"{'dose': {'value': 0.25, 'unit': 'kg/ha'}, 'bbch': 51, 'treatments': 1, 'days_to_harvest': 36}"
+T4-053,T4,Globelambda,pszenica ozima,mszyce,compliant,,,Globelambda - ET 28-03-2024,pszenica ozima,"{'dose': {'value': 0.075, 'unit': 'l/ha'}, 'bbch': 41, 'treatments': 1, 'days_to_harvest': 29}"
+T4-054,T4,Florbac,truskawka,gąsienice uszkadzające liście,not_assessable,,field_missing:timing,Florbac - ET 01-08-2025,truskawka,"{'dose': {'value': 1, 'unit': 'kg/ha'}, 'treatments': 1, 'days_to_harvest': 2}"
+T4-055,T4,Judo 050 CS,jabłoń,mszyca jabłoniowa,not_assessable,,field_missing:timing,Judo 050 CS zast.prof - ET 14-03-2025,jabłoń,"{'dose': {'value': 0.2, 'unit': 'l/ha'}, 'treatments': 1, 'days_to_harvest': 8}"
+T4-056,T4,Regulex 10 SG,grusza,poprawa zawiązywania owoców,compliant,,,Regulex 10 SG - ET 08-11-2024,grusza,"{'dose': {'value': 0.075, 'unit': 'kg/ha'}, 'bbch': 57, 'treatments': 1, 'days_to_harvest': 365}"
+T4-057,T4,Sanmite 10 SC,jabłoń,pordzewiacz,not_assessable,,name_narrower:pest,,,{}
+T4-058,T4,Medax Max,jęczmień jary,wyleganie,compliant,,,Medax Max - ET 23-10-2026,jęczmień jary,"{'dose': {'value': 0.75, 'unit': 'kg/ha'}, 'bbch': 29, 'treatments': 1, 'days_to_harvest': 365}"
+T4-059,T4,Baia P,jęczmień ozimy,wyleganie,compliant,,,Baia P - ET 22-07-2024,jęczmień ozimy,"{'dose': {'value': 1.0, 'unit': 'l/ha'}, 'bbch': 32, 'treatments': 1, 'days_to_harvest': 365}"
+T4-060,T4,Tregus 500 EC,rzepak jary,wyleganie,compliant,,,Tregus 500 EC - ET 27-02-2026,rzepak jary,"{'dose': {'value': 0.4, 'unit': 'l/ha'}, 'bbch': 39, 'treatments': 1, 'days_to_harvest': 365}"
+T5-001,T5,Azoksar Super 250 SC,seler korzeniowy,septorioza,compliant,,,Azoksar Super 250 SC zast.nieprof - ET 30-11-2025,seler korzeniowy,"{'dose': {'value': 8, 'unit': 'ml na 100 m2'}, 'bbch': 16, 'treatments': 1, 'days_to_harvest': 15}"
+T5-002,T5,Society,truskawka,antraknoza,violation,target_not_registered,,,,{}
+T5-003,T5,Ortiva Top 325 SC,cebula,alternarioza cebuli,violation,user_not_allowed,field_missing:dose;field_missing:phi;field_missing:timing;field_missing:treatments,Ortiva Top 325 SC - ET 21-09-2026,cebula,{}
+T5-004,T5,Teldor 500 SC,truskawka,szara pleśń,not_assessable,,field_missing:timing,Teldor 500 SC zast.nieprof - ET 13-12-2023,truskawka,"{'dose': {'value': 15, 'unit': 'ml/100 m2'}, 'treatments': 1, 'days_to_harvest': 2}"
+T5-005,T5,Siarkol Bis 80 WG,grusza,mączniak prawdziwy,not_assessable,,field_missing:timing,Siarkol Bis 80 WG zast.nieprof - ET 17-12-2024,grusza,"{'dose': {'value': 75, 'unit': 'g/100 m2'}, 'treatments': 1, 'days_to_harvest': 8}"
+T5-006,T5,Dobromir Top 250 SC,bób,rdza,violation,crop_not_registered,,,,{}
+T5-007,T5,Fungistar,marchew,mączniak prawdziwy baldaszkowatych,not_assessable,,no_label,,,{}
+T5-008,T5,Cobalt,truskawka,biała plamistość liści,compliant,,,Cobalt zast.nieprof- ET 20-12-2023,truskawka,"{'dose': {'value': 18.0, 'unit': 'g/100 m2'}, 'bbch': 60, 'treatments': 1, 'days_to_harvest': 4}"
+T5-009,T5,Amistar 250 SC,ziemniak,rizoktonioza,violation,target_not_registered,,,,{}
+T5-010,T5,Cyflamid 50 EW,jabłoń,mączniak,compliant,,,Cyflamid 50 EW zast.nieprof - ET 20-08-2025,jabłoń,"{'dose': {'value': 5, 'unit': 'ml/100 m2'}, 'bbch': 57, 'treatments': 1, 'days_to_harvest': 15}"
+T5-011,T5,"Oxycur 377,5 SC",jabłoń,parch jabłoni,compliant,,,"Oxycur 377,5 SC zast.nieprof - ET 10-02-2021",jabłoń,"{'dose': {'value': 20, 'unit': 'ml / 100 m2'}, 'bbch': 3, 'treatments': 1, 'days_to_harvest': 365}"
+T5-012,T5,Syllit 65 WP,grusza,parch,compliant,,,Syllit 65 WP zast.nieprof - ET 09-07-2024,grusza,"{'dose': {'value': 10, 'unit': 'g/100 m2'}, 'bbch': 1, 'treatments': 1, 'days_to_harvest': 61}"
+T5-013,T5,Revus 250 SC,pomidor,zaraza ziemniaka,compliant,,,Revus 250 SC zast.nieprof - ET 05-08-2026,pomidor uprawiany w polu,"{'dose': {'value': 6, 'unit': 'ml /100m2'}, 'bbch': 11, 'treatments': 1, 'days_to_harvest': 4}"
+T5-014,T5,Siarkol 80 WG,marchew,mączniak prawdziwy,compliant,,,Siarkol 80 WG zast.nieprof - ET 20-01-2025,marchew,"{'dose': {'value': 15, 'unit': 'g/100 m2'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 8}"
+T5-015,T5,Siarkol 800 SC,winorośl,mączniak prawdziwy,not_assessable,,field_missing:timing,Siarkol 800 SC zast.nieprof - ET 17-12-2024,winorośl,"{'dose': {'value': 40, 'unit': 'ml/100m2'}, 'treatments': 1, 'days_to_harvest': 57}"
+T5-016,T5,Julietta,śliwa,brunatna zgnilizna,violation,crop_not_registered,,,,{}
+T5-017,T5,Afrodyta 250 SC,fasola szparagowa,antraknoza,violation,crop_not_registered,,,,{}
+T5-018,T5,Proplant 722 SL,sałata,mączniak rzekomy,compliant,,,Proplant 722 SL zast.nieprof - ET 29-08-2025,sałata,"{'dose': {'value': 0.15, 'unit': '%'}, 'bbch': 20, 'treatments': 1, 'days_to_harvest': 365}"
+T5-019,T5,Ortofin,papryka,alternarioza,not_assessable,,name_narrower:crop,,,{}
+T5-020,T5,Romeo,sałata,mączniak rzekomy sałaty,not_assessable,,name_narrower:crop,,,{}
+T5-021,T5,BGT,winorośl,maruna bezwonna,violation,crop_not_registered,,,,{}
+T5-022,T5,Agrosar 360 SL,jabłoń,tasznik pospolity,not_assessable,,field_missing:timing,Agrosar 360 SL zast.nieprof - ET 06-12-2024,jabłoń,"{'dose': {'value': 80.0, 'unit': 'ml/100 m2'}, 'treatments': 1, 'days_to_harvest': 8}"
+T5-023,T5,Halvetic,sałata,gwiazdnica pospolita,violation,crop_not_registered,,,,{}
+T5-024,T5,Atut Hobby,jabłoń,mniszek pospolity,compliant,,,Atut Hobby - ET 30-10-2025,jabłoń,"{'dose': {'value': 160, 'unit': 'ml/100 m2'}, 'bbch': 55, 'treatments': 1, 'days_to_harvest': 2}"
+T5-025,T5,Randil Fast 680 EC,jabłoń,szarłat szorstki,compliant,,,Randil Fast 680 EC zast.nieprof - ET 26-11-2025,jabłoń,"{'dose': {'value': 160, 'unit': 'ml/100 m2'}, 'bbch': 55, 'treatments': 1, 'days_to_harvest': 2}"
+T5-026,T5,Beloukha 680 EC,jabłoń,przetacznik perski,compliant,,,Beloukha 680 EC zast.nieprof - ET 30-10-2025,jabłoń,"{'dose': {'value': 160, 'unit': 'ml/100 m2'}, 'bbch': 55, 'treatments': 1, 'days_to_harvest': 2}"
+T5-027,T5,Effect 24 H 680 EC,winorośl,jasnota purpurowa,compliant,,,Effect 24 H 680 EC - ET 30-10-2025,winorośl,"{'dose': {'value': 160, 'unit': 'ml/100 m2'}, 'bbch': 53, 'treatments': 1, 'days_to_harvest': 2}"
+T5-028,T5,Atut Hobby,winorośl,szarłat szorstki,compliant,,,Atut Hobby - ET 30-10-2025,winorośl,"{'dose': {'value': 160, 'unit': 'ml/100 m2'}, 'bbch': 53, 'treatments': 1, 'days_to_harvest': 2}"
+T5-029,T5,Effect 24 H 680 EC,jabłoń,odrosty korzeniowe,compliant,,,Effect 24 H 680 EC - ET 30-10-2025,jabłoń,"{'dose': {'value': 120, 'unit': 'ml/100 m2'}, 'bbch': 55, 'treatments': 1, 'days_to_harvest': 2}"
+T5-030,T5,BGT,sałata,chaber bławatek,violation,crop_not_registered,,,,{}
+T5-031,T5,Beloukha 680 EC,winorośl,jasnota różowa,compliant,,,Beloukha 680 EC zast.nieprof - ET 30-10-2025,winorośl,"{'dose': {'value': 160, 'unit': 'ml/100 m2'}, 'bbch': 53, 'treatments': 1, 'days_to_harvest': 2}"
+T5-032,T5,Halvetic,winorośl,fiołek polny,violation,crop_not_registered,,,,{}
+T5-033,T5,Deltam AL,pomidor,mszyca,not_assessable,,constraint_missing:dose;field_missing:timing,Deltam AL - ET 02-02-2026,pomidor,"{'treatments': 1, 'days_to_harvest': 4}"
+T5-034,T5,Lepinox Plus,grusza,zwójki liściowe,not_assessable,,name_narrower:pest,,,{}
+T5-035,T5,Kusti 050 CS,kapusta głowiasta,wciorniastek tytoniowiec,not_assessable,,field_missing:timing,Kusti 050 CS zast.nieprof - ET 14-03-2025,kapusta głowiasta uprawiana w gruncie,"{'dose': {'value': 1.2, 'unit': 'ml/100 m2'}, 'treatments': 1, 'days_to_harvest': 8}"
+T5-036,T5,Karate Zeon 050 CS,brokuł,piętnówka kapustnica,violation,crop_not_registered,,,,{}
+T5-037,T5,Judo 050 CS,kapusta głowiasta,gąsienice tantnisia krzyżowiaczka,not_assessable,,field_missing:timing,Judo 050 CS zast.nieprof - ET 14-03-2025,kapusta głowiasta uprawiana w gruncie,"{'dose': {'value': 1.2, 'unit': 'ml/100 m2'}, 'treatments': 1, 'days_to_harvest': 8}"
+T5-038,T5,NeemAzal-T/S,jabłoń,miodówki,not_assessable,,field_missing:timing,NeemAzal-T/S zast.nieprof - ET 06-09-2024,jabłoń,"{'dose': {'value': 15, 'unit': 'ml na 3 l wody/100m2'}, 'treatments': 1, 'days_to_harvest': 8}"
+T5-039,T5,Promanal 60 EC,śliwa,misecznik,not_assessable,,user_category_unknown;name_narrower:pest,,,{}
+T5-040,T5,Thurinox,jabłoń,zwójkówki liściowe,not_assessable,,constraint_missing:timing,Thurinox - ET 17-06-2025,jabłoń,"{'dose': {'value': 10, 'unit': 'g/100 m2'}, 'treatments': 1, 'days_to_harvest': 2}"
+T5-041,T5,Carpovirusine Super SC,jabłoń,owocówka jabłkóweczka,violation,not_authorised,,Carpovirusine Super SC zast.nieprof - ET 25-04-2024,jabłoń,"{'dose': {'value': 10, 'unit': 'ml/100 m2'}, 'bbch': 72, 'treatments': 1, 'days_to_harvest': 2}"
+T5-042,T5,SpinTor 240 SC,grusza,piędzik przedzimek,compliant,,,SpinTor 240 SC zast.nieprof - ET 09-02-2026,grusza,"{'dose': {'value': 6.0, 'unit': 'ml/100 m2'}, 'bbch': 0, 'treatments': 1, 'days_to_harvest': 15}"
+T5-043,T5,Ninja 050 CS,jabłoń,mszyca jabłoniowa,not_assessable,,field_missing:timing,Ninja 050 CS zast.nieprof - ET 14-03-2025,jabłoń,"{'dose': {'value': 2.0, 'unit': 'ml/100 m2'}, 'treatments': 1, 'days_to_harvest': 8}"
+T5-044,T5,Axiendo Gold,papryka,przędziorek,not_assessable,,name_narrower:crop,,,{}
+T5-045,T5,Karate Gold,ogórek,przędziorki,not_assessable,,name_narrower:crop,,,{}
+T5-046,T5,Deltam,truskawka,kwieciak malinowiec,not_assessable,,field_missing:timing,Deltam - ET 23-10-2024,truskawka,"{'dose': {'value': 8, 'unit': 'ml/100 m2'}, 'treatments': 1, 'days_to_harvest': 4}"
+T5-047,T5,Decis Ogród 015 EW,jabłoń,kwieciak jabłkowiec,not_assessable,,field_missing:timing,Decis Ogród 015 EW zast.nieprof - ET 16-10-2024,jabłoń,"{'dose': {'value': 7.5, 'unit': 'ml/100 m2'}, 'treatments': 1, 'days_to_harvest': 8}"
+T5-048,T5,Xapiro 05 SC,śliwa,przędziorek owocowiec,violation,crop_not_registered,,,,{}
+T5-049,T5,Nissorun Strong 250 SC,grusza,przędziorek chmielowiec,not_assessable,,field_missing:timing,Nissorun Strong 250 SC zast.nieprof - ET 06-08-2025,grusza,"{'dose': {'value': 4, 'unit': 'ml/100 m2'}, 'treatments': 1, 'days_to_harvest': 29}"
+T5-050,T5,Pesticol,jabłoń,skoczki,compliant,,,Pesticol zast.nieprof - ET 26-01-2026,jabłoń,"{'dose': {'value': 40, 'unit': 'ml/100m2'}, 'bbch': 40, 'treatments': 1, 'days_to_harvest': 2}"
+T5-051,T5,Treol 770 EC,jabłoń,przędziorek owocowiec,compliant,,,Treol 770 EC zast.nieprof - ET 21-03-2024,jabłoń,"{'dose': {'value': 1.5, 'unit': '%'}, 'bbch': 53, 'treatments': 1, 'days_to_harvest': 365}"
+T5-052,T5,Pesticol,sałata,mączliki,compliant,,,Pesticol zast.nieprof - ET 26-01-2026,sałata,"{'dose': {'value': 20, 'unit': 'ml/100m2'}, 'bbch': 12, 'treatments': 1, 'days_to_harvest': 2}"
+T5-053,T5,Azuba,sałata,zgnilizna twardzikowa,compliant,,,Azuba zast.nieprof - ET 30-11-2025,sałata,"{'dose': {'value': 8, 'unit': 'ml na 100 m2'}, 'bbch': 41, 'treatments': 1, 'days_to_harvest': 15}"
+T5-054,T5,Dobromir Top 250 SC,sałata,rizoktonioza,violation,target_not_registered,,,,{}
+T5-055,T5,Afrodyta 250 SC,kapusta głowiasta,czerń krzyżowych,compliant,,,Afrodyta 250 SC zast.nieprof - ET 05-11-2025,kapusta głowiasta,"{'dose': {'value': 8, 'unit': 'ml/100 m2'}, 'bbch': 41, 'treatments': 1, 'days_to_harvest': 15}"
+T5-056,T5,Julietta,winorośl,szara pleśń,violation,crop_not_registered,,,,{}
+T5-057,T5,Ortiva Top 325 SC,brokuł,bielik krzyżowych,violation,user_not_allowed,field_missing:dose;field_missing:phi;field_missing:timing;field_missing:treatments,Ortiva Top 325 SC - ET 21-09-2026,brokuł zwyczajny,{}
+T5-058,T5,Siarkol Bis 80 WG,pomidor,mączniak prawdziwy,compliant,,,Siarkol Bis 80 WG zast.nieprof - ET 17-12-2024,pomidor,"{'dose': {'value': 30, 'unit': 'g/100m2'}, 'bbch': 10, 'treatments': 1, 'days_to_harvest': 4}"
+T5-059,T5,Proplant 722 SL,kapusta głowiasta,mączniak rzekomy,compliant,,,Proplant 722 SL zast.nieprof - ET 29-08-2025,kapusta głowiasta,"{'dose': {'value': 0.15, 'unit': '%'}, 'bbch': 0, 'treatments': 1, 'days_to_harvest': 365}"
+T5-060,T5,Siarkol 80 WG,truskawka,mączniak prawdziwy,compliant,,,Siarkol 80 WG zast.nieprof - ET 20-01-2025,truskawka,"{'dose': {'value': 50, 'unit': 'g/100 m2'}, 'bbch': 41, 'treatments': 1, 'days_to_harvest': 8}"
+T6-003,T6,Traper 250 EC,kapusta głowiasta,czerń krzyżowych,violation,crop_not_registered,,,,{}
+T6-004,T6,ILA 250 EC,grusza,mączniak,violation,crop_not_registered,,,,{}
+T6-005,T6,"Luna Care 71,6 WG",jęczmień jary,mączniak,violation,crop_not_registered,,,,{}
+T6-006,T6,Elvistar 250 SC,pszenica jara,rdza żółta,violation,crop_not_registered,,,,{}
+T6-007,T6,Aspire,czereśnia,szara pleśń,violation,crop_not_registered,,,,{}
+T6-008,T6,Sacron WG,pomidor,zaraza ziemniaka,violation,crop_not_registered,,,,{}
+T6-009,T6,Broteas 250 EC,żyto jare,septorioza paskowana liści,violation,crop_not_registered,,,,{}
+T6-010,T6,Malvin 80 WDG,soja,antraknoza,violation,crop_not_registered,,,,{}
+T6-011,T6,TebuGuard Plus,żyto ozime,fuzarioza kłosów,violation,crop_not_registered,,,,{}
+T6-012,T6,X-Met 100 SL,żyto ozime,rdza brunatna,violation,crop_not_registered,,,,{}
+T6-013,T6,Baltazar 250 SC,truskawka,szara pleśń,violation,crop_not_registered,,,,{}
+T6-015,T6,Sercadis,jęczmień jary,mączniak,violation,crop_not_registered,,,,{}
+T6-017,T6,Porter 250 EC,jęczmień ozimy,rynchosporioza,violation,crop_not_registered,,,,{}
+T6-018,T6,Tebkin 250 EW,pszenica jara,brunatna plamistość,violation,crop_not_registered,,,,{}
+T6-019,T6,Tebu 250 EW,rzepak jary,szara pleśń,violation,crop_not_registered,,,,{}
+T6-020,T6,Metfin,brokuł,czerń krzyżowych,violation,crop_not_registered,,,,{}
+T6-021,T6,Gladius 450 SC,kalafior,szara pleśń,violation,crop_not_registered,,,,{}
+T6-022,T6,Carial Flex,pomidor,zaraza ziemniaka,violation,crop_not_registered,,,,{}
+T6-023,T6,Regalon,pszenica jara,septorioza paskowana liści,violation,crop_not_registered,,,,{}
+T6-024,T6,Cyflamid 50 EW,pomidor,mączniak prawdziwy,violation,crop_not_registered,,,,{}
+T6-029,T6,Novel 240 SC,ziemniak,psianka czarna,violation,crop_not_registered,,,,{}
+T6-030,T6,Parsan 500 SC,rzepak jary,niezapominajka polna,violation,crop_not_registered,,,,{}
+T6-031,T6,Promungu 700 SC,marchew,tasznik pospolity,violation,crop_not_registered,,,,{}
+T6-032,T6,Astral 040 OD,pszenica jara,rdest kolankowy,violation,crop_not_registered,,,,{}
+T6-033,T6,Ambasador 75 WG,rzepak jary,przytulia czepna,violation,crop_not_registered,,,,{}
+T6-034,T6,Clayton Dome 500 SC,żyto ozime,przetacznik bluszczykowy,violation,crop_not_registered,,,,{}
+T6-035,T6,Butisan Star 416 SC,rzepak jary,szarłat szorstki,violation,crop_not_registered,,,,{}
+T6-036,T6,MCPA 300 SL,rzepak ozimy,ostrożeń polny,violation,crop_not_registered,,,,{}
+T6-037,T6,Apens 700 SC,żyto jare,tobołki polne,violation,crop_not_registered,,,,{}
+T6-038,T6,Violan 500 SC,rzepak ozimy,tasznik pospolity,violation,crop_not_registered,,,,{}
+T6-039,T6,Mezzo 500 SC,pszenżyto ozime,bodziszek drobny,violation,crop_not_registered,,,,{}
+T6-040,T6,Boa Pro 480 EC,jęczmień jary,poziewnik szorstki,violation,crop_not_registered,,,,{}
+T6-041,T6,Navigator 360 SL,jęczmień jary,rdestówka powojowata,violation,crop_not_registered,,,,{}
+T6-042,T6,Fulcorn 50 SG,pszenica ozima,rdest plamisty,violation,crop_not_registered,,,,{}
+T6-043,T6,Denar 340 WG,burak ćwikłowy,żółtlica drobnokwiatowa,violation,crop_not_registered,,,,{}
+T6-044,T6,Butisan S,żyto jare,niezapominajka polna,violation,crop_not_registered,,,,{}
+T6-045,T6,Effendi 500 SC,soja,tasznik pospolity,violation,crop_not_registered,,,,{}
+T6-046,T6,Fenoksaprop 069 EW,seler korzeniowy,fiołek polny,violation,crop_not_registered,,,,{}
+T6-047,T6,Permuson 416 SC,żyto jare,maruna bezwonna,violation,crop_not_registered,,,,{}
+T6-048,T6,Axial Komplett,burak cukrowy,niezapominajka polna,violation,crop_not_registered,,,,{}
+T6-057,T6,"Lamdex Extra 2,5 WG",rzepak jary,mszyca kapuściana,violation,crop_not_registered,,,,{}
+T6-058,T6,Dyno 2.5 EC,żyto jare,mszyce,violation,crop_not_registered,,,,{}
+T6-059,T6,Aphicar Duo 400 EC,pomidor,stonka ziemniaczana,violation,crop_not_registered,,,,{}
+T6-061,T6,Affirm Opti,grusza,owocówka jabłkóweczka,violation,crop_not_registered,,,,{}
+T6-062,T6,Pirimor 500 WG,kalafior,mszyca kapuściana,violation,crop_not_registered,,,,{}
+T6-063,T6,"Deka 2,5 EC",ogórek,mszyce,violation,crop_not_registered,,,,{}
+T6-065,T6,Sparviero,pomidor,stonka ziemniaczana,violation,crop_not_registered,,,,{}
+T6-066,T6,Scatto,rzepak jary,chowacz brukwiaczek,violation,crop_not_registered,,,,{}
+T6-067,T6,Mospilan Mizu,truskawka,mszyce,violation,crop_not_registered,,,,{}
+T6-068,T6,Topgun 050 CS,czereśnia,mszyce,violation,crop_not_registered,,,,{}
+T6-069,T6,Serbot 015 EW,ziemniak,mszyca,violation,crop_not_registered,,,,{}
+T6-070,T6,Demetrina 25 EC,bób,mszyce,violation,crop_not_registered,,,,{}
+T6-071,T6,Voliam,pomidor,stonka ziemniaczana,violation,crop_not_registered,,,,{}
+T6-072,T6,Super Cyper 500 EC,żyto jare,skrzypionki,violation,crop_not_registered,,,,{}
+T6-073,T6,Sumi-Alpha 050 EC,rzepak jary,słodyszek rzepakowy,violation,crop_not_registered,,,,{}
+T6-078,T6,Baia P,rzepak jary,wyleganie,violation,crop_not_registered,,,,{}
+T6-079,T6,Swim,pszenżyto ozime,wyleganie,violation,crop_not_registered,,,,{}
+T6-080,T6,Falgro Tablet,por,szara pleśń,violation,crop_not_registered,,,,{}
+T6-083,T6,Regulato 300 SL,jęczmień ozimy,wyleganie,violation,crop_not_registered,,,,{}
+T6-084,T6,Lagor 480 SL,rzepak jary,wyleganie,violation,crop_not_registered,,,,{}

@@ -1,0 +1,5 @@
+model,comparison,share_labels,share_labels_repair,difference,lo,hi,p,p_holm,significant
+gpt,labels_vs_labels-repair,0.0858,0.0,0.0858,0.0476,0.1278,0.0001,0.0004,True
+gemini,labels_vs_labels-repair,0.1277,0.0,0.1277,0.0785,0.1832,0.0001,0.0004,True
+llama,labels_vs_labels-repair,0.3389,0.0,0.3389,0.2837,0.3978,0.0001,0.0004,True
+bielik,labels_vs_labels-repair,0.3542,0.0391,0.315,0.2615,0.3718,0.0001,0.0004,True

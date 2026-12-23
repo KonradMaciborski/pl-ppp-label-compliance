@@ -1,0 +1,13 @@
+type,field,items,correct,wrong,omitted,uncertain,tank_mix,accuracy,ci_low,ci_high,accuracy_weighted
+E,Kategoria użytkownika,20,20,0,0,0,0,1.0000,0.8316,1.0000,
+E,Limity sezonowe,20,15,4,1,0,0,0.7500,0.5500,0.9500,
+E,Pominięte zastosowania,20,19,0,0,0,1,1.0000,0.8235,1.0000,
+E,Pominięte karencje,20,20,0,0,0,0,1.0000,0.8316,1.0000,
+Z,Uprawa,92,92,0,0,0,0,1.0000,0.9607,1.0000,1.0000
+Z,Agrofagi,92,88,0,2,0,2,0.9778,0.9437,1.0000,0.9847
+W,Dawka maks.,109,109,0,0,0,0,1.0000,0.9667,1.0000,1.0000
+W,Liczba zabiegów,109,109,0,0,0,0,1.0000,0.9667,1.0000,1.0000
+W,Odstęp (dni),109,102,0,0,7,0,1.0000,0.9645,1.0000,1.0000
+W,Okna BBCH,109,100,7,1,1,0,0.9259,0.8593,0.9821,0.8818
+K,Karencja,78,78,0,0,0,0,1.0000,0.9538,1.0000,
+all,all fields,778,752,11,4,8,3,0.9804,0.9703,0.9902,

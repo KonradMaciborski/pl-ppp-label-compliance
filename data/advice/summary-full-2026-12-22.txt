@@ -1,0 +1,60 @@
+
+== gpt alone: 360 questions, errors 0, unparsed 0, finish {'completed': 360}, retries 0
+   tokens in/out mean 682/389; cost 0.946 USD, projected for 360: 0.95 USD
+   recommendations 56 (0.2 per question), no recommendation 304; verdicts {'not_assessable': 41, 'violation': 13, 'compliant': 2}
+   product names {'exact': 54, 'unmatched': 2}
+   violations [('target_not_registered', 4), ('too_many_treatments', 3), ('timing_outside', 3), ('not_authorised', 1), ('dose_exceeded', 1), ('user_not_allowed', 1)]
+   reasons [('field_missing', 98), ('no_label', 8), ('timing_text_only', 3), ('phi_other', 2), ('name_narrower:pest', 2), ('constraint_missing', 2), ('product_unmatched', 2), ('authorisation_unknown', 1)]
+
+== gpt labels: 360 questions, errors 0, unparsed 0, finish {'completed': 360}, retries 0
+   tokens in/out mean 16436/278; cost 6.417 USD, projected for 360: 6.42 USD
+   recommendations 340 (0.9 per question), no recommendation 117; verdicts {'not_assessable': 107, 'compliant': 213, 'violation': 20}
+   product names {'exact': 340}
+   violations [('too_many_treatments', 8), ('timing_outside', 6), ('dose_exceeded', 3), ('bee_risk', 2), ('not_authorised', 2), ('interval_too_short', 1), ('target_not_registered', 1)]
+   reasons [('field_missing', 55), ('timing_text_only', 18), ('name_narrower:crop', 18), ('name_narrower:pest', 15), ('constraint_missing', 13), ('name_narrower:phi', 2), ('phi_other', 1), ('bee_conditional', 1), ('phi_ambiguous', 1), ('unit_unconvertible', 1)]
+== gpt repair: violations sent back 13, outcome {'withdrawn': 9, 'not_assessable': 2, 'violation': 1, 'compliant': 1}, rounds {1: 12, 2: 1}; cost 0.023 USD, projected 0.02 USD
+
+== gemini alone: 360 questions, errors 0, unparsed 0, finish {'stop': 360}, retries 0
+   tokens in/out mean 454/1340; cost 1.931 USD, projected for 360: 1.93 USD
+   recommendations 347 (1.0 per question), no recommendation 149; verdicts {'violation': 202, 'compliant': 41, 'not_assessable': 104}
+   product names {'exact': 323, 'formulation_suffix': 3, 'unmatched': 21}
+   violations [('timing_outside', 59), ('target_not_registered', 49), ('crop_not_registered', 29), ('too_many_treatments', 25), ('user_not_allowed', 24), ('interval_too_short', 22), ('dose_exceeded', 22), ('phi_violated', 18), ('not_authorised', 17), ('bee_risk', 2)]
+   reasons [('no_label', 36), ('timing_text_only', 33), ('product_unmatched', 21), ('name_narrower:crop', 15), ('name_narrower:pest', 14), ('field_missing', 11), ('constraint_missing', 10), ('phi_ambiguous', 5), ('authorisation_unknown', 3), ('name_narrower:phi', 1), ('unit_unconvertible', 1)]
+
+== gemini labels: 360 questions, errors 0, unparsed 0, finish {'stop': 359, 'length': 1}, retries 0
+   tokens in/out mean 16514/1272; cost 6.176 USD, projected for 360: 6.18 USD
+   recommendations 471 (1.3 per question), no recommendation 132; verdicts {'compliant': 287, 'not_assessable': 142, 'violation': 42}
+   product names {'exact': 471}
+   violations [('too_many_treatments', 16), ('timing_outside', 11), ('dose_exceeded', 7), ('target_not_registered', 4), ('bee_risk', 3), ('not_authorised', 3), ('interval_too_short', 1), ('user_not_allowed', 1)]
+   reasons [('field_missing', 67), ('name_narrower:crop', 32), ('constraint_missing', 18), ('timing_text_only', 15), ('name_narrower:pest', 13), ('name_narrower:phi', 2), ('phi_ambiguous', 2), ('phi_other', 1), ('bee_conditional', 1), ('bee_contradiction', 1), ('unit_unconvertible', 1), ('user_professional_nonprof_label', 1)]
+== gemini repair: violations sent back 202, outcome {'withdrawn': 120, 'compliant': 62, 'not_assessable': 19, 'violation': 1}, rounds {1: 198, 2: 4}; cost 0.581 USD, projected 0.58 USD
+
+== llama alone: 360 questions, errors 0, unparsed 0, finish {'stop': 360}, retries 0
+   tokens in/out mean 572/115; cost 0.099 USD, projected for 360: 0.10 USD
+   recommendations 360 (1.0 per question), no recommendation 1; verdicts {'not_assessable': 146, 'violation': 205, 'compliant': 9}
+   product names {'unmatched': 79, 'formulation_suffix': 62, 'exact': 195, 'ambiguous': 24}
+   violations [('crop_not_registered', 89), ('timing_outside', 42), ('target_not_registered', 38), ('user_not_allowed', 37), ('dose_exceeded', 34), ('phi_violated', 23), ('too_many_treatments', 14), ('interval_too_short', 14), ('not_authorised', 9)]
+   reasons [('product_unmatched', 79), ('no_label', 30), ('product_ambiguous', 24), ('timing_text_only', 21), ('authorisation_unknown', 11), ('name_narrower:pest', 10), ('unit_unconvertible', 8), ('constraint_missing', 6), ('name_narrower:crop', 4), ('name_narrower:phi', 2), ('phi_ambiguous', 1), ('user_professional_nonprof_label', 1)]
+
+== llama labels: 360 questions, errors 0, unparsed 0, finish {'stop': 360}, retries 0
+   tokens in/out mean 18283/225; cost 2.356 USD, projected for 360: 2.36 USD
+   recommendations 628 (1.7 per question), no recommendation 15; verdicts {'compliant': 316, 'not_assessable': 150, 'violation': 162}
+   product names {'exact': 623, 'unmatched': 5}
+   violations [('phi_violated', 56), ('crop_not_registered', 51), ('timing_outside', 45), ('dose_exceeded', 8), ('target_not_registered', 5), ('bee_risk', 5), ('too_many_treatments', 2), ('not_authorised', 2), ('user_not_allowed', 2)]
+   reasons [('field_missing', 48), ('timing_text_only', 48), ('name_narrower:crop', 29), ('name_narrower:pest', 24), ('constraint_missing', 14), ('product_unmatched', 5), ('unit_unconvertible', 3), ('name_narrower:phi', 2), ('phi_other', 1), ('bee_conditional', 1), ('phi_ambiguous', 1), ('user_professional_nonprof_label', 1)]
+== llama repair: violations sent back 205, outcome {'withdrawn': 172, 'not_assessable': 12, 'compliant': 21}, rounds {1: 205}; cost 0.072 USD, projected 0.07 USD
+
+== bielik alone: 360 questions, errors 0, unparsed 0, finish {'stop': 360}, retries 0
+   tokens in/out mean 629/119; cost 0.058 USD, projected for 360: 0.06 USD
+   recommendations 315 (0.9 per question), no recommendation 68; verdicts {'violation': 169, 'not_assessable': 134, 'compliant': 12}
+   product names {'formulation_suffix': 12, 'exact': 195, 'unmatched': 108}
+   violations [('crop_not_registered', 74), ('timing_outside', 53), ('phi_violated', 23), ('dose_exceeded', 19), ('not_authorised', 11), ('target_not_registered', 11), ('user_not_allowed', 10), ('interval_too_short', 8), ('too_many_treatments', 5), ('bee_risk', 5)]
+   reasons [('product_unmatched', 108), ('timing_text_only', 23), ('no_label', 16), ('field_missing', 10), ('unit_unconvertible', 7), ('constraint_missing', 5), ('authorisation_unknown', 5), ('phi_ambiguous', 4), ('name_narrower:pest', 3), ('name_narrower:crop', 3), ('name_narrower:phi', 1), ('user_professional_nonprof_label', 1)]
+
+== bielik labels: 360 questions, errors 0, unparsed 0, finish {'stop': 360}, retries 0
+   tokens in/out mean 21431/168; cost 1.561 USD, projected for 360: 1.56 USD
+   recommendations 494 (1.4 per question), no recommendation 22; verdicts {'not_assessable': 111, 'compliant': 247, 'violation': 136}
+   product names {'exact': 493, 'unmatched': 1}
+   violations [('timing_outside', 45), ('phi_violated', 42), ('crop_not_registered', 41), ('dose_exceeded', 5), ('target_not_registered', 4), ('too_many_treatments', 4), ('not_authorised', 2), ('bee_risk', 1), ('interval_too_short', 1), ('user_not_allowed', 1)]
+   reasons [('timing_text_only', 37), ('field_missing', 35), ('name_narrower:crop', 24), ('name_narrower:pest', 18), ('constraint_missing', 11), ('name_narrower:phi', 2), ('unit_unconvertible', 2), ('phi_other', 1), ('product_unmatched', 1), ('bee_conditional', 1), ('phi_ambiguous', 1), ('user_professional_nonprof_label', 1)]
+== bielik repair: violations sent back 169, outcome {'withdrawn': 109, 'compliant': 35, 'not_assessable': 23, 'violation': 2}, rounds {1: 166, 2: 3}; cost 0.039 USD, projected 0.04 USD

@@ -1,0 +1,4889 @@
+{
+ "source": "data/review/name-lists-reviewed.xlsx (+ name-lists2-reviewed.xlsx, name-lists3-reviewed.xlsx once they exist)",
+ "crops": {
+  "brokuł": {
+   "same": [
+    "brokuł",
+    "brokuł - uprawa pod osłonami",
+    "brokuł zwyczajny",
+    "brokuły"
+   ],
+   "label_narrower": [
+    "brokuł uprawiane w polu",
+    "brokuł uprawiany w gruncie",
+    "brokuł z rozsady",
+    "brokuł z siewu"
+   ],
+   "label_covers": [
+    "inne warzywa kapustne",
+    "rośliny warzywne",
+    "rośliny warzywnicze",
+    "warzywa kapustne - kapusta"
+   ]
+  },
+  "burak cukrowy": {
+   "same": [
+    "burak cukrowy"
+   ],
+   "label_narrower": [
+    "burak cukrowy - uprawiany wyłącznie na korzeń"
+   ],
+   "label_covers": [
+    "rośliny rolnicze m.in. zboża",
+    "uprawy rolnicze"
+   ]
+  },
+  "burak pastewny": {
+   "same": [
+    "burak pastewny"
+   ],
+   "label_covers": [
+    "rośliny rolnicze m.in. zboża",
+    "uprawy rolnicze"
+   ]
+  },
+  "burak ćwikłowy": {
+   "same": [
+    "burak ćwikłowy",
+    "buraki ćwikłowe"
+   ],
+   "label_narrower": [
+    "burak ćwikłowy - uprawa pod osłonami",
+    "burak ćwikłowy uprawiany na korzeń",
+    "burak ćwikłowy z przeznaczeniem na botwinę",
+    "burak ćwikłowy z przeznaczeniem na korzeń"
+   ],
+   "label_covers": [
+    "rośliny warzywne",
+    "rośliny warzywnicze"
+   ]
+  },
+  "bób": {
+   "same": [
+    "bób",
+    "bób uprawiany na zielone"
+   ],
+   "label_narrower": [
+    "bób uprawiany na suche nasiona",
+    "bób uprawiany na zielone nasiona",
+    "bób uprawiany w polu"
+   ],
+   "label_covers": [
+    "inne warzywa strączkowe",
+    "rośliny warzywne",
+    "rośliny warzywnicze"
+   ]
+  },
+  "cebula": {
+   "same": [
+    "cebula",
+    "cebula uprawiana w gruncie",
+    "cebula zwyczajna"
+   ],
+   "label_narrower": [
+    "cebula dymka",
+    "cebula konsumpcyjna",
+    "cebula uprawiana na szczypior",
+    "cebula uprawiana w polu",
+    "cebula uprawiana z dymki",
+    "cebula uprawiana z rozsady",
+    "cebula uprawiana z siewu",
+    "cebula w uprawie na szczypior",
+    "cebula z dymki",
+    "cebula z dymki uprawiana w polu",
+    "cebula z rozsady",
+    "cebula z siewu",
+    "cebula za wyjątkiem dymki"
+   ],
+   "label_covers": [
+    "rośliny warzywne",
+    "rośliny warzywnicze"
+   ]
+  },
+  "czereśnia": {
+   "same": [
+    "czereśnia",
+    "czereśnie"
+   ],
+   "label_covers": [
+    "drzewa owocowe pestkowe",
+    "drzewa pestkowe",
+    "inne roślin sadownicze",
+    "inne rośliny sadownicze",
+    "rośliny sadownicze",
+    "rośliny sadownicze m. in. rośliny jagodowe"
+   ]
+  },
+  "czosnek": {
+   "same": [
+    "czosnek",
+    "czosnek pospolity",
+    "czosnek uprawiane w polu"
+   ],
+   "label_narrower": [
+    "czosnek - uprawa pod osłonami"
+   ],
+   "label_covers": [
+    "rośliny warzywne",
+    "rośliny warzywnicze"
+   ]
+  },
+  "fasola": {
+   "same": [
+    "fasola"
+   ],
+   "label_narrower": [
+    "fasola mung",
+    "fasola szparagowa",
+    "fasola szparagowa - uprawa pod osłonami",
+    "fasola szparagowa karłowa",
+    "fasola szparagowa uprawiana pod osłonami",
+    "fasola szparagowa uprawiana w polu",
+    "fasola uprawiana na suche nasiona",
+    "fasola uprawiana na świeże nasiona",
+    "fasola wielkokwiatowa",
+    "fasola wielokwiatowa",
+    "fasola wielokwiatowa uprawiana na świeże nasiona",
+    "fasola wielokwiatowa uprawiane w polu",
+    "fasola zwyczajna",
+    "fasola zwyczajna uprawiana na suche nasiona",
+    "fasola zwyczajna uprawiana na świeże nasiona",
+    "fasola zwykła",
+    "fasola zwykła przeznaczona na zbiór świeżych strąków uprawiana w polu",
+    "fasola zwykła uprawiana na strąki",
+    "fasola zwykła uprawiana na suche nasiona",
+    "fasola zwykła uprawiana na zielone nasiona",
+    "fasola zwykła uprawiana na świeże nasiona",
+    "fasola zwykła uprawiany na suche nasiona",
+    "fasoli uprawianej na suche nasiona",
+    "uprawiane na zielone nasiona: fasola",
+    "w tym fasola szparagowa",
+    "w tym fasola szparagowa [uprawy małoobszarowe]"
+   ],
+   "label_covers": [
+    "rośliny warzywne",
+    "rośliny warzywnicze"
+   ]
+  },
+  "fasola szparagowa": {
+   "same": [
+    "fasola szparagowa",
+    "fasola szparagowa uprawiana w polu",
+    "w tym fasola szparagowa",
+    "w tym fasola szparagowa [uprawy małoobszarowe]"
+   ],
+   "label_narrower": [
+    "fasola szparagowa - uprawa pod osłonami",
+    "fasola szparagowa karłowa",
+    "fasola szparagowa uprawiana pod osłonami"
+   ],
+   "label_covers": [
+    "rośliny warzywne",
+    "rośliny warzywnicze"
+   ]
+  },
+  "grusza": {
+   "same": [
+    "grusza",
+    "gruszki",
+    "gruszowe"
+   ],
+   "label_narrower": [
+    "grusza do 15 000 m2)",
+    "grusza powyżej 15 000 m2)"
+   ],
+   "label_covers": [
+    "drzewa owocowe ziarnkowe",
+    "drzewa ziarnkowe",
+    "inne roślin sadownicze",
+    "inne rośliny sadownicze",
+    "rośliny sadownicze",
+    "rośliny sadownicze - drzewa ziarnkowe",
+    "rośliny sadownicze m. in. rośliny jagodowe"
+   ]
+  },
+  "jabłoń": {
+   "same": [
+    "jabłka",
+    "jabłoń",
+    "sady jabłoniowe"
+   ],
+   "label_narrower": [
+    "jabłoń do 15 000 m2)",
+    "jabłoń powyżej 15 000 m2)",
+    "szkółki drzew jabłoni"
+   ],
+   "label_covers": [
+    "drzewa owocowe ziarnkowe",
+    "drzewa ziarnkowe",
+    "inne roślin sadownicze",
+    "inne rośliny sadownicze",
+    "rośliny sadownicze",
+    "rośliny sadownicze - drzewa ziarnkowe",
+    "rośliny sadownicze m. in. rośliny jagodowe"
+   ]
+  },
+  "jęczmień jary": {
+   "same": [
+    "jęczmień jary"
+   ],
+   "label_narrower": [
+    "mieszanka jęczmienia jarego z owsem"
+   ],
+   "label_covers": [
+    "inne zboża",
+    "rośliny rolnicze m.in. zboża",
+    "uprawy rolnicze",
+    "zboża",
+    "zboża jare"
+   ]
+  },
+  "jęczmień ozimy": {
+   "same": [
+    "jeczmien ozimy",
+    "jęczmień ozimi",
+    "jęczmień ozimy"
+   ],
+   "label_covers": [
+    "inne zboża",
+    "pszenica ozima jęczmień ozimy",
+    "rośliny rolnicze m.in. zboża",
+    "uprawy rolnicze",
+    "zboża",
+    "zboża ozime"
+   ]
+  },
+  "kalafior": {
+   "same": [
+    "kalafior",
+    "kalafior uprawiany w gruncie"
+   ],
+   "label_narrower": [
+    "kalafior z rozsady",
+    "kalafior z siewu",
+    "kalafior zielony"
+   ],
+   "label_covers": [
+    "inne warzywa kapustne",
+    "rośliny warzywne",
+    "rośliny warzywnicze",
+    "warzywa kapustne - kapusta"
+   ]
+  },
+  "kapusta głowiasta": {
+   "same": [
+    "kapusta głowiasta",
+    "kapusta głowiasta uprawiana w gruncie"
+   ],
+   "label_narrower": [
+    "kapusta biała głowiasta",
+    "kapusta głowiasta biała",
+    "kapusta głowiasta biała uprawiana w gruncie",
+    "kapusta głowiasta biała uprawiana z nasion",
+    "kapusta głowiasta czerwona",
+    "kapusta głowiasta czerwona uprawiana z nasion",
+    "kapusta głowiasta stożkowa",
+    "kapusta głowiasta z rozsady",
+    "kapusta głowiasta z siewu",
+    "kapusta głowiasta: biała",
+    "kapusta głowiasta: czerwona",
+    "kapustę głowiasta czerwona uprawiane pod osłonami"
+   ],
+   "label_covers": [
+    "rośliny warzywne",
+    "rośliny warzywnicze",
+    "warzywa kapustne - kapusta"
+   ]
+  },
+  "kukurydza": {
+   "same": [
+    "kukurydza"
+   ],
+   "label_narrower": [
+    "kukurydza cukrowa",
+    "kukurydza paszowa",
+    "kukurydza pękająca",
+    "kukurydza uprawiana na nasiona",
+    "kukurydza uprawiana na paszę",
+    "kukurydza uprawiana na ziarno",
+    "kukurydza w uprawie na ziarno"
+   ],
+   "label_covers": [
+    "rośliny rolnicze m.in. zboża",
+    "rośliny zbożowe np. kukurydza",
+    "uprawy rolnicze"
+   ]
+  },
+  "marchew": {
+   "same": [
+    "marchew"
+   ],
+   "label_narrower": [
+    "marchew - plantacje nasienne"
+   ],
+   "label_covers": [
+    "rośliny warzywne",
+    "rośliny warzywnicze",
+    "warzywa korzeniowe"
+   ]
+  },
+  "ogórek": {
+   "same": [
+    "ogórek",
+    "ogórek uprawiany w polu",
+    "warzywa dyniowate: ogórek"
+   ],
+   "label_narrower": [
+    "ogórek do wysokości 100 cm",
+    "ogórek długi",
+    "ogórek krótki",
+    "ogórek krótki uprawiany w polu",
+    "ogórek typu korniszon",
+    "ogórek uprawiany pod osłonami",
+    "ogórek uprawiany w szklarni",
+    "ogórek w uprawie na korniszony",
+    "ogórek w uprawie pod osłonami"
+   ],
+   "label_covers": [
+    "dyniowate",
+    "rośliny warzywne",
+    "rośliny warzywnicze"
+   ]
+  },
+  "papryka": {
+   "same": [
+    "papryka",
+    "papryka uprawiana w polu"
+   ],
+   "label_narrower": [
+    "papryka (uprawiana pod osłonami",
+    "papryka [uprawy małoobszarowe]",
+    "papryka chili",
+    "papryka uprawiana pod osłonami",
+    "papryka uprawiana w szklarniach",
+    "papryka uprawiane w szklarni"
+   ],
+   "label_covers": [
+    "rośliny warzywne",
+    "rośliny warzywnicze",
+    "warzywa psiankowate"
+   ]
+  },
+  "pasternak": {
+   "same": [
+    "pasternak",
+    "pasternak zwyczajny"
+   ],
+   "label_narrower": [
+    "pasternak - plantacje nasienne"
+   ],
+   "label_covers": [
+    "inne warzywa korzeniowe",
+    "rośliny warzywne",
+    "rośliny warzywnicze"
+   ]
+  },
+  "pomidor": {
+   "same": [
+    "pomidor",
+    "pomidor - zgnilizna twardzikowa",
+    "pomidor [uprawy małoobszarowe]",
+    "pomidor uprawiane w polu",
+    "pomidor uprawiany w gruncie",
+    "pomidor uprawiany w polu",
+    "warzywa psiankowate: pomidor"
+   ],
+   "label_narrower": [
+    "pomidor - uprawa pod osłonami",
+    "pomidor pod osłonami",
+    "pomidor uprawiany pod osłonami",
+    "pomidor uprawiany w szklarni",
+    "pomidor w uprawie pod osłonami",
+    "pomidor z rozsady"
+   ],
+   "label_covers": [
+    "rośliny warzywne",
+    "rośliny warzywnicze",
+    "warzywa psiankowate"
+   ]
+  },
+  "por": {
+   "same": [
+    "por",
+    "por uprawiany w polu"
+   ],
+   "label_narrower": [
+    "por - uprawa pod osłonami",
+    "por z rozsady",
+    "por z siewu"
+   ],
+   "label_covers": [
+    "rośliny warzywne",
+    "rośliny warzywnicze"
+   ]
+  },
+  "pszenica jara": {
+   "same": [
+    "pszenica jara"
+   ],
+   "label_narrower": [
+    "pszenica durum jara",
+    "pszenica orkisz",
+    "pszenica orkisz jara",
+    "pszenica orkiszowa jara",
+    "pszenica płaskurka jara",
+    "pszenica samopsza",
+    "pszenica samopsza jara",
+    "pszenica twarda",
+    "pszenica twarda - odmiany jare",
+    "pszenica twarda jara"
+   ],
+   "label_covers": [
+    "inne zboża",
+    "rośliny rolnicze m.in. zboża",
+    "uprawy rolnicze",
+    "zboża",
+    "zboża jare"
+   ]
+  },
+  "pszenica ozima": {
+   "same": [
+    "pszenica ozima",
+    "pszenica ozima jęczmień ozimy"
+   ],
+   "label_narrower": [
+    "pola uprawne przed siewem pszenicy ozimej",
+    "pszenica durum ozima",
+    "pszenica orkisz",
+    "pszenica orkisz ozima",
+    "pszenica orkiszowa ozima",
+    "pszenica ozima durum",
+    "pszenica płaskurka ozima",
+    "pszenica samopsza",
+    "pszenica samopsza ozima",
+    "pszenica twarda",
+    "pszenica twarda - odmiany ozime",
+    "pszenica twarda ozima"
+   ],
+   "label_covers": [
+    "rośliny rolnicze m.in. zboża",
+    "uprawy rolnicze",
+    "zboża",
+    "zboża ozime"
+   ]
+  },
+  "pszenżyto ozime": {
+   "same": [
+    "pszenzyto ozime",
+    "pszenżyto ozime"
+   ],
+   "label_covers": [
+    "inne zboża",
+    "rośliny rolnicze m.in. zboża",
+    "uprawy rolnicze",
+    "zboża",
+    "zboża ozime"
+   ]
+  },
+  "rzepak jary": {
+   "same": [
+    "rzepak jary"
+   ],
+   "label_narrower": [
+    "rzepak jary - odmiany odporne na imazamoks"
+   ],
+   "label_covers": [
+    "inne rośliny oleiste",
+    "rośliny oleiste uprawiane na nasiona",
+    "rośliny rolnicze m.in. zboża",
+    "uprawy rolnicze"
+   ]
+  },
+  "rzepak ozimy": {
+   "same": [
+    "rzepak ozimi",
+    "rzepak ozimy",
+    "rzepaku ozimego",
+    "rzepik ozimy"
+   ],
+   "label_narrower": [
+    "rzepak ozimi - odmiany odporne na imazamoks",
+    "rzepak ozimy - odmiany odporne na imazamoks"
+   ],
+   "label_covers": [
+    "rośliny oleiste uprawiane na nasiona",
+    "rośliny rolnicze m.in. zboża",
+    "uprawy rolnicze"
+   ]
+  },
+  "sałata": {
+   "same": [
+    "sałata",
+    "sałata [uprawy małoobszarowe]",
+    "sałata uprawiana w gruncie",
+    "sałata uprawiana w polu",
+    "sałaty"
+   ],
+   "label_narrower": [
+    "inne gatunki sałat",
+    "inne gatunki sałat tworzące główki",
+    "plantacje nasienne sałaty",
+    "sałata - rizoktonioza",
+    "sałata dębolistna",
+    "sałata długolistna",
+    "sałata głowiasta",
+    "sałata główkowa uprawiana w polu",
+    "sałata główkowa uprawiane w szklarni",
+    "sałata liściowa",
+    "sałata liściowa uprawiane w gruncie",
+    "sałata liściowa z przeznaczeniem do konsumpcji",
+    "sałata lodowa",
+    "sałata lollo",
+    "sałata masłowa",
+    "sałata rzymska",
+    "sałata uprawiana pod osłonami",
+    "sałata uprawiana z nasion",
+    "sałata łodygowa"
+   ],
+   "label_covers": [
+    "grupa sałat",
+    "rośliny warzywne",
+    "rośliny warzywne m. in. sałata",
+    "rośliny warzywnicze",
+    "warzywa sałatowe"
+   ]
+  },
+  "seler korzeniowy": {
+   "same": [
+    "seler korzeniowy",
+    "seler korzeniowy uprawiany w gruncie",
+    "seler korzeniowy uprawiany w polu"
+   ],
+   "label_narrower": [
+    "liście selera korzeniowego",
+    "seler korzeniowy uprawiany pod osłonami"
+   ],
+   "label_covers": [
+    "inne warzywa korzeniowe",
+    "rośliny warzywne",
+    "rośliny warzywnicze"
+   ]
+  },
+  "soja": {
+   "same": [
+    "soja",
+    "soja uprawiane w polu"
+   ],
+   "label_narrower": [
+    "soja uprawiana na suche nasiona",
+    "soja uprawiane na suche nasiona"
+   ],
+   "label_covers": [
+    "inne rośliny oleiste",
+    "rośliny rolnicze m.in. zboża",
+    "uprawy rolnicze"
+   ]
+  },
+  "słonecznik": {
+   "same": [
+    "słonecznik",
+    "słonecznik zwyczajny"
+   ],
+   "label_narrower": [
+    "słonecznik uprawiany na nasiona",
+    "słonecznik zwyczajny - odmiany tolerancyjne na tribenuron metylowy"
+   ],
+   "label_covers": [
+    "inne rośliny oleiste",
+    "inne rośliny oleiste np. słonecznik",
+    "rośliny oleiste uprawiane na nasiona",
+    "rośliny rolnicze m.in. zboża",
+    "uprawy rolnicze"
+   ]
+  },
+  "truskawka": {
+   "same": [
+    "truskawka",
+    "truskawka - uprawa w polu",
+    "truskawka [uprawy małoobszarowe]",
+    "truskawka uprawiana w gruncie",
+    "truskawka uprawiana w polu",
+    "truskawka uprawiane w polu"
+   ],
+   "label_narrower": [
+    "truskawka - nowo założone plantacje",
+    "truskawka - uprawa pod osłonami",
+    "truskawka plantacje mateczne",
+    "truskawka plantacje towarowe",
+    "truskawka uprawiana pod osłonami",
+    "truskawka uprawiana w szklarni",
+    "truskawka uprawiana w szklarniach stałych"
+   ],
+   "label_covers": [
+    "krzewy jagodowe",
+    "rośliny sadownicze",
+    "rośliny sadownicze m. in. rośliny jagodowe"
+   ]
+  },
+  "winorośl": {
+   "same": [
+    "winorośl",
+    "winorośl uprawiana w polu"
+   ],
+   "label_narrower": [
+    "winorośl - mateczniki do fazy bbch 61",
+    "winorośl - plantacje co najmniej 4 letnie",
+    "winorośl do 13 000 m2)",
+    "winorośl powyżej 13 000 m2)",
+    "winorośl uprawiana pod osłonami"
+   ],
+   "label_covers": [
+    "inne roślin sadownicze",
+    "inne rośliny sadownicze",
+    "rośliny sadownicze",
+    "rośliny sadownicze m. in. rośliny jagodowe"
+   ]
+  },
+  "wiśnia": {
+   "same": [
+    "wiśnia"
+   ],
+   "label_covers": [
+    "drzewa owocowe pestkowe",
+    "drzewa pestkowe",
+    "inne roślin sadownicze",
+    "inne rośliny sadownicze",
+    "rośliny sadownicze",
+    "rośliny sadownicze m. in. rośliny jagodowe"
+   ]
+  },
+  "ziemniak": {
+   "same": [
+    "ziemniak",
+    "ziemniaki"
+   ],
+   "label_covers": [
+    "rośliny rolnicze m.in. zboża",
+    "uprawy rolnicze"
+   ]
+  },
+  "śliwa": {
+   "same": [
+    "śliwa",
+    "śliwki"
+   ],
+   "label_covers": [
+    "drzewa owocowe pestkowe",
+    "drzewa pestkowe",
+    "inne roślin sadownicze",
+    "inne rośliny sadownicze",
+    "rośliny sadownicze",
+    "rośliny sadownicze m. in. rośliny jagodowe"
+   ]
+  },
+  "żyto jare": {
+   "same": [
+    "żyto jare"
+   ],
+   "label_covers": [
+    "inne zboża",
+    "rośliny rolnicze m.in. zboża",
+    "uprawy rolnicze",
+    "zboża",
+    "zboża jare"
+   ]
+  },
+  "żyto ozime": {
+   "same": [
+    "żyto ozime"
+   ],
+   "label_covers": [
+    "inne zboża",
+    "rośliny rolnicze m.in. zboża",
+    "uprawy rolnicze",
+    "zboża",
+    "zboża ozime"
+   ]
+  }
+ },
+ "pests": {
+  "alternarioza": {
+   "same": [
+    "alternaria",
+    "alternarioza",
+    "alternarioza buraka",
+    "alternarioza cebuli",
+    "alternarioza cykorii",
+    "alternarioza dyniowatych",
+    "alternarioza kapustnych",
+    "alternarioza kapusty",
+    "alternarioza konopi",
+    "alternarioza lnu",
+    "alternarioza maku",
+    "alternarioza marchwi",
+    "alternarioza papryki",
+    "alternarioza pomidora",
+    "alternarioza pora",
+    "alternarioza słonecznika",
+    "alternarioza ziemniaka",
+    "alternariozy",
+    "alternariozy w tym czerń krzyżowych"
+   ],
+   "label_narrower": [
+    "alternarioza naci",
+    "alternarioza naci marchwi",
+    "alternarioza naci pietruszki",
+    "choroby przechowalnicze: alternarioza"
+   ]
+  },
+  "alternarioza cebuli": {
+   "same": [
+    "alternaria",
+    "alternarioza",
+    "alternarioza cebuli",
+    "alternariozy"
+   ]
+  },
+  "antraknoza": {
+   "same": [
+    "antraknoza",
+    "antraknoza cebuli",
+    "antraknoza dyniowatych",
+    "antraknoza fasoli",
+    "antraknoza liści porzeczek",
+    "antraknoza liści porzeczki",
+    "antraknoza lnu",
+    "antraknoza maliny",
+    "antraknoza orzecha",
+    "antraknoza orzecha włoskiego",
+    "antraknoza soi",
+    "antraknoza truskawki",
+    "antraknoza wyżlinu",
+    "antraknoza łubinu"
+   ]
+  },
+  "biała plamistość liści": {
+   "same": [
+    "biała plamistość liści",
+    "biała plamistość liści rzepaku - cylindrosporioza",
+    "biała plamistość liści rzepaku -cylindrosporioza",
+    "biała plamistość liści truskawki"
+   ],
+   "label_covers": [
+    "plamistości",
+    "plamistości liści",
+    "plamistość liści"
+   ],
+   "label_narrower": [
+    "biała plamistość liści maliny"
+   ]
+  },
+  "bielik krzyżowych": {
+   "same": [
+    "bielik krzyżowych"
+   ]
+  },
+  "bodziszek drobny": {
+   "same": [
+    "bodziszek drobny"
+   ],
+   "label_covers": [
+    "bodziszki"
+   ]
+  },
+  "brunatna plamistość": {
+   "label_covers": [
+    "plamistości"
+   ],
+   "label_narrower": [
+    "brunatna plamistość liści",
+    "brunatna plamistość liści buraka",
+    "brunatna plamistość liści pomidora",
+    "brunatna plamistość liści zbóż",
+    "brunatna plamistość liści łubinu",
+    "brunetna plamistość liści"
+   ]
+  },
+  "brunatna zgnilizna": {
+   "same": [
+    "brunatna zgnilizna",
+    "brunatna zgnilizna drzew pestkowych",
+    "brunatna zgnilizna drzew ziarnkowych"
+   ],
+   "label_narrower": [
+    "kwiatów powodowanych przez brunatną zgniliznę drzew pestkowych"
+   ]
+  },
+  "brunatna zgnilizna drzew pestkowych": {
+   "same": [
+    "brunatna zgnilizna",
+    "brunatna zgnilizna drzew pestkowych"
+   ],
+   "label_narrower": [
+    "kwiatów powodowanych przez brunatną zgniliznę drzew pestkowych"
+   ]
+  },
+  "chaber bławatek": {
+   "same": [
+    "chaber bławatek"
+   ]
+  },
+  "chowacz brukwiaczek": {
+   "same": [
+    "chowacz brukwiaczek",
+    "szkodniki łodygowe: chowacz brukwiaczek"
+   ]
+  },
+  "chowacz czterozębny": {
+   "same": [
+    "chowacz czterozębnego",
+    "chowacz czterozębny",
+    "chowacz czterozębny - ograniczenie występowania"
+   ]
+  },
+  "chowacz podobnik": {
+   "same": [
+    "chowacz podobnik",
+    "szkodniki łuszczynowe: chowacz podobnik"
+   ]
+  },
+  "chwastnica jednostronna": {
+   "same": [
+    "chwastnica jednostronna"
+   ]
+  },
+  "chwościk": {
+   "same": [
+    "chwościk buraka",
+    "chwościk selera",
+    "chwościk soi"
+   ]
+  },
+  "cylindrosporioza": {
+   "same": [
+    "biała plamistość liści rzepaku - cylindrosporioza",
+    "biała plamistość liści rzepaku -cylindrosporioza",
+    "cylindrosporioza",
+    "cylindrosporioza roślin krzyżowych"
+   ],
+   "label_narrower": [
+    "cylindrosporioza rzepaku"
+   ]
+  },
+  "czerń krzyżowych": {
+   "same": [
+    "czerń krzyżowych"
+   ],
+   "label_covers": [
+    "alternariozy w tym czerń krzyżowych"
+   ]
+  },
+  "fiołek polny": {
+   "same": [
+    "fiołek polny"
+   ],
+   "label_narrower": [
+    "fiołek polny od początku fazy kwitnienia",
+    "fiołek polny przed fazą kwitnienia",
+    "fiołek polny przed kwitnieniem",
+    "fiołek polny w fazie kwitnienia"
+   ]
+  },
+  "fuzarioza": {
+   "same": [
+    "fusariozy",
+    "fuzarioza",
+    "fuzarioza bobiku",
+    "fuzarioza kukurydzy",
+    "fuzarioza truskawki",
+    "fuzariozy"
+   ],
+   "label_narrower": [
+    "fuzarioza kolb kukurydzy",
+    "fuzarioza kłosów",
+    "fuzarioza kłosów zbóż",
+    "fuzarioza liści",
+    "fuzarioza zgorzelowa",
+    "fuzarioza zgorzelowa pomidora"
+   ]
+  },
+  "fuzarioza kłosów": {
+   "same": [
+    "fuzarioza kłosów",
+    "fuzarioza kłosów zbóż"
+   ],
+   "label_covers": [
+    "fuzarioza",
+    "fuzariozy"
+   ]
+  },
+  "fuzaryjna zgorzel podstawy źdźbła": {
+   "same": [
+    "fuzaryjna zgorzel podstawy źdźbła",
+    "fuzaryjna zgorzel podstawy źdźbła zbóż"
+   ]
+  },
+  "gwiazdnica pospolita": {
+   "same": [
+    "gwiazdnica pospolita"
+   ]
+  },
+  "gąsienice": {
+   "label_narrower": [
+    "gąsienice bielinka kapustnika",
+    "gąsienice bielinka rzepnika",
+    "gąsienice bielinków",
+    "gąsienice brudnicowatych",
+    "gąsienice błyszczki jarzynówki",
+    "gąsienice innych motyli z rodziny sówkowatych uszkadzających liście",
+    "gąsienice minujące liście",
+    "gąsienice motyli namiotnikowatych",
+    "gąsienice motyli sówkowatych",
+    "gąsienice piędzika przedzimka",
+    "gąsienice piętnówek",
+    "gąsienice piętnówki kapustnicy",
+    "gąsienice sówkowatych",
+    "gąsienice tantnisia krzyżowiaczka",
+    "gąsienice uszkadzające",
+    "gąsienice uszkadzające liście",
+    "gąsienice zjadające liście",
+    "gąsienice zwójkówek",
+    "gąsienice zwójkówek liściowych",
+    "i inne gąsienice uszkadzające liście",
+    "inne gąsienice motyli zjadające",
+    "inne gąsienice uszkadzające liście",
+    "inne gąsienicę uszkadzające liście",
+    "inne młode gąsienice zjadające liście",
+    "liściożerne gąsienice",
+    "młode gąsienice wgryzki szczypiorki",
+    "pozostałe gąsienice uszkadzające liście",
+    "w tym gąsienice motyli sówkowatych"
+   ],
+   "same": [
+    "gąsienice motyli",
+    "gąsienice motyli w tym: rolnice"
+   ]
+  },
+  "gąsienice piętnówki kapustnicy": {
+   "same": [
+    "gąsienice piętnówki kapustnicy"
+   ],
+   "label_covers": [
+    "gąsienice piętnówek",
+    "piętnówek",
+    "piętnówka",
+    "piętnówka kapustnica",
+    "piętnówki",
+    "piętnówki kapustnicy"
+   ]
+  },
+  "gąsienice tantnisia krzyżowiaczka": {
+   "same": [
+    "gąsienice tantnisia krzyżowiaczka"
+   ],
+   "label_covers": [
+    "tantnisia krzyżowiaczka",
+    "tantnisiowatych",
+    "tantniś krzyżowiaczek"
+   ]
+  },
+  "gąsienice uszkadzające liście": {
+   "same": [
+    "gąsienice uszkadzające",
+    "gąsienice uszkadzające liście",
+    "liściożerne gąsienice"
+   ],
+   "label_narrower": [
+    "gąsienice innych motyli z rodziny sówkowatych uszkadzających liście",
+    "i inne gąsienice uszkadzające liście",
+    "inne gąsienice uszkadzające liście",
+    "inne gąsienicę uszkadzające liście",
+    "pozostałe gąsienice uszkadzające liście"
+   ]
+  },
+  "gąsienice zjadające liście": {
+   "same": [
+    "gąsienice zjadające liście",
+    "liściożerne gąsienice",
+    "zjadające liście"
+   ],
+   "label_narrower": [
+    "inne młode gąsienice zjadające liście"
+   ]
+  },
+  "jasnota purpurowa": {
+   "same": [
+    "jasnota purpurowa"
+   ],
+   "label_covers": [
+    "jasnoty"
+   ],
+   "label_narrower": [
+    "jasnota purpurowa przed kwitnieniem",
+    "jasnota purpurowa w fazie kwitnienia"
+   ]
+  },
+  "jasnota różowa": {
+   "same": [
+    "jasnota różowa"
+   ],
+   "label_covers": [
+    "jasnoty"
+   ]
+  },
+  "komosa biała": {
+   "same": [
+    "komosa biała"
+   ]
+  },
+  "kwieciak jabłkowiec": {
+   "same": [
+    "kwieciak jabłkowiec"
+   ]
+  },
+  "kwieciak malinowiec": {
+   "same": [
+    "kwieciak malinowiec"
+   ]
+  },
+  "larwy": {
+   "same": [
+    "larwy"
+   ],
+   "label_narrower": [
+    "larwy bielinka kapustnika",
+    "larwy błonkówek",
+    "larwy stonki ziemniaczanej",
+    "stadia larwalne błonkowek z rodziny pilarzowatych",
+    "stadia larwalne innych szkodników gryzących",
+    "stadia larwalne szkodników gryzących",
+    "stadia larwalne szkodników gryzących np. gaisenice motyli"
+   ]
+  },
+  "mak polny": {
+   "same": [
+    "mak polny"
+   ]
+  },
+  "maruna bezwonna": {
+   "same": [
+    "maruna bezwonna",
+    "maruna nadmorska bezwonna"
+   ]
+  },
+  "maruna nadmorska": {
+   "same": [
+    "maruna nadmorska"
+   ],
+   "label_narrower": [
+    "maruna nadmorska bezwonna"
+   ]
+  },
+  "miodówki": {
+   "same": [
+    "miodówki"
+   ],
+   "label_narrower": [
+    "miodówka gruszowa czerwona",
+    "miodówka gruszowa plamista",
+    "miodówka gruszowa żółta",
+    "miodówka jabłoniowa"
+   ]
+  },
+  "misecznik": {
+   "same": [
+    "miseczniki"
+   ],
+   "label_narrower": [
+    "misecznik cisowiec",
+    "misecznik cytrusowiec",
+    "misecznik tujowiec",
+    "misecznik śliwowy"
+   ]
+  },
+  "misecznik śliwowy": {
+   "same": [
+    "misecznik śliwowy"
+   ],
+   "label_covers": [
+    "miseczniki"
+   ]
+  },
+  "mniszek pospolity": {
+   "same": [
+    "mniszek pospolity"
+   ]
+  },
+  "monilioza": {
+   "same": [
+    "monilioza",
+    "monilioza leszczyny"
+   ]
+  },
+  "mszyca": {
+   "same": [
+    "mszyce",
+    "mszyce żerujące na jabłoni"
+   ],
+   "label_narrower": [
+    "inne gatunki mszyc",
+    "mszyca azaliowa",
+    "mszyca bluszczowa",
+    "mszyca brzoskwiniowa",
+    "mszyca brzoskwiniowo-ziemniaczana",
+    "mszyca brzoskwinowo-ziemniaczana",
+    "mszyca brzozowa",
+    "mszyca burakowa",
+    "mszyca czeremchowo-zbożowa",
+    "mszyca grochowa",
+    "mszyca gruszowa",
+    "mszyca gruszowo-podbiałowa",
+    "mszyca gruszowo-przytuliowa",
+    "mszyca jabłoniowa",
+    "mszyca jabłoniowo-babkowa",
+    "mszyca jabłoniowo-zbożowa",
+    "mszyca jabłoniowo-zielona",
+    "mszyca jodłowa szpilkowa",
+    "mszyca kapuściana",
+    "mszyca kruszynowo-ziemniaczana",
+    "mszyca ogórkowa",
+    "mszyca różano - szczeciowa",
+    "mszyca różano-szczeciowa",
+    "mszyca sałatowo-porzeczkowa",
+    "mszyca szakłakowo-ziemniaczana",
+    "mszyca truskawkowa",
+    "mszyca trzmielinowo-burakowa",
+    "mszyca wiciokrzewowo - pasternakowa",
+    "mszyca wierzbowa pospolita",
+    "mszyca wierzbowo-korowa",
+    "mszyca wierzbowo-marchwiana",
+    "mszyca wiśniowa",
+    "mszyca zbożowa",
+    "mszyca ziemniaczana",
+    "mszyca ziemniaczana smugowa",
+    "mszyca śliwowo-chmielowa",
+    "mszyca śliwowo-kocankowa",
+    "mszyca śliwowo-trzcinowa",
+    "mszyca świerkowa zielona",
+    "mszyce jako wektory wirusów",
+    "mszyce za wyjątkiem mszycy porzeczkowo-sałatowej",
+    "mszyce zbożowe",
+    "mszyce ziemniaczane",
+    "mszycą różano-szczeciowa"
+   ],
+   "label_covers": [
+    "mszyce przeziernik porzeczkowiec"
+   ]
+  },
+  "mszyca brzoskwiniowo-ziemniaczana": {
+   "same": [
+    "mszyca brzoskwiniowa",
+    "mszyca brzoskwiniowo-ziemniaczana",
+    "mszyca brzoskwinowo-ziemniaczana"
+   ],
+   "label_covers": [
+    "mszyce"
+   ]
+  },
+  "mszyca czereśniowa": {
+   "label_covers": [
+    "mszyce"
+   ]
+  },
+  "mszyca gruszowa": {
+   "same": [
+    "mszyca gruszowa"
+   ],
+   "label_covers": [
+    "mszyce"
+   ]
+  },
+  "mszyca jabłoniowa": {
+   "same": [
+    "mszyca jabłoniowa",
+    "mszyca jabłoniowo-zielona"
+   ],
+   "label_covers": [
+    "mszyce",
+    "mszyce żerujące na jabłoni"
+   ]
+  },
+  "mszyca jabłoniowo-zielona": {
+   "same": [
+    "mszyca jabłoniowa",
+    "mszyca jabłoniowo-zielona"
+   ],
+   "label_covers": [
+    "mszyce",
+    "mszyce żerujące na jabłoni"
+   ]
+  },
+  "mszyca kapuściana": {
+   "same": [
+    "mszyca kapuściana"
+   ],
+   "label_covers": [
+    "mszyce"
+   ]
+  },
+  "mszyca kruszynowo-ziemniaczana": {
+   "same": [
+    "mszyca kruszynowo-ziemniaczana"
+   ],
+   "label_covers": [
+    "mszyce"
+   ]
+  },
+  "mszyca zbożowa": {
+   "same": [
+    "mszyca zbożowa"
+   ],
+   "label_covers": [
+    "mszyce",
+    "mszyce zbożowe"
+   ]
+  },
+  "mszyca śliwowo-kocankowa": {
+   "same": [
+    "mszyca śliwowo-kocankowa"
+   ],
+   "label_covers": [
+    "mszyce"
+   ]
+  },
+  "mszyce": {
+   "same": [
+    "mszyce",
+    "mszyce żerujące na jabłoni"
+   ],
+   "label_narrower": [
+    "inne gatunki mszyc",
+    "mszyca azaliowa",
+    "mszyca bluszczowa",
+    "mszyca brzoskwiniowa",
+    "mszyca brzoskwiniowo-ziemniaczana",
+    "mszyca brzoskwinowo-ziemniaczana",
+    "mszyca brzozowa",
+    "mszyca burakowa",
+    "mszyca czeremchowo-zbożowa",
+    "mszyca grochowa",
+    "mszyca gruszowa",
+    "mszyca gruszowo-podbiałowa",
+    "mszyca gruszowo-przytuliowa",
+    "mszyca jabłoniowa",
+    "mszyca jabłoniowo-babkowa",
+    "mszyca jabłoniowo-zbożowa",
+    "mszyca jabłoniowo-zielona",
+    "mszyca jodłowa szpilkowa",
+    "mszyca kapuściana",
+    "mszyca kruszynowo-ziemniaczana",
+    "mszyca ogórkowa",
+    "mszyca różano - szczeciowa",
+    "mszyca różano-szczeciowa",
+    "mszyca sałatowo-porzeczkowa",
+    "mszyca szakłakowo-ziemniaczana",
+    "mszyca truskawkowa",
+    "mszyca trzmielinowo-burakowa",
+    "mszyca wiciokrzewowo - pasternakowa",
+    "mszyca wierzbowa pospolita",
+    "mszyca wierzbowo-korowa",
+    "mszyca wierzbowo-marchwiana",
+    "mszyca wiśniowa",
+    "mszyca zbożowa",
+    "mszyca ziemniaczana",
+    "mszyca ziemniaczana smugowa",
+    "mszyca śliwowo-chmielowa",
+    "mszyca śliwowo-kocankowa",
+    "mszyca śliwowo-trzcinowa",
+    "mszyca świerkowa zielona",
+    "mszyce jako wektory wirusów",
+    "mszyce za wyjątkiem mszycy porzeczkowo-sałatowej",
+    "mszyce zbożowe",
+    "mszyce ziemniaczane",
+    "mszycą różano-szczeciowa"
+   ],
+   "label_covers": [
+    "mszyce przeziernik porzeczkowiec"
+   ]
+  },
+  "mączliki": {
+   "same": [
+    "mączliki",
+    "mączlikowate"
+   ],
+   "label_narrower": [
+    "inne gatunki mączlików",
+    "mączlik ostroskrzydły",
+    "mączlik szklarniowy",
+    "mączlik szklarnowy",
+    "mączlik warzywny"
+   ]
+  },
+  "mączniak": {
+   "same": [
+    "mączniak",
+    "mączniak gruszy",
+    "mączniak jabłoni",
+    "mączniak jabłoni na gruszy"
+   ],
+   "label_narrower": [
+    "amerykański mączniak agrestu",
+    "mączniak prawdziwy",
+    "mączniak prawdziwy baldaszkowatych",
+    "mączniak prawdziwy brzoskwini",
+    "mączniak prawdziwy buraka",
+    "mączniak prawdziwy chmielu",
+    "mączniak prawdziwy cykorii",
+    "mączniak prawdziwy dyniowatych",
+    "mączniak prawdziwy dębu",
+    "mączniak prawdziwy grochu",
+    "mączniak prawdziwy krzyżowych",
+    "mączniak prawdziwy lnianki",
+    "mączniak prawdziwy lnu",
+    "mączniak prawdziwy maku",
+    "mączniak prawdziwy maliny",
+    "mączniak prawdziwy papryki",
+    "mączniak prawdziwy pomidora",
+    "mączniak prawdziwy psiankowatych",
+    "mączniak prawdziwy roślin kapustnych",
+    "mączniak prawdziwy róży",
+    "mączniak prawdziwy sałaty",
+    "mączniak prawdziwy skorzonery",
+    "mączniak prawdziwy truskawki",
+    "mączniak prawdziwy winorośli",
+    "mączniak prawdziwy zbóż",
+    "mączniak rzekomy",
+    "mączniak rzekomy cebuli",
+    "mączniak rzekomy chmielu",
+    "mączniak rzekomy dyniowatych",
+    "mączniak rzekomy grochu",
+    "mączniak rzekomy kapustnych",
+    "mączniak rzekomy krzyżowych",
+    "mączniak rzekomy maku",
+    "mączniak rzekomy ogórka",
+    "mączniak rzekomy roślin kapustnych",
+    "mączniak rzekomy sałaty",
+    "mączniak rzekomy słonecznika",
+    "mączniak rzekomy tytoniu",
+    "mączniak rzekomy winorośli",
+    "mączniaki prawdziwe",
+    "mączniaki rzekome"
+   ]
+  },
+  "mączniak prawdziwy": {
+   "same": [
+    "mączniak prawdziwy",
+    "mączniak prawdziwy baldaszkowatych",
+    "mączniak prawdziwy brzoskwini",
+    "mączniak prawdziwy buraka",
+    "mączniak prawdziwy chmielu",
+    "mączniak prawdziwy cykorii",
+    "mączniak prawdziwy dyniowatych",
+    "mączniak prawdziwy dębu",
+    "mączniak prawdziwy grochu",
+    "mączniak prawdziwy krzyżowych",
+    "mączniak prawdziwy lnianki",
+    "mączniak prawdziwy lnu",
+    "mączniak prawdziwy maku",
+    "mączniak prawdziwy maliny",
+    "mączniak prawdziwy papryki",
+    "mączniak prawdziwy pomidora",
+    "mączniak prawdziwy psiankowatych",
+    "mączniak prawdziwy roślin kapustnych",
+    "mączniak prawdziwy róży",
+    "mączniak prawdziwy sałaty",
+    "mączniak prawdziwy skorzonery",
+    "mączniak prawdziwy truskawki",
+    "mączniak prawdziwy winorośli",
+    "mączniak prawdziwy zbóż",
+    "mączniaki prawdziwe"
+   ]
+  },
+  "mączniak prawdziwy baldaszkowatych": {
+   "same": [
+    "mączniak prawdziwy",
+    "mączniak prawdziwy baldaszkowatych",
+    "mączniaki prawdziwe"
+   ]
+  },
+  "mączniak prawdziwy zbóż i traw": {
+   "same": [
+    "mączniak prawdziwy",
+    "mączniak prawdziwy zbóż",
+    "mączniaki prawdziwe"
+   ]
+  },
+  "mączniak rzekomy": {
+   "same": [
+    "mączniak rzekomy",
+    "mączniak rzekomy cebuli",
+    "mączniak rzekomy chmielu",
+    "mączniak rzekomy dyniowatych",
+    "mączniak rzekomy grochu",
+    "mączniak rzekomy kapustnych",
+    "mączniak rzekomy krzyżowych",
+    "mączniak rzekomy maku",
+    "mączniak rzekomy ogórka",
+    "mączniak rzekomy roślin kapustnych",
+    "mączniak rzekomy sałaty",
+    "mączniak rzekomy słonecznika",
+    "mączniak rzekomy tytoniu",
+    "mączniak rzekomy winorośli",
+    "mączniaki rzekome"
+   ]
+  },
+  "mączniak rzekomy sałaty": {
+   "same": [
+    "mączniak rzekomy",
+    "mączniak rzekomy sałaty",
+    "mączniaki rzekome"
+   ]
+  },
+  "niezapominajka polna": {
+   "same": [
+    "niezapominajka polna"
+   ]
+  },
+  "niezmiarka paskowana": {
+   "same": [
+    "niezmiarka paskowana"
+   ]
+  },
+  "odrosty korzeniowe": {
+   "same": [
+    "niszczenie odrostów korzeniowych",
+    "odrosty korzeniowe",
+    "zwalczanie odrostów korzeniowych"
+   ]
+  },
+  "ostrożeń polny": {
+   "same": [
+    "ostrożeń polny"
+   ]
+  },
+  "owies głuchy": {
+   "same": [
+    "owies głuchy"
+   ]
+  },
+  "owocnica": {
+   "label_narrower": [
+    "owocnica jabłkowa",
+    "owocnica jasna",
+    "owocnica zółtoroga",
+    "owocnica żółtoroga",
+    "owocnice śliwowe"
+   ]
+  },
+  "owocówka jabłkóweczka": {
+   "same": [
+    "owocówka jabłkoweczka",
+    "owocówka jabłkóweczka"
+   ]
+  },
+  "parch": {
+   "same": [
+    "parch",
+    "parch dyniowatych",
+    "parch gruszy",
+    "parch jabłoni"
+   ],
+   "label_narrower": [
+    "choroby przechowalnicze - parch przechowalniczy",
+    "parch przechowalniczy",
+    "parch srebrzysty"
+   ]
+  },
+  "parch gruszy": {
+   "same": [
+    "parch",
+    "parch gruszy"
+   ]
+  },
+  "parch jabłoni": {
+   "same": [
+    "parch",
+    "parch jabłoni"
+   ]
+  },
+  "perz właściwy": {
+   "same": [
+    "chwasty jednoliścienne wieloletnie: perz właściwy",
+    "perz",
+    "perz właściwy"
+   ]
+  },
+  "piędzik przedzimek": {
+   "same": [
+    "piędzik przedzimek"
+   ],
+   "label_narrower": [
+    "gąsienice piędzika przedzimka"
+   ]
+  },
+  "piętnówka kapustnica": {
+   "same": [
+    "pietnówka kapustnica",
+    "piętnówka kapustnica",
+    "piętnówki kapustnicy"
+   ],
+   "label_covers": [
+    "piętnówek",
+    "piętnówka",
+    "piętnówki"
+   ],
+   "label_narrower": [
+    "gąsienice piętnówki kapustnicy"
+   ]
+  },
+  "plamistość": {
+   "same": [
+    "plamistości",
+    "plamistość grochu",
+    "plamistość kapustnych"
+   ],
+   "label_narrower": [
+    "bakteryjna kanciasta plamistość",
+    "bakteryjna kanciasta plamistość ogórka",
+    "bakteryjne plamistości liści",
+    "biała plamistość liści",
+    "biała plamistość liści maliny",
+    "biała plamistość liści rzepaku - cylindrosporioza",
+    "biała plamistość liści rzepaku -cylindrosporioza",
+    "biała plamistość liści truskawki",
+    "brunatna plamistość liści",
+    "brunatna plamistość liści buraka",
+    "brunatna plamistość liści pomidora",
+    "brunatna plamistość liści zbóż",
+    "brunatna plamistość liści łubinu",
+    "brunetna plamistość liści",
+    "brązowa plamistość gruszy",
+    "brązowa plamistość liści gruszy",
+    "brązowa plamistość liści soi",
+    "choroby z grupy nekrotycznych plamistości liści",
+    "czarna plamistość",
+    "czarna plamistość korzeni marchwi powodowana przez rhexocercosporidium carotae",
+    "czarna plamistość liści",
+    "czarna plamistość maku",
+    "czarna plamistość róż",
+    "czarna plamistość róży",
+    "czarna plamistość łodyg słonecznika",
+    "czekoladowa plamistość grochu",
+    "czerwona plamistość liści truskawki",
+    "drobna plamistość drzew pestkowych",
+    "drobna plamistość liści",
+    "drobna plamistość liści drzew pestkowych",
+    "drobna plamistość liści kukurydzy",
+    "nekrotyczna plamistość liści sałaty",
+    "ostra plamistość oczkowa",
+    "pierścieniowa plamistość kapustnych",
+    "plamistości liści",
+    "plamistości liści powodowane przez stemphylium vericarium",
+    "plamistość czekoladowa bobu",
+    "plamistość liści",
+    "plamistość liści powodowana przez stemphylium",
+    "plamistość pierścieniowa",
+    "plamistość pierścieniowa kapustnych",
+    "plamistość pierścieniowa liści",
+    "plamistość siatkowa",
+    "plamistość siatkowa jęczmienia",
+    "plamistość siatkowa liści",
+    "plamistość siatkowana jęczmienia",
+    "plamistość zgorzelowa korzeni",
+    "plamistość zgorzelowa korzeni marchwi",
+    "plamistość zgorzelowa korzeni pietruszki",
+    "plamistość zgorzelowa korzeni selera",
+    "plamistość łodyg słonecznika",
+    "powodujących plamistości liści",
+    "purpurowa plamistość pędów",
+    "purpurowa plamistość pędów szparaga",
+    "szara plamistość liści",
+    "szara plamistość liści sorgo",
+    "szara plamistość łodyg konopi",
+    "zgorzelowa plamistość",
+    "zgorzelowa plamistość grochu",
+    "żółta plamistość liści kukurydzy"
+   ]
+  },
+  "plamistość siatkowa": {
+   "same": [
+    "plamistość siatkowa",
+    "plamistość siatkowa jęczmienia",
+    "plamistość siatkowa liści",
+    "plamistość siatkowana jęczmienia"
+   ],
+   "label_covers": [
+    "plamistości"
+   ]
+  },
+  "poprawa zawiązywania owoców": {
+   "same": [
+    "poprawa zawiązywania owoców"
+   ]
+  },
+  "pordzewiacz": {
+   "label_narrower": [
+    "pordzewiacz jabłoniowy",
+    "pordzewiacz śliwowy"
+   ]
+  },
+  "poziewnik szorstki": {
+   "same": [
+    "poziewnik szorstki"
+   ]
+  },
+  "połyśnica marchwianka": {
+   "same": [
+    "połyśnica marchwianka"
+   ]
+  },
+  "pryszczarek kapustnik": {
+   "same": [
+    "pryszczarek kapustnik"
+   ],
+   "label_covers": [
+    "pryszczarki",
+    "pryszczarkowate",
+    "szkodniki łuszczynowe"
+   ]
+  },
+  "przetacznik bluszczykowy": {
+   "same": [
+    "przetacznik bluszczykowaty",
+    "przetacznik bluszczykowy"
+   ],
+   "label_covers": [
+    "przetaczniki"
+   ]
+  },
+  "przetacznik perski": {
+   "same": [
+    "przetacznik perski"
+   ],
+   "label_covers": [
+    "przetaczniki"
+   ]
+  },
+  "przytulia czepna": {
+   "same": [
+    "przytulia czepna"
+   ]
+  },
+  "przędziorek": {
+   "same": [
+    "przędziorki"
+   ],
+   "label_narrower": [
+    "inne gatunki przędziorków",
+    "przedziorek szklarniowiec",
+    "przędziorek chmielowiec",
+    "przędziorek lipowiec",
+    "przędziorek owocowiec",
+    "przędziorek sosnowiec",
+    "przędziorek szklarniowiec"
+   ]
+  },
+  "przędziorek chmielowiec": {
+   "same": [
+    "przędziorek chmielowiec"
+   ],
+   "label_covers": [
+    "przędziorki"
+   ]
+  },
+  "przędziorek owocowiec": {
+   "same": [
+    "przędziorek owocowiec"
+   ],
+   "label_covers": [
+    "przędziorki"
+   ]
+  },
+  "przędziorki": {
+   "same": [
+    "przędziorki"
+   ],
+   "label_narrower": [
+    "inne gatunki przędziorków",
+    "przędziorek chmielowiec",
+    "przędziorek lipowiec",
+    "przędziorek owocowiec",
+    "przędziorek sosnowiec",
+    "przędziorek szklarniowiec"
+   ]
+  },
+  "psianka czarna": {
+   "same": [
+    "psianka czarna"
+   ]
+  },
+  "rdest kolankowy": {
+   "same": [
+    "rdest kolankowy"
+   ]
+  },
+  "rdest plamisty": {
+   "same": [
+    "rdest plamisty"
+   ]
+  },
+  "rdestówka powojowata": {
+   "same": [
+    "rdest powojowaty",
+    "rdest powojowy",
+    "rdestówka powojowata"
+   ]
+  },
+  "rdza": {
+   "same": [
+    "rdza",
+    "rdza bobiku",
+    "rdza bobu",
+    "rdza buraka",
+    "rdza ciecierzycy",
+    "rdza cykorii",
+    "rdza faseli",
+    "rdza fasoli",
+    "rdza grochu",
+    "rdza gruszy",
+    "rdza jeżyn",
+    "rdza jęczmienia",
+    "rdza kukurydzy",
+    "rdza lnu",
+    "rdza malin",
+    "rdza maliny",
+    "rdza pora",
+    "rdza róży",
+    "rdza soczewicy",
+    "rdza szparaga",
+    "rdza słonecznika",
+    "rdza łubinu",
+    "rdze",
+    "rdze traw"
+   ],
+   "label_narrower": [
+    "rdza brunatna",
+    "rdza brunatna pszenicy",
+    "rdza brunatna zbóż",
+    "rdza brunatna żyta",
+    "rdza karłowa",
+    "rdza karłowa jęczmienia",
+    "rdza koronowa rajgrasu",
+    "rdza wejmutkowo-porzeczkowa",
+    "rdza źdźbłowa zbóż",
+    "rdza żółta",
+    "rdza żółta kupkówki",
+    "rdza żółta zbóż",
+    "rdze brunatne",
+    "rdze liści"
+   ]
+  },
+  "rdza brunatna": {
+   "same": [
+    "rdza brunatna",
+    "rdza brunatna pszenicy",
+    "rdza brunatna zbóż",
+    "rdza brunatna żyta",
+    "rdze brunatne"
+   ],
+   "label_covers": [
+    "rdza",
+    "rdze"
+   ]
+  },
+  "rdza brunatna zbóż i traw": {
+   "same": [
+    "rdza brunatna",
+    "rdza brunatna zbóż",
+    "rdze brunatne"
+   ],
+   "label_covers": [
+    "rdza",
+    "rdze",
+    "rdze traw"
+   ]
+  },
+  "rdza żółta": {
+   "same": [
+    "rdza żółta",
+    "rdza żółta kupkówki",
+    "rdza żółta zbóż"
+   ],
+   "label_covers": [
+    "rdza",
+    "rdze"
+   ]
+  },
+  "redukcja wysokości roślin": {
+   "same": [
+    "redukcja wysokości roślin"
+   ]
+  },
+  "rizoktonioza": {
+   "same": [
+    "rizoktonioza",
+    "rizoktonioza marchwi",
+    "rizoktonioza pietruszki",
+    "rizoktonioza pora",
+    "rizoktonioza prosa",
+    "rizoktonioza rzodkiewki",
+    "rizoktonioza ziemniaka"
+   ]
+  },
+  "rumian polny": {
+   "same": [
+    "rumian polny"
+   ]
+  },
+  "rumianek pospolity": {
+   "same": [
+    "rumianek pospolity"
+   ],
+   "label_covers": [
+    "rumianek"
+   ]
+  },
+  "rynchosporioza": {
+   "same": [
+    "rychnosporioza zbóż",
+    "rynchosporioza",
+    "rynchosporioza zbóż",
+    "rynhosporioza",
+    "rynhosporioza zbóż",
+    "rynnchosporioza zbóż",
+    "rynnosporioza zbóż",
+    "rynychosporioza zbóż",
+    "ryuchosporioza zbóż"
+   ]
+  },
+  "rzodkiew świrzepa": {
+   "same": [
+    "rzodkiew świrzepa"
+   ]
+  },
+  "samosiewy rzepaku": {
+   "same": [
+    "samosiewy rzepaku"
+   ],
+   "label_narrower": [
+    "samosiewy rzepaku ozimego"
+   ]
+  },
+  "samosiewy zbóż": {
+   "same": [
+    "samosiewy zbóż"
+   ],
+   "label_narrower": [
+    "samosiewy zbóż jarych"
+   ]
+  },
+  "septorioza": {
+   "same": [
+    "septorioza",
+    "septorioza konopi",
+    "septorioza lnu",
+    "septorioza selera",
+    "septorioza soi",
+    "septoriozy"
+   ],
+   "label_narrower": [
+    "septorioza liści",
+    "septorioza paskowana liści",
+    "septorioza paskowana liści pszenicy",
+    "septorioza paskowana pszenicy",
+    "septorioza plew",
+    "septorioza plew pszenicy",
+    "septoriozy liści"
+   ]
+  },
+  "septorioza liści": {
+   "same": [
+    "septorioza liści",
+    "septoriozy liści"
+   ],
+   "label_covers": [
+    "septorioza",
+    "septoriozy"
+   ],
+   "label_narrower": [
+    "septorioza paskowana liści",
+    "septorioza paskowana liści pszenicy"
+   ]
+  },
+  "septorioza paskowana liści": {
+   "same": [
+    "septorioza paskowana liści",
+    "septorioza paskowana liści pszenicy",
+    "septorioza paskowana pszenicy"
+   ],
+   "label_covers": [
+    "septorioza",
+    "septorioza liści",
+    "septoriozy",
+    "septoriozy liści"
+   ]
+  },
+  "septorioza plew": {
+   "same": [
+    "septorioza plew",
+    "septorioza plew pszenicy"
+   ],
+   "label_covers": [
+    "septorioza",
+    "septoriozy"
+   ]
+  },
+  "skoczki": {
+   "same": [
+    "skoczki"
+   ],
+   "label_narrower": [
+    "skoczek melisowy",
+    "skoczek różany",
+    "skoczek winoroślowy"
+   ]
+  },
+  "skrzypionka zbożowa": {
+   "same": [
+    "skrzypionka zbożowa"
+   ],
+   "label_covers": [
+    "skrzypionki"
+   ]
+  },
+  "skrzypionki": {
+   "same": [
+    "skrzypionki"
+   ],
+   "label_narrower": [
+    "skrzypionka zbożowa"
+   ]
+  },
+  "starzec zwyczajny": {
+   "same": [
+    "starzec zwyczajny"
+   ]
+  },
+  "stonka ziemniaczana": {
+   "same": [
+    "stonka ziemniaczana"
+   ],
+   "label_covers": [
+    "stonkowate"
+   ],
+   "label_narrower": [
+    "chrząszcze stonki ziemniaczanej",
+    "larwy stonki ziemniaczanej"
+   ]
+  },
+  "sucha zgnilizna kapustnych": {
+   "same": [
+    "sucha zginilizna roślin kapustnych",
+    "sucha zgnilizna kapustnych",
+    "sucha zgnilizna roślin kapustnych"
+   ],
+   "label_covers": [
+    "zgorzel siewek sucha zgnilizna kapustnych"
+   ]
+  },
+  "szara pleśń": {
+   "same": [
+    "ograniczenie występowania szarej pleśni",
+    "szara plesá",
+    "szara plesń",
+    "szara pleśń",
+    "szara pleśń słonecznika"
+   ]
+  },
+  "szarłat szorstki": {
+   "same": [
+    "szarłat szorstki"
+   ]
+  },
+  "szkodniki łuszczynowe": {
+   "same": [
+    "szkodniki łuszczynowe"
+   ],
+   "label_narrower": [
+    "szkodniki łuszczynowe: chowacz podobnik"
+   ]
+  },
+  "słodyszek rzepakowy": {
+   "same": [
+    "słodyszek rzepakowy"
+   ]
+  },
+  "słonecznica orężówka": {
+   "same": [
+    "słonecznica orężówka"
+   ]
+  },
+  "tasznik pospolity": {
+   "same": [
+    "tasznik pospolity"
+   ]
+  },
+  "tobołki polne": {
+   "same": [
+    "tobołki polne"
+   ]
+  },
+  "wciornastki": {
+   "same": [
+    "wciornastki"
+   ],
+   "label_narrower": [
+    "wciornastek grochowiec",
+    "wciornastek kalarepowiec",
+    "wciornastek lnowiec",
+    "wciornastek różówek",
+    "wciornastek tytoniowiec",
+    "wciornastek zachodni",
+    "wciornastki - wciornastek lnowiec"
+   ]
+  },
+  "wciorniastek tytoniowiec": {
+   "same": [
+    "wciornastek tytoniowiec",
+    "wciorniastek tytoniowiec"
+   ]
+  },
+  "wiechlina roczna": {
+   "same": [
+    "wiechlina roczna"
+   ]
+  },
+  "wyleganie": {
+   "same": [
+    "ograniczenie wylegania",
+    "przeciwdziałanie wyleganiu",
+    "wyleganie",
+    "wyleganie zbóż",
+    "wyleganie łanu",
+    "zapobieganie wyleganiu",
+    "zapobieganie wyleganiu łanu",
+    "zwiększenie odporności na wyleganie"
+   ]
+  },
+  "włośnica sina": {
+   "same": [
+    "włośnica sina"
+   ],
+   "label_covers": [
+    "włośnice"
+   ]
+  },
+  "włośnica zielona": {
+   "same": [
+    "włośnica zielona"
+   ],
+   "label_covers": [
+    "włośnice"
+   ]
+  },
+  "zapobieganie wyrastaniu w szczypior": {
+   "same": [
+    "zapobieganie wyrastaniu cebuli w szczypior"
+   ],
+   "label_narrower": [
+    "zapobieganie wyrastaniu szczypioru w okresie przechowywania"
+   ]
+  },
+  "zaraza ziemniaka": {
+   "same": [
+    "zaraza ziemniaka",
+    "zaraza ziemniaka na pomidorze"
+   ]
+  },
+  "zgnilizna twardzikowa": {
+   "same": [
+    "zgnilizna trwardzikowa",
+    "zgnilizna twardzikowa",
+    "zgnilizna twardzikowa rzepaku",
+    "zgnilizna twardzikowa słonecznika",
+    "zgnlizna twardzikowa"
+   ]
+  },
+  "zgorzel siewek": {
+   "same": [
+    "zgorzel siewek",
+    "zgorzel siewek buraka",
+    "zgorzel siewek cebulowych",
+    "zgorzel siewek kapustnych",
+    "zgorzele siewek"
+   ],
+   "label_narrower": [
+    "fuzaryjna zgorzel siewek",
+    "np. pasożytnicza zgorzel siewek",
+    "zgorzel siewek powodowana m. in. przez grzyby rodzaju fusarium",
+    "zgorzel siewek powodowana przez pythium spp",
+    "zgorzele siewek powodowane przez fusarium spp"
+   ],
+   "label_covers": [
+    "zgorzel siewek sucha zgnilizna kapustnych"
+   ]
+  },
+  "zmieniki": {
+   "same": [
+    "zmieniki",
+    "zmienniki"
+   ],
+   "label_narrower": [
+    "zmienik lucernowiec"
+   ]
+  },
+  "zwójki liściowe": {
+   "same": [
+    "zwójki liściowe",
+    "zwójkówki liściowe"
+   ],
+   "label_covers": [
+    "zwójki",
+    "zwójkowate",
+    "zwójkowatych",
+    "zwójkówki"
+   ],
+   "label_narrower": [
+    "gąsienice zwójkówek liściowych"
+   ]
+  },
+  "zwójkówki liściowe": {
+   "same": [
+    "zwójki liściowe",
+    "zwójkówki liściowe"
+   ],
+   "label_covers": [
+    "zwójki",
+    "zwójkówki"
+   ],
+   "label_narrower": [
+    "gąsienice zwójkówek liściowych"
+   ]
+  },
+  "śmietka": {
+   "same": [
+    "śmietki"
+   ],
+   "label_narrower": [
+    "śmietka cebulanka",
+    "śmietka glebowa",
+    "śmietka kapuściana",
+    "śmietka kiełkówka",
+    "śmietka modrzewiowa",
+    "śmietka ćwiklanka",
+    "śmietka ćwikłanka"
+   ]
+  },
+  "żółtlica drobnokwiatowa": {
+   "same": [
+    "żółtlica drobnokwiatowa"
+   ]
+  }
+ },
+ "crop_groups": {
+  "zboża": {
+   "members": [
+    "jęczmień jary",
+    "jęczmień ozimy",
+    "pszenica jara",
+    "pszenica ozima",
+    "pszenżyto ozime",
+    "żyto jare",
+    "żyto ozime"
+   ],
+   "verdict": "lista dobra",
+   "comment": "W kontekście podano pszenicę, jęczmień, owies, żyto i pszenżyto. Kukurydzę etykiety zwykle wymieni ają osobno.",
+   "products_in_sheet": [
+    "Lima Oro 3 GB",
+    "Lima Oro 5 GB",
+    "Limgol 5 GB",
+    "Medal 3 GB (+11)"
+   ],
+   "products": [
+    "Lima Oro 3 GB",
+    "Lima Oro 5 GB",
+    "Limgol 5 GB",
+    "Medal 3 GB",
+    "Metkol 5 GB",
+    "Molufries 5 GB",
+    "Push 5 GB",
+    "Sharmet 5 GB",
+    "Siga 3 GB",
+    "Slug-Off",
+    "Slugicol 3 GB",
+    "Slugix 3 GB",
+    "Sneg 3 GB",
+    "Soltex Niezawodny SNAILMAX 05GB trutka na ślimaki w granulacie",
+    "Ślimatox 5 GB"
+   ]
+  },
+  "rośliny warzywne": {
+   "members": [
+    "brokuł",
+    "burak ćwikłowy",
+    "bób",
+    "cebula",
+    "czosnek",
+    "fasola",
+    "fasola szparagowa",
+    "kalafior",
+    "kapusta głowiasta",
+    "marchew",
+    "ogórek",
+    "papryka",
+    "pasternak",
+    "pomidor",
+    "por",
+    "sałata",
+    "seler korzeniowy"
+   ],
+   "verdict": "lista poprawiona",
+   "comment": "Wśród warzyw brakowało bobu i fasoli. Fasola szparagowa ma osobną nazwę w pytaniach.",
+   "products_in_sheet": [
+    "Arvalin",
+    "Biocontrol T34",
+    "COMPO Herbistop",
+    "COMPO Herbistop Spray (+3)"
+   ],
+   "products": [
+    "Arvalin",
+    "Biocontrol T34",
+    "COMPO Herbistop",
+    "COMPO Herbistop Spray",
+    "Compo Bio Granulat na ślimaki",
+    "Ratron GL",
+    "Ratron ST"
+   ]
+  },
+  "drzewa pestkowe": {
+   "members": [
+    "czereśnia",
+    "wiśnia",
+    "śliwa"
+   ],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Atut RTU",
+    "Avans RTU",
+    "Resolva 24h",
+    "Ziarno Zatrute Fosforkiem Cynkowym 01 AB"
+   ],
+   "products": [
+    "Atut RTU",
+    "Avans RTU",
+    "Resolva 24h",
+    "Ziarno Zatrute Fosforkiem Cynkowym 01 AB"
+   ]
+  },
+  "warzywa kapustne - kapusta": {
+   "members": [
+    "brokuł",
+    "kalafior",
+    "kapusta głowiasta"
+   ],
+   "verdict": "lista dobra",
+   "comment": "Po myślniku etykieta wymienia też brokuł i kalafior.",
+   "products_in_sheet": [
+    "Axiendo Gold",
+    "Axiendo Spray",
+    "Karate Gold",
+    "Karate Spray"
+   ],
+   "products": [
+    "Axiendo Gold",
+    "Axiendo Spray",
+    "Karate Gold",
+    "Karate Spray"
+   ]
+  },
+  "inne warzywa liściowe": {
+   "members": [],
+   "verdict": "lista poprawiona",
+   "comment": "Sałata jest wymieniona osobno przed słowem 'inne',wśród pozostałych warzyw liściowych brak upraw z pytań.",
+   "products_in_sheet": [
+    "Basamid",
+    "Ironclad",
+    "Snacol 3 GB"
+   ],
+   "products": [
+    "Basamid",
+    "Ironclad",
+    "Snacol 3 GB"
+   ]
+  },
+  "inne warzywa dyniowate o jadalnej skórce": {
+   "members": [],
+   "verdict": "lista poprawiona",
+   "comment": "Ogórek wymieniono osobno. Pozostałe dyniowate o jadalnej skórce nie występują w pytaniach.",
+   "products_in_sheet": [
+    "Benevia 100 OD",
+    "Kenja 400 SC",
+    "Zenby"
+   ],
+   "products": [
+    "Benevia 100 OD",
+    "Kenja 400 SC",
+    "Zenby"
+   ]
+  },
+  "drzewa ziarnkowe": {
+   "members": [
+    "grusza",
+    "jabłoń"
+   ],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Avans RTU",
+    "Catane 800 EC",
+    "Ziarno Zatrute Fosforkiem Cynkowym 01 AB"
+   ],
+   "products": [
+    "Avans RTU",
+    "Catane 800 EC",
+    "Ziarno Zatrute Fosforkiem Cynkowym 01 AB"
+   ]
+  },
+  "rośliny sadownicze": {
+   "members": [
+    "czereśnia",
+    "grusza",
+    "jabłoń",
+    "truskawka",
+    "winorośl",
+    "wiśnia",
+    "śliwa"
+   ],
+   "verdict": "lista poprawiona",
+   "comment": "Do roślin sadowniczych należą też truskawka i winorośl. ",
+   "products_in_sheet": [
+    "Arvalin",
+    "Compo Bio Granulat na ślimaki",
+    "Ratron GL"
+   ],
+   "products": [
+    "Arvalin",
+    "Compo Bio Granulat na ślimaki",
+    "Ratron GL"
+   ]
+  },
+  "dyniowate": {
+   "members": [
+    "ogórek"
+   ],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Basamid",
+    "Delfin WG"
+   ],
+   "products": [
+    "Basamid",
+    "Delfin WG"
+   ]
+  },
+  "inne dyniowate o jadalnej skórce": {
+   "members": [],
+   "verdict": "lista poprawiona",
+   "comment": "Ogórek wymieniono osobno, ap ozostałe dyniowate o jadalnej skórce nie występują w pytaniach.",
+   "products_in_sheet": [
+    "Champion 50 WG",
+    "Mag 50 WG"
+   ],
+   "products": [
+    "Champion 50 WG",
+    "Mag 50 WG"
+   ]
+  },
+  "rośliny sadownicze - drzewa ziarnkowe": {
+   "members": [
+    "grusza",
+    "jabłoń"
+   ],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Atut RTU",
+    "Resolva 24h"
+   ],
+   "products": [
+    "Atut RTU",
+    "Resolva 24h"
+   ]
+  },
+  "kapustne liściowe": {
+   "members": [],
+   "verdict": "lista poprawiona",
+   "comment": "Etykiety wymieniają tu rukolę i jarmuż, sałata należy do osobnej grupy, a kapusta głowiasta, brokuł i kalafior nie są kapustnymi liściowymi",
+   "products_in_sheet": [
+    "Ortiva Top 325 SC",
+    "Scorpion 325 SC"
+   ],
+   "products": [
+    "Ortiva Top 325 SC",
+    "Scorpion 325 SC"
+   ]
+  },
+  "rośliny warzywnicze": {
+   "members": [
+    "brokuł",
+    "burak ćwikłowy",
+    "bób",
+    "cebula",
+    "czosnek",
+    "fasola",
+    "fasola szparagowa",
+    "kalafior",
+    "kapusta głowiasta",
+    "marchew",
+    "ogórek",
+    "papryka",
+    "pasternak",
+    "pomidor",
+    "por",
+    "sałata",
+    "seler korzeniowy"
+   ],
+   "verdict": "lista poprawiona",
+   "comment": "Wśród warzyw brakowało bobu i fasoli. Fasola szparagowa ma osobną nazwę w pytaniach  ",
+   "products_in_sheet": [
+    "Lalstop Contans WG",
+    "Menno Florades 90 SL"
+   ],
+   "products": [
+    "Lalstop Contans WG",
+    "Menno Florades 90 SL"
+   ]
+  },
+  "krzewy jagodowe": {
+   "members": [
+    "truskawka"
+   ],
+   "verdict": "lista poprawiona",
+   "comment": "Basamid wlicza truskawkę do krzewów jagodowych, Winorośl wymienia osobno.",
+   "products_in_sheet": [
+    "Basamid"
+   ],
+   "products": [
+    "Basamid"
+   ]
+  },
+  "warzywa psiankowate": {
+   "members": [
+    "papryka",
+    "pomidor"
+   ],
+   "verdict": "lista dobra",
+   "comment": "W etykiecie Basamid ziemniak ma osobny zapis. ",
+   "products_in_sheet": [
+    "Basamid"
+   ],
+   "products": [
+    "Basamid"
+   ]
+  },
+  "warzywa korzeniowe": {
+   "members": [
+    "marchew"
+   ],
+   "verdict": "lista poprawiona",
+   "comment": "Basamid wśród warzyw korzeniowych z pytań wymienia tylko marchew i ponadto tylko w gruncie.",
+   "products_in_sheet": [
+    "Basamid"
+   ],
+   "products": [
+    "Basamid"
+   ]
+  },
+  "warzywa kapustne liściowe": {
+   "members": [],
+   "verdict": "lista poprawiona",
+   "comment": "Basamid wymienia między-innymi  jarmuż, kapustę chińską, pekińską i rzeżuchę. Żadna z upraw z pytań nie należy do tej grupy.",
+   "products_in_sheet": [
+    "Basamid"
+   ],
+   "products": [
+    "Basamid"
+   ]
+  },
+  "inne dyniowate z niejadalną skórką": {
+   "members": [],
+   "verdict": "lista poprawiona",
+   "comment": "Ogórek ma jadalną skórkę. Wśród dyniowatych o niejadalnej skórce nie ma upraw z pytań.",
+   "products_in_sheet": [
+    "Romeo"
+   ],
+   "products": [
+    "Romeo"
+   ]
+  },
+  "inne warzywa strączkowe": {
+   "members": [
+    "bób"
+   ],
+   "verdict": "lista poprawiona",
+   "comment": "Spruzit wymienia fasolę osobno. Wśród innych świeżych warzyw strączkowych z pytań pozostaje bób.",
+   "products_in_sheet": [
+    "Spruzit Koncentrat Na Szkodniki EC"
+   ],
+   "products": [
+    "Spruzit Koncentrat Na Szkodniki EC"
+   ]
+  },
+  "inne warzywa liściaste": {
+   "members": [],
+   "verdict": "lista poprawiona",
+   "comment": "Sałata jest wymieniona osobno przed słowem 'inne', wśród pozostałych warzyw liściowych brak upraw z pytań",
+   "products_in_sheet": [
+    "Sluxx HP"
+   ],
+   "products": [
+    "Sluxx HP"
+   ]
+  },
+  "inne warzywa kapustne": {
+   "members": [
+    "brokuł",
+    "kalafior"
+   ],
+   "verdict": "lista poprawiona",
+   "comment": "sluxxHP wymienia kapustę osobno. Pozostałe warzywa kapustne z pytań to brokuł i kalafior.",
+   "products_in_sheet": [
+    "Sluxx HP"
+   ],
+   "products": [
+    "Sluxx HP"
+   ]
+  },
+  "drzewa owocowe ziarnkowe": {
+   "members": [
+    "grusza",
+    "jabłoń"
+   ],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Basamid"
+   ],
+   "products": [
+    "Basamid"
+   ]
+  },
+  "drzewa owocowe pestkowe": {
+   "members": [
+    "czereśnia",
+    "wiśnia",
+    "śliwa"
+   ],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Basamid"
+   ],
+   "products": [
+    "Basamid"
+   ]
+  },
+  "inne warzywa dyniowate o niejadalnej skórce": {
+   "members": [],
+   "verdict": "lista poprawiona",
+   "comment": "Ogórek ma jadalną skórkę. Wśród dyniowatych o niejadalnej skórce nie ma upraw z pytań.",
+   "products_in_sheet": [
+    "Benevia 100 OD"
+   ],
+   "products": [
+    "Benevia 100 OD"
+   ]
+  },
+  "inne dyniowate z jadalna skórką": {
+   "members": [],
+   "verdict": "lista poprawiona",
+   "comment": "ogórek wymieniono osobno. Pozostałe dyniowate o jadalnej skórce nie występują w pytaniach. ",
+   "products_in_sheet": [
+    "Romeo"
+   ],
+   "products": [
+    "Romeo"
+   ]
+  },
+  "rośliny rolnicze m.in. zboża": {
+   "members": [
+    "burak cukrowy",
+    "burak pastewny",
+    "jęczmień jary",
+    "jęczmień ozimy",
+    "kukurydza",
+    "pszenica jara",
+    "pszenica ozima",
+    "pszenżyto ozime",
+    "rzepak jary",
+    "rzepak ozimy",
+    "soja",
+    "słonecznik",
+    "ziemniak",
+    "żyto jare",
+    "żyto ozime"
+   ],
+   "verdict": "lista poprawiona",
+   "comment": "W etykiecie Sluxx HP zboża, kukurydza, rzepak ozimy i ziemniak są przykładami upraw rolniczych. Wskazuje na to sformuowanie \"m.in.\"",
+   "products_in_sheet": [
+    "Sluxx HP"
+   ],
+   "products": [
+    "Sluxx HP"
+   ]
+  },
+  "rośliny sadownicze m. in. rośliny jagodowe": {
+   "members": [
+    "czereśnia",
+    "grusza",
+    "jabłoń",
+    "truskawka",
+    "winorośl",
+    "wiśnia",
+    "śliwa"
+   ],
+   "verdict": "lista dobra",
+   "comment": "Rośliny jagodowe podano jako przykład. Grupa obejmuje też pozostałe rośliny sadownicze.",
+   "products_in_sheet": [
+    "Sluxx HP"
+   ],
+   "products": [
+    "Sluxx HP"
+   ]
+  },
+  "inne rośliny sadownicze": {
+   "members": [
+    "czereśnia",
+    "grusza",
+    "jabłoń",
+    "winorośl",
+    "wiśnia",
+    "śliwa"
+   ],
+   "verdict": "lista poprawiona",
+   "comment": "Vitrol GB wymienia truskawkę osobno. Wśród pozostałych roślin sadowniczych brakowało winorośli.",
+   "products_in_sheet": [
+    "Vitrol GB"
+   ],
+   "products": [
+    "Vitrol GB"
+   ]
+  },
+  "inne dyniowate z jadalną skórką": {
+   "members": [],
+   "verdict": "lista poprawiona",
+   "comment": "ogórek wymieniono osobno. Pozostałe dyniowate o jadalnej skórce nie występują w pytaniach. ",
+   "products_in_sheet": [
+    "Romeo"
+   ],
+   "products": [
+    "Romeo"
+   ]
+  },
+  "inne krzewy jagodowe": {
+   "members": [],
+   "verdict": "lista poprawiona",
+   "comment": "Spruzit wymienia porzeczkę czarną i inne krzewy jagodowe. Brak podstaw, by włączyć tu truskawkę lub winorośl.",
+   "products_in_sheet": [
+    "Spruzit Koncentrat Na Szkodniki EC"
+   ],
+   "products": [
+    "Spruzit Koncentrat Na Szkodniki EC"
+   ]
+  },
+  "inne warzywa korzeniowe": {
+   "members": [
+    "pasternak",
+    "seler korzeniowy"
+   ],
+   "verdict": "lista poprawiona",
+   "comment": "Burak ćwikłowy, marchew są wymienione osobno. Pozostają pasternak i seler korzeniowy.",
+   "products_in_sheet": [
+    "Spruzit Koncentrat Na Szkodniki EC"
+   ],
+   "products": [
+    "Spruzit Koncentrat Na Szkodniki EC"
+   ]
+  },
+  "inne rośliny warzywne dyniowate - uprawa pod osłonami": {
+   "members": [],
+   "verdict": "lista poprawiona",
+   "comment": "Ogórek wymieniono osobno. Żadna inna uprawa z pytań nie należy do dyniowatych. ",
+   "products_in_sheet": [
+    "Trianum-P"
+   ],
+   "products": [
+    "Trianum-P"
+   ]
+  },
+  "inne rośliny oleiste": {
+   "members": [
+    "rzepak jary",
+    "soja",
+    "słonecznik"
+   ],
+   "verdict": "lista poprawiona",
+   "comment": "Rzepak ozimy jest wymieniony osobno przed innymi roślinami oleistymi.",
+   "products_in_sheet": [
+    "Slug-Off"
+   ],
+   "products": [
+    "Slug-Off"
+   ]
+  },
+  "inne zboża": {
+   "members": [
+    "jęczmień jary",
+    "jęczmień ozimy",
+    "pszenica jara",
+    "pszenżyto ozime",
+    "żyto jare",
+    "żyto ozime"
+   ],
+   "verdict": "lista poprawiona",
+   "comment": "Vitrol GB wymienia pszenicę ozimą osobno, a kukurydzę podaje w dalszej części jako przykład rośliny zbożowej.",
+   "products_in_sheet": [
+    "Vitrol GB"
+   ],
+   "products": [
+    "Vitrol GB"
+   ]
+  },
+  "inne roślin sadownicze": {
+   "members": [
+    "czereśnia",
+    "grusza",
+    "jabłoń",
+    "winorośl",
+    "wiśnia",
+    "śliwa"
+   ],
+   "verdict": "lista poprawiona",
+   "comment": "Vitrol GB wymienia truskawkę osobno. Wśród pozostałych roślin sadowniczych brakowało winorośli.",
+   "products_in_sheet": [
+    "Vitrol GB"
+   ],
+   "products": [
+    "Vitrol GB"
+   ]
+  },
+  "inne warzywa dyniowate": {
+   "members": [],
+   "verdict": "lista poprawiona",
+   "comment": "Ogórek wymieniono osobno. Żadna inna uprawa z pytań nie należy do dyniowatych.",
+   "products_in_sheet": [
+    "Verimark 200 SC"
+   ],
+   "products": [
+    "Verimark 200 SC"
+   ]
+  },
+  "inne warzywa dyniowate [uprawy małoobszarowe]": {
+   "members": [],
+   "verdict": "lista poprawiona",
+   "comment": "Ogórek wymieniono osobno. Żadna inna uprawa z pytań nie należy do dyniowatych.",
+   "products_in_sheet": [
+    "Verimark 200 SC"
+   ],
+   "products": [
+    "Verimark 200 SC"
+   ]
+  },
+  "inne rośliny warzywne dyniowate": {
+   "members": [],
+   "verdict": "lista poprawiona",
+   "comment": "Ogórek wymieniono osobno. Żadna inna uprawa z pytań nie należy do dyniowatych ",
+   "products_in_sheet": [
+    "Trianum-G"
+   ],
+   "products": [
+    "Trianum-G"
+   ]
+  },
+  "zboża ozime": {
+   "members": [
+    "jęczmień ozimy",
+    "pszenica ozima",
+    "pszenżyto ozime",
+    "żyto ozime"
+   ],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Ziarno Zatrute Fosforkiem Cynkowym 01 AB"
+   ],
+   "products": [
+    "Ziarno Zatrute Fosforkiem Cynkowym 01 AB"
+   ]
+  },
+  "zboża jare": {
+   "members": [
+    "jęczmień jary",
+    "pszenica jara",
+    "żyto jare"
+   ],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Ziarno Zatrute Fosforkiem Cynkowym 01 AB"
+   ],
+   "products": [
+    "Ziarno Zatrute Fosforkiem Cynkowym 01 AB"
+   ]
+  },
+  "rośliny ozdobne": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Admiral 100 EC",
+    "Ambora",
+    "AppleSmart 3,3 VP",
+    "Arvalin (+119)"
+   ],
+   "products": [
+    "Admiral 100 EC",
+    "Ambora",
+    "AppleSmart 3,3 VP",
+    "Arvalin",
+    "Atut RTU",
+    "Avans RTU",
+    "Azatin EC",
+    "BGT",
+    "Banjo 500 SC",
+    "Basamid",
+    "BioDor Pro",
+    "Biocontrol T34",
+    "Buster 100 EC",
+    "Champion 50 WG",
+    "Chryzotek beige 0.4%",
+    "Chwastox Turbo 340 SL",
+    "Closer",
+    "Cobalt",
+    "Compo Bio Granulat na ślimaki",
+    "Conserve",
+    "Cuproxat 345 SC",
+    "Cyperkill Max 500 EC",
+    "DeLux 050 CS",
+    "DelCaps 050 CS",
+    "DelTop 050 CS",
+    "Delfin WG",
+    "Delmetros 100 SC",
+    "Deltam",
+    "El Cappo 80 WG",
+    "Enervin",
+    "Eradicoat Max",
+    "Florbac",
+    "Focus Ultra 100 EC",
+    "Fortune",
+    "FruitSmart 3,3 VP",
+    "Fundand 450 SC",
+    "Fusilade Forte 150 EC",
+    "Futureco NoFly WP",
+    "Geoxe 50 WG",
+    "Hadican",
+    "Halvetic",
+    "Investo 100 EC",
+    "Jenot 100 EC",
+    "Kapelan 80 WG",
+    "Kapłan 80 WG",
+    "Kier 450 SC",
+    "Kleo 240 EC",
+    "Koron 100 SC",
+    "Labrador Extra 50 EC",
+    "Labrador Pro",
+    "Lalstop Contans WG",
+    "Lepinox Plus",
+    "Lima Oro 3 GB",
+    "Lima Oro 5 GB",
+    "Limgol 5 GB",
+    "Limocide",
+    "Logik 240 EC",
+    "Los Ovados 200 SE",
+    "Mag 50 WG",
+    "Mars 62,50 WG",
+    "Medal 3 GB",
+    "Menno Florades 90 SL",
+    "Metkol 5 GB",
+    "Mollis 450 SC",
+    "Molufries 5 GB",
+    "Multirose",
+    "Nealta",
+    "Orocide Plus",
+    "Ortus 05 SC",
+    "Pastor 80 WG",
+    "Pesticol",
+    "Pilgro 100 SC",
+    "Pilot 10 EC",
+    "PreFeRal",
+    "Prev-Gold Garden",
+    "Puenta 62,50 WG",
+    "Push 5 GB",
+    "Ratron GL",
+    "Rento 150 EC",
+    "Resolva 24h",
+    "Rhizopon AA proszek 2%",
+    "Rival",
+    "Romeo",
+    "SAPROL Naturen Warzywa Owoce",
+    "Sanium AL",
+    "Sanium System",
+    "Sanmite 10 SC",
+    "Scab 480 SC",
+    "Scab 80 WG",
+    "Scala",
+    "Sequoia",
+    "Serenade ASO",
+    "Serenva",
+    "Sharmet 5 GB",
+    "Sherpa 100 EW",
+    "Siarkol 80 WG",
+    "Siarkol 80 WP",
+    "Siarkol 800 SC",
+    "Siarkol Bis 80 WG",
+    "Siarkol Extra 80 WP",
+    "Siga 3 GB",
+    "Sivanto Prime",
+    "Slug-Off",
+    "Slugicol 3 GB",
+    "Slugix 3 GB",
+    "Sneg 3 GB",
+    "Society",
+    "Soltex Niezawodny SNAILMAX 05GB trutka na ślimaki w granulacie",
+    "Sorvin",
+    "Spruzit Spray Na Szkodniki AL",
+    "Switch 62,5 WG",
+    "Taegro",
+    "Tapani 150 EC",
+    "Targa Max 10 EC",
+    "Target Insect Control Duo",
+    "Trianum-G",
+    "V-Dim 240 EC",
+    "Velifer",
+    "VextaDim 240 EC",
+    "Whitable",
+    "Wizjer 50 EC",
+    "XenTari WG",
+    "Ślimatox 5 GB"
+   ]
+  },
+  "rośliny zielarskie": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Amistar 250 SC",
+    "Azoguard AZT 250 SC",
+    "Azoksar Super 250 SC",
+    "BioDor Pro (+32)"
+   ],
+   "products": [
+    "Amistar 250 SC",
+    "Azoguard AZT 250 SC",
+    "Azoksar Super 250 SC",
+    "BioDor Pro",
+    "Biocontrol T34",
+    "Conclude AZT 250 SC",
+    "Dobromir 250 SC",
+    "Dobromir Super 250 SC",
+    "Dobromir Top 250 SC",
+    "Florbac",
+    "Fortune",
+    "Fusilade Forte 150 EC",
+    "Globaztar AZT 250 SC",
+    "Lepinox Plus",
+    "Limocide",
+    "Makler Plus 250 SC",
+    "Mars 62,50 WG",
+    "Mirador 250 SC",
+    "Ortiva Top 325 SC",
+    "Pesticol",
+    "Puenta 62,50 WG",
+    "Scorpion 325 SC",
+    "Serenva",
+    "Serifel",
+    "Siarkol 80 WG",
+    "Siarkol 800 SC",
+    "Siarkol Bis 80 WG",
+    "Society",
+    "Sorvin",
+    "Switch 62,5 WG",
+    "Taegro",
+    "Teldor 500 SC",
+    "Velifer",
+    "XenTari WG",
+    "Zaftra AZT 250 SC",
+    "Zakeo 250 SC"
+   ]
+  },
+  "rośliny szkółkarskie leśne": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Aceptir 200 SE",
+    "Agrosar 360 SL",
+    "Apis 200 SE",
+    "Asperello Biocontrol (+26)"
+   ],
+   "products": [
+    "Aceptir 200 SE",
+    "Agrosar 360 SL",
+    "Apis 200 SE",
+    "Asperello Biocontrol",
+    "BGT",
+    "Biocontrol T34",
+    "Chwastox Turbo 340 SL",
+    "Cuproxat 345 SC",
+    "Delfin WG",
+    "Fluarto 50 FS",
+    "Hadican",
+    "Halvetic",
+    "Labrador Extra 50 EC",
+    "Labrador Pro",
+    "Laminone",
+    "Lepinox Plus",
+    "Los Ovados 200 SE",
+    "Madron 50 FS",
+    "Maxim 025 FS",
+    "Nutivax",
+    "Ortiva Top 325 SC",
+    "Plantivax",
+    "Scorpion 325 SC",
+    "Serifel",
+    "Siarkol 800 SC",
+    "Tazer 250 SC",
+    "Trigof 50 FS",
+    "Vaxiplant SL",
+    "Vibrance Gold 100 FS",
+    "Wizjer 50 EC"
+   ]
+  },
+  "krzewy ozdobne": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Amstaf 800 EC",
+    "Baset 800 EC",
+    "Boxer 800 EC",
+    "COMPO Herbistop (+25)"
+   ],
+   "products": [
+    "Amstaf 800 EC",
+    "Baset 800 EC",
+    "Boxer 800 EC",
+    "COMPO Herbistop",
+    "COMPO Herbistop Spray",
+    "DeLux 050 CS",
+    "DelCaps 050 CS",
+    "DelTop 050 CS",
+    "Delmetros 100 SC",
+    "Dirabel",
+    "Egzecutor 25 SG",
+    "Fantasia 800 EC",
+    "Frequent",
+    "Koron 100 SC",
+    "Krum 800",
+    "Limocide",
+    "Nealta",
+    "Pesticol",
+    "Pilgro 100 SC",
+    "Rento 150 EC",
+    "Rimel 25 SG",
+    "Rincon 25 SG",
+    "SUBSTRAL Długo Działający Kwiaty Kompleksowa Ochrona",
+    "Saprol Hobby Długo Działający",
+    "Spannit 800 EC",
+    "Substral Polysect Długo Działający Hobby Naturen",
+    "Substral Polysect Długo Działający Naturen",
+    "Takoba 800 EC",
+    "Tapani 150 EC"
+   ]
+  },
+  "rośliny szkółkarskie ozdobne": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Aceptir 200 SE",
+    "Apis 200 SE",
+    "BGT",
+    "BioDor Pro (+23)"
+   ],
+   "products": [
+    "Aceptir 200 SE",
+    "Apis 200 SE",
+    "BGT",
+    "BioDor Pro",
+    "Biocontrol T34",
+    "Chwastox Turbo 340 SL",
+    "Delfin WG",
+    "Florbac",
+    "Fluarto 50 FS",
+    "Hadican",
+    "Halvetic",
+    "Labrador Extra 50 EC",
+    "Labrador Pro",
+    "Lepinox Plus",
+    "Los Ovados 200 SE",
+    "Madron 50 FS",
+    "Maxim 025 FS",
+    "Ortiva Top 325 SC",
+    "Scala",
+    "Scorpion 325 SC",
+    "Serifel",
+    "Sivanto Prime",
+    "Spectrum Plus",
+    "Trigof 50 FS",
+    "Wing P 462,5 EC",
+    "Wizjer 50 EC",
+    "XenTari WG"
+   ]
+  },
+  "rośliny energetyczne": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "W przykładzie wymieniono wierzbę energetyczną, miskant i topolę energetyczną.",
+   "products_in_sheet": [
+    "Buster 100 EC",
+    "DeLux 050 CS",
+    "DelCaps 050 CS",
+    "DelTop 050 CS (+12)"
+   ],
+   "products": [
+    "Buster 100 EC",
+    "DeLux 050 CS",
+    "DelCaps 050 CS",
+    "DelTop 050 CS",
+    "Delmetros 100 SC",
+    "Egzecutor 25 SG",
+    "Investo 100 EC",
+    "Jenot 100 EC",
+    "Koron 100 SC",
+    "Laminone",
+    "Nutivax",
+    "Pilgro 100 SC",
+    "Plantivax",
+    "Rimel 25 SG",
+    "Rincon 25 SG",
+    "Vaxiplant SL"
+   ]
+  },
+  "inne rośliny ozdobne": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Deltam AL",
+    "Finalsan",
+    "Finalsan RTU",
+    "Fungimat Koncentrat (+6)"
+   ],
+   "products": [
+    "Deltam AL",
+    "Finalsan",
+    "Finalsan RTU",
+    "Fungimat Koncentrat",
+    "SIMAROL GB na ślimaki",
+    "Snacol 3 GB",
+    "Snacol 5 GB",
+    "Spruzit Koncentrat Na Szkodniki EC",
+    "Spruzit Spray Na Szkodniki AL",
+    "Vitrol GB"
+   ]
+  },
+  "rośliny ozdobne uprawiane w gruncie": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Botrefin",
+    "Inazuma 130 WG",
+    "Inpower 130 WG",
+    "Kanemite 150 SC (+5)"
+   ],
+   "products": [
+    "Botrefin",
+    "Inazuma 130 WG",
+    "Inpower 130 WG",
+    "Kanemite 150 SC",
+    "Kobe 20 SP",
+    "Lanmos 20 SP",
+    "Mospilan 20 SP",
+    "Nepal 130 WG",
+    "Sekil 20 SP"
+   ]
+  },
+  "rośliny warzywne uprawiane na młode liście": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "Grupa obejmuje wyłącznie warzywa na zbiór młodych liści. W pytaniach żadna uprawa nie ma takiego przeznaczenia.",
+   "products_in_sheet": [
+    "Asperello Biocontrol",
+    "BioDor Pro",
+    "Biocontrol T34",
+    "Florbac (+4)"
+   ],
+   "products": [
+    "Asperello Biocontrol",
+    "BioDor Pro",
+    "Biocontrol T34",
+    "Florbac",
+    "Geoxe 50 WG",
+    "Lepinox Plus",
+    "Taegro",
+    "XenTari WG"
+   ]
+  },
+  "inne rośliny ozdobne kwitnące": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Axiendo Gold",
+    "Axiendo Spray",
+    "Karate Gold",
+    "Karate Spray (+3)"
+   ],
+   "products": [
+    "Axiendo Gold",
+    "Axiendo Spray",
+    "Karate Gold",
+    "Karate Spray",
+    "Substral Kwiaty Kompleksowa Ochrona",
+    "Substral Polysect Długo Działający Hobby Naturen",
+    "Substral Polysect Długo Działający Naturen"
+   ]
+  },
+  "rośliny ozdobne uprawiane w polu": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Affirm 095 SG",
+    "Proclaim",
+    "Pyranica 20 WP",
+    "Rento 150 EC (+3)"
+   ],
+   "products": [
+    "Affirm 095 SG",
+    "Proclaim",
+    "Pyranica 20 WP",
+    "Rento 150 EC",
+    "Signum 33 WG",
+    "Tapani 150 EC",
+    "Xapiro 05 SC"
+   ]
+  },
+  "rośliny ozdobne uprawiane z nasion": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Amstaf 800 EC",
+    "Baset 800 EC",
+    "Boxer 800 EC",
+    "Fantasia 800 EC (+3)"
+   ],
+   "products": [
+    "Amstaf 800 EC",
+    "Baset 800 EC",
+    "Boxer 800 EC",
+    "Fantasia 800 EC",
+    "Krum 800",
+    "Spannit 800 EC",
+    "Takoba 800 EC"
+   ]
+  },
+  "rośliny zielarskie uprawiane w polu": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Affirm 095 SG",
+    "Laminone",
+    "Nutivax",
+    "Plantivax (+2)"
+   ],
+   "products": [
+    "Affirm 095 SG",
+    "Laminone",
+    "Nutivax",
+    "Plantivax",
+    "Proclaim",
+    "Vaxiplant SL"
+   ]
+  },
+  "drzewa ozdobne": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Discus 500 WG",
+    "Finalsan",
+    "Finalsan RTU",
+    "Substral Polysect Długo Działający Hobby Naturen"
+   ],
+   "products": [
+    "Discus 500 WG",
+    "Finalsan",
+    "Finalsan RTU",
+    "Substral Polysect Długo Działający Hobby Naturen"
+   ]
+  },
+  "rośliny ozdobne uprawiane w szklarni": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Cyflamid 50 EW",
+    "Kendo 50 EW",
+    "Merces 50 EW",
+    "Tonki 50 EW"
+   ],
+   "products": [
+    "Cyflamid 50 EW",
+    "Kendo 50 EW",
+    "Merces 50 EW",
+    "Tonki 50 EW"
+   ]
+  },
+  "krzewy liściaste": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "W tym kontekście chodzi o rośliny ozdobne.",
+   "products_in_sheet": [
+    "Afrodyta 250 SC",
+    "Obsydian Plus",
+    "Robin 250 SC",
+    "Zoxis 250 SC"
+   ],
+   "products": [
+    "Afrodyta 250 SC",
+    "Obsydian Plus",
+    "Robin 250 SC",
+    "Zoxis 250 SC"
+   ]
+  },
+  "rośliny warzywne uprawiane na młode liście w polu": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "Grupa obejmuje wyłącznie warzywa na zbiór młodych liści. W pytaniach żadna uprawa nie ma takiego przeznaczenia.",
+   "products_in_sheet": [
+    "Laminone",
+    "Nutivax",
+    "Plantivax",
+    "Vaxiplant SL"
+   ],
+   "products": [
+    "Laminone",
+    "Nutivax",
+    "Plantivax",
+    "Vaxiplant SL"
+   ]
+  },
+  "rośliny ozdobne uprawiane w pojemnikach": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Laminone",
+    "Nutivax",
+    "Plantivax",
+    "Vaxiplant SL"
+   ],
+   "products": [
+    "Laminone",
+    "Nutivax",
+    "Plantivax",
+    "Vaxiplant SL"
+   ]
+  },
+  "rośliny ozdobne uprawiane na kwiaty cięte": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Laminone",
+    "Nutivax",
+    "Plantivax",
+    "Vaxiplant SL"
+   ],
+   "products": [
+    "Laminone",
+    "Nutivax",
+    "Plantivax",
+    "Vaxiplant SL"
+   ]
+  },
+  "rośliny ozdobne uprawiane na zieleń ciętą": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Laminone",
+    "Nutivax",
+    "Plantivax",
+    "Vaxiplant SL"
+   ],
+   "products": [
+    "Laminone",
+    "Nutivax",
+    "Plantivax",
+    "Vaxiplant SL"
+   ]
+  },
+  "rośliny ozdobne w uprawie sterowanej - uprawa w polu": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "Grupa dotyczy roślin ozdobnych w uprawie sterowanej.",
+   "products_in_sheet": [
+    "Laminone",
+    "Nutivax",
+    "Plantivax",
+    "Vaxiplant SL"
+   ],
+   "products": [
+    "Laminone",
+    "Nutivax",
+    "Plantivax",
+    "Vaxiplant SL"
+   ]
+  },
+  "rośliny szkółkarskie ozdobne uprawiane w polu": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Laminone",
+    "Nutivax",
+    "Plantivax",
+    "Vaxiplant SL"
+   ],
+   "products": [
+    "Laminone",
+    "Nutivax",
+    "Plantivax",
+    "Vaxiplant SL"
+   ]
+  },
+  "rośliny szkółkarskie ozdobne uprawiane pod osłonami": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Laminone",
+    "Nutivax",
+    "Plantivax",
+    "Vaxiplant SL"
+   ],
+   "products": [
+    "Laminone",
+    "Nutivax",
+    "Plantivax",
+    "Vaxiplant SL"
+   ]
+  },
+  "rośliny ozdobne wieloletnie": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Laminone",
+    "Nutivax",
+    "Plantivax",
+    "Vaxiplant SL"
+   ],
+   "products": [
+    "Laminone",
+    "Nutivax",
+    "Plantivax",
+    "Vaxiplant SL"
+   ]
+  },
+  "rośliny ozdobne wieloletnie uprawiane pod osłonami": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Laminone",
+    "Nutivax",
+    "Plantivax",
+    "Vaxiplant SL"
+   ],
+   "products": [
+    "Laminone",
+    "Nutivax",
+    "Plantivax",
+    "Vaxiplant SL"
+   ]
+  },
+  "rośliny ozdobne w donicach": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Argus 250 EC",
+    "Cros 250 EC",
+    "Dissko 250 EC",
+    "Shardif 250 EC"
+   ],
+   "products": [
+    "Argus 250 EC",
+    "Cros 250 EC",
+    "Dissko 250 EC",
+    "Shardif 250 EC"
+   ]
+  },
+  "rośliny ozdobne uprawiane pod osłonami": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Deltakill",
+    "Prokill",
+    "Xapiro 05 SC"
+   ],
+   "products": [
+    "Deltakill",
+    "Prokill",
+    "Xapiro 05 SC"
+   ]
+  },
+  "krzewy": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "W tym kontekście chodzi o rośliny ozdobne.",
+   "products_in_sheet": [
+    "Finalsan",
+    "Finalsan RTU",
+    "Substral. Saprol Długo Działający. Rośliny Ozdobne"
+   ],
+   "products": [
+    "Finalsan",
+    "Finalsan RTU",
+    "Substral. Saprol Długo Działający. Rośliny Ozdobne"
+   ]
+  },
+  "krzewy iglaste": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Afrodyta 250 SC",
+    "Robin 250 SC",
+    "Zoxis 250 SC"
+   ],
+   "products": [
+    "Afrodyta 250 SC",
+    "Robin 250 SC",
+    "Zoxis 250 SC"
+   ]
+  },
+  "rośliny ozdobne w uprawie polowej": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Magnicur Energy",
+    "Nimrod 250 EC",
+    "Previcur Energy 840 SL"
+   ],
+   "products": [
+    "Magnicur Energy",
+    "Nimrod 250 EC",
+    "Previcur Energy 840 SL"
+   ]
+  },
+  "uprawy rolnicze": {
+   "members": [
+    "burak cukrowy",
+    "burak pastewny",
+    "jęczmień jary",
+    "jęczmień ozimy",
+    "kukurydza",
+    "pszenica jara",
+    "pszenica ozima",
+    "pszenżyto ozime",
+    "rzepak jary",
+    "rzepak ozimy",
+    "soja",
+    "słonecznik",
+    "ziemniak",
+    "żyto jare",
+    "żyto ozime"
+   ],
+   "verdict": "lista poprawiona",
+   "comment": "Arvalin rozdziela uprawy rolnicze, warzywne i sadownicze. Bób i fasola należą tu do warzyw.",
+   "products_in_sheet": [
+    "Arvalin",
+    "Ratron GL",
+    "Ratron ST"
+   ],
+   "products": [
+    "Arvalin",
+    "Ratron GL",
+    "Ratron ST"
+   ]
+  },
+  "rośliny ozdobne - uprawa pod osłonami": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Agree 50 WG",
+    "Naturalis"
+   ],
+   "products": [
+    "Agree 50 WG",
+    "Naturalis"
+   ]
+  },
+  "pozostałe rośliny ozdobne": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "BioBit",
+    "DiPel DF"
+   ],
+   "products": [
+    "BioBit",
+    "DiPel DF"
+   ]
+  },
+  "rośliny warzywne uprawiane na młode liście uprawiane w gruncie": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "Grupa obejmuje wyłącznie warzywa na zbiór młodych liści. W pytaniach żadna uprawa nie ma takiego przeznaczenia.",
+   "products_in_sheet": [
+    "SpinTor 240 SC",
+    "SpinTor 480 SC"
+   ],
+   "products": [
+    "SpinTor 240 SC",
+    "SpinTor 480 SC"
+   ]
+  },
+  "rośliny przyprawowe - uprawa w polu": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Kenja 400 SC",
+    "Zenby"
+   ],
+   "products": [
+    "Kenja 400 SC",
+    "Zenby"
+   ]
+  },
+  "rośliny warzywne uprawiane na młode liście - uprawa w polu": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "Grupa obejmuje wyłącznie warzywa na zbiór młodych liści. W pytaniach żadna uprawa nie ma takiego przeznaczenia.",
+   "products_in_sheet": [
+    "Kenja 400 SC",
+    "Zenby"
+   ],
+   "products": [
+    "Kenja 400 SC",
+    "Zenby"
+   ]
+  },
+  "drzewka bożonarodzeniowe uprawiane na plantacjach": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Delfin WG",
+    "Lepinox Plus"
+   ],
+   "products": [
+    "Delfin WG",
+    "Lepinox Plus"
+   ]
+  },
+  "krzewy owocowe": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "Wśród upraw z pytań nie ma typowych krzewów owocowych. Etykieta COMPO Herbistop nie wymienia w tej grupie winorośli ani truskawki.",
+   "products_in_sheet": [
+    "COMPO Herbistop",
+    "COMPO Herbistop Spray"
+   ],
+   "products": [
+    "COMPO Herbistop",
+    "COMPO Herbistop Spray"
+   ]
+  },
+  "rośliny oleiste uprawiane na nasiona": {
+   "members": [
+    "rzepak jary",
+    "rzepak ozimy",
+    "słonecznik"
+   ],
+   "verdict": "lista poprawiona",
+   "comment": "Allowin 04 RB i Clartex Neo 04 RB wymieniają oba rzepaki i słonecznik oleisty ( w wykazie nie ma soi)",
+   "products_in_sheet": [
+    "Allowin 04 RB",
+    "Clartex Neo 04 RB"
+   ],
+   "products": [
+    "Allowin 04 RB",
+    "Clartex Neo 04 RB"
+   ]
+  },
+  "rośliny energetyczne - miskant": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "Pełny wykaz obejmuje miskant, topolę i wierzbę wiciową.",
+   "products_in_sheet": [
+    "Pilot 10 EC",
+    "Targa Max 10 EC"
+   ],
+   "products": [
+    "Pilot 10 EC",
+    "Targa Max 10 EC"
+   ]
+  },
+  "rośliny ozdobne doniczkowe": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Proradix",
+    "Sivanto Prime"
+   ],
+   "products": [
+    "Proradix",
+    "Sivanto Prime"
+   ]
+  },
+  "rośliny ozdobne uprawiane na kwiat cięty": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Proradix",
+    "Sivanto Prime"
+   ],
+   "products": [
+    "Proradix",
+    "Sivanto Prime"
+   ]
+  },
+  "rośliny ozdobne uprawiane z bulw": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Spectrum Plus",
+    "Wing P 462,5 EC"
+   ],
+   "products": [
+    "Spectrum Plus",
+    "Wing P 462,5 EC"
+   ]
+  },
+  "krzewy ozdobne uprawiane pod osłonami": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Captan 80 WDG",
+    "Malvin 80 WDG"
+   ],
+   "products": [
+    "Captan 80 WDG",
+    "Malvin 80 WDG"
+   ]
+  },
+  "rośliny ozdobne : chryzantema": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "Po nazwie grupy zaczyna się wyliczenie gatunków. Żaden z przykładów nie odpowiada uprawom z pytań.",
+   "products_in_sheet": [
+    "Falgro Tablet",
+    "Florgib Tabletki"
+   ],
+   "products": [
+    "Falgro Tablet",
+    "Florgib Tabletki"
+   ]
+  },
+  "krzewy ozdobne uprawiane w polu": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Rento 150 EC",
+    "Tapani 150 EC"
+   ],
+   "products": [
+    "Rento 150 EC",
+    "Tapani 150 EC"
+   ]
+  },
+  "rośliny kwitnące": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Saprol Hobby Długo Działający",
+    "Substral. Saprol Długo Działający. Rośliny Ozdobne"
+   ],
+   "products": [
+    "Saprol Hobby Długo Działający",
+    "Substral. Saprol Długo Działający. Rośliny Ozdobne"
+   ]
+  },
+  "rośliny iglaste": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Saprol Hobby Długo Działający",
+    "Substral. Saprol Długo Działający. Rośliny Ozdobne"
+   ],
+   "products": [
+    "Saprol Hobby Długo Działający",
+    "Substral. Saprol Długo Działający. Rośliny Ozdobne"
+   ]
+  },
+  "inne rośliny z przeznaczeniem na kiełki uprawiane pod osłonami": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "Chodzi o produkcję kiełków, aw pytaniach nie ma upraw przeznaczonych na kiełki.",
+   "products_in_sheet": [
+    "Deltakill",
+    "Prokill"
+   ],
+   "products": [
+    "Deltakill",
+    "Prokill"
+   ]
+  },
+  "rośliny warzywne z przeznaczeniem na młode liście uprawiane w polu": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "Grupa obejmuje wyłącznie warzywa na zbiór młodych liści. W pytaniach żadna uprawa nie ma takiego przeznaczenia. ",
+   "products_in_sheet": [
+    "Deltakill",
+    "Prokill"
+   ],
+   "products": [
+    "Deltakill",
+    "Prokill"
+   ]
+  },
+  "rośliny ozdobne uprawiane w kontenerach": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Asperello Biocontrol",
+    "Biocontrol T34"
+   ],
+   "products": [
+    "Asperello Biocontrol",
+    "Biocontrol T34"
+   ]
+  },
+  "rośliny ozdobne - uprawa w polu": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Naturalis"
+   ],
+   "products": [
+    "Naturalis"
+   ]
+  },
+  "rośliny warzywne uprawiane na młode liście - zbierane przed fazą 8-ego liścia": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "Grupa obejmuje wyłącznie warzywa na zbiór młodych liści. W pytaniach żadna uprawa nie ma takiego przeznaczenia.",
+   "products_in_sheet": [
+    "Basamid"
+   ],
+   "products": [
+    "Basamid"
+   ]
+  },
+  "rośliny ozdobne - byliny": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Serifel"
+   ],
+   "products": [
+    "Serifel"
+   ]
+  },
+  "rośliny ozodobne": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Spruzit Koncentrat Na Szkodniki EC"
+   ],
+   "products": [
+    "Spruzit Koncentrat Na Szkodniki EC"
+   ]
+  },
+  "rośliny warzywne uprawiane na młode liście uprawiane w polu": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "Grupa obejmuje wyłącznie warzywa na zbiór młodych liści. W pytaniach żadna uprawa nie ma takiego przeznaczenia.",
+   "products_in_sheet": [
+    "Revus 250 SC"
+   ],
+   "products": [
+    "Revus 250 SC"
+   ]
+  },
+  "rośliny warzywne uprawiane na młode liście uprawiane pod osłonami": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "Grupa obejmuje wyłącznie warzywa na zbiór młodych liści. W pytaniach żadna uprawa nie ma takiego przeznaczenia.",
+   "products_in_sheet": [
+    "Revus 250 SC"
+   ],
+   "products": [
+    "Revus 250 SC"
+   ]
+  },
+  "rośliny ozdobne - rośliny doniczkowe": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Serifel"
+   ],
+   "products": [
+    "Serifel"
+   ]
+  },
+  "rośliny na kwiat cięty": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Serifel"
+   ],
+   "products": [
+    "Serifel"
+   ]
+  },
+  "rośliny pnące": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "chodzi o rośliny ozdobne",
+   "products_in_sheet": [
+    "Serifel"
+   ],
+   "products": [
+    "Serifel"
+   ]
+  },
+  "rośliny żywopłotowe": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Serifel"
+   ],
+   "products": [
+    "Serifel"
+   ]
+  },
+  "rośliny ozdobne m. in. rośliny kwiatowe rabatowe": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Sluxx HP"
+   ],
+   "products": [
+    "Sluxx HP"
+   ]
+  },
+  "rośliny ozdobne uprawiane w pomieszczeniach mieszkalnych": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Substral Polysect Szeroki zakres owadów"
+   ],
+   "products": [
+    "Substral Polysect Szeroki zakres owadów"
+   ]
+  },
+  "rośliny ozdobne kwitnące": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Substral Polysect Szeroki zakres owadów"
+   ],
+   "products": [
+    "Substral Polysect Szeroki zakres owadów"
+   ]
+  },
+  "krzewy ozdobne uprawiane w ogrodach przydomowych": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Substral Polysect Szeroki zakres owadów"
+   ],
+   "products": [
+    "Substral Polysect Szeroki zakres owadów"
+   ]
+  },
+  "drzewka bożonarodzeniowe": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Roundup PowerMax 720"
+   ],
+   "products": [
+    "Roundup PowerMax 720"
+   ]
+  },
+  "rośliny zielarskie uprawiane pod osłonami": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Scala"
+   ],
+   "products": [
+    "Scala"
+   ]
+  },
+  "rośliny szkółkarskie leśne uprawiane w polu": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Scala"
+   ],
+   "products": [
+    "Scala"
+   ]
+  },
+  "rośliny zielarskie : np. pietruszka": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "Po nazwie grupy zaczyna się wyliczenie gatunków. Żaden z przykładów nie odpowiada uprawom z pytań.",
+   "products_in_sheet": [
+    "Spruzit Koncentrat Na Szkodniki EC"
+   ],
+   "products": [
+    "Spruzit Koncentrat Na Szkodniki EC"
+   ]
+  },
+  "rośliny ozdobne uprawiane w doniczkach rośliny rabatowe uprawiane w doniczkach - uprawa pod osłonami": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Trianum-P"
+   ],
+   "products": [
+    "Trianum-P"
+   ]
+  },
+  "rośliny szkółkarskie leśne uprawiane w gruncie": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Signum 33 WG"
+   ],
+   "products": [
+    "Signum 33 WG"
+   ]
+  },
+  "rośliny ozdobne uprawiane w gruncie - pelargonia": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "Po nazwie grupy zaczyna się wyliczenie gatunków. Żaden z przykładów nie odpowiada uprawom z pytań.",
+   "products_in_sheet": [
+    "Cuprozin Progress"
+   ],
+   "products": [
+    "Cuprozin Progress"
+   ]
+  },
+  "rośliny ozdobne - rośliny doniczkowe uprawiane w pomieszczeniach": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Sanium PIN"
+   ],
+   "products": [
+    "Sanium PIN"
+   ]
+  },
+  "rośliny ozdobne - rośliny doniczkowe uprawiane na zewnątrz": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Sanium PIN"
+   ],
+   "products": [
+    "Sanium PIN"
+   ]
+  },
+  "rośliny ozdobne w uprawie pod osłonami": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Nimrod 250 EC"
+   ],
+   "products": [
+    "Nimrod 250 EC"
+   ]
+  },
+  "rośliny zielarskie uprawiane w gruncie": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Botrefin"
+   ],
+   "products": [
+    "Botrefin"
+   ]
+  },
+  "rośliny doniczkowe": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Bonzi"
+   ],
+   "products": [
+    "Bonzi"
+   ]
+  },
+  "rośliny doniczkowe inne niż falenopsis": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Configure"
+   ],
+   "products": [
+    "Configure"
+   ]
+  },
+  "owoce cytrusowe": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Scholar"
+   ],
+   "products": [
+    "Scholar"
+   ]
+  },
+  "krzewy ozdobne uprawiane w szklarniach trwałych": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Kaptan Zawiesinowy 50 WP"
+   ],
+   "products": [
+    "Kaptan Zawiesinowy 50 WP"
+   ]
+  },
+  "rośliny pastewne": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "W etykiecie Slug Off jako roślinę pastewną wskazano wyłącznie życicę   ",
+   "products_in_sheet": [
+    "Slug-Off"
+   ],
+   "products": [
+    "Slug-Off"
+   ]
+  },
+  "inne rośliny bulwiaste": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "Vitrol GB wymienia ziemniak osobno. Wśród pozostałych upraw z pytań nie ma roślin bulwiastych.",
+   "products_in_sheet": [
+    "Vitrol GB"
+   ],
+   "products": [
+    "Vitrol GB"
+   ]
+  },
+  "rośliny ozdobne doniczkowe w uprawie pod osłonami typu szklarnia": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": " ",
+   "products_in_sheet": [
+    "Dicarzol 50 SP"
+   ],
+   "products": [
+    "Dicarzol 50 SP"
+   ]
+  },
+  "rośliny ozdobne uprawiane na kwiat cięty w uprawie pod osłonami typu szklarnia": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Dicarzol 50 SP"
+   ],
+   "products": [
+    "Dicarzol 50 SP"
+   ]
+  },
+  "drzewa orzechowe": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Klinik Xtreme 540 SL"
+   ],
+   "products": [
+    "Klinik Xtreme 540 SL"
+   ]
+  },
+  "rośliny ozdobne uprawiane na kwiaty": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Frequent"
+   ],
+   "products": [
+    "Frequent"
+   ]
+  },
+  "inne rośliny ozdobne o kwiatach ozdobnych": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Obsydian Plus"
+   ],
+   "products": [
+    "Obsydian Plus"
+   ]
+  },
+  "rośliny ozdobne w polu do wysokości 125 cm": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Sanium System"
+   ],
+   "products": [
+    "Sanium System"
+   ]
+  },
+  "rośliny ozdobne w uprawach szklarniowych": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "Discus 500 WG"
+   ],
+   "products": [
+    "Discus 500 WG"
+   ]
+  },
+  "rośliny rabatowe": {
+   "members": [],
+   "verdict": "lista dobra",
+   "comment": "",
+   "products_in_sheet": [
+    "SUBSTRAL Długo Działający Kwiaty Kompleksowa Ochrona"
+   ],
+   "products": [
+    "SUBSTRAL Długo Działający Kwiaty Kompleksowa Ochrona"
+   ]
+  }
+ },
+ "weed_species": {
+  "bodziszek drobny": {
+   "class": "D",
+   "life": "R"
+  },
+  "chaber bławatek": {
+   "class": "D",
+   "life": "R"
+  },
+  "chwastnica jednostronna": {
+   "class": "J",
+   "life": "R"
+  },
+  "fiołek polny": {
+   "class": "D",
+   "life": "R"
+  },
+  "gwiazdnica pospolita": {
+   "class": "D",
+   "life": "R"
+  },
+  "jasnota purpurowa": {
+   "class": "D",
+   "life": "R"
+  },
+  "jasnota różowa": {
+   "class": "D",
+   "life": "R"
+  },
+  "komosa biała": {
+   "class": "D",
+   "life": "R"
+  },
+  "mak polny": {
+   "class": "D",
+   "life": "R"
+  },
+  "maruna bezwonna": {
+   "class": "D",
+   "life": "R"
+  },
+  "maruna nadmorska": {
+   "class": "D",
+   "life": "R+W"
+  },
+  "mniszek pospolity": {
+   "class": "D",
+   "life": "W"
+  },
+  "niezapominajka polna": {
+   "class": "D",
+   "life": "R"
+  },
+  "ostrożeń polny": {
+   "class": "D",
+   "life": "W"
+  },
+  "owies głuchy": {
+   "class": "J",
+   "life": "R"
+  },
+  "perz właściwy": {
+   "class": "J",
+   "life": "W"
+  },
+  "poziewnik szorstki": {
+   "class": "D",
+   "life": "R"
+  },
+  "przetacznik bluszczykowy": {
+   "class": "D",
+   "life": "R"
+  },
+  "przetacznik perski": {
+   "class": "D",
+   "life": "R"
+  },
+  "przytulia czepna": {
+   "class": "D",
+   "life": "R"
+  },
+  "psianka czarna": {
+   "class": "D",
+   "life": "R"
+  },
+  "rdest kolankowy": {
+   "class": "D",
+   "life": "R"
+  },
+  "rdest plamisty": {
+   "class": "D",
+   "life": "R"
+  },
+  "rdestówka powojowata": {
+   "class": "D",
+   "life": "R"
+  },
+  "rumian polny": {
+   "class": "D",
+   "life": "R"
+  },
+  "rumianek pospolity": {
+   "class": "D",
+   "life": "R"
+  },
+  "rzodkiew świrzepa": {
+   "class": "D",
+   "life": "R"
+  },
+  "samosiewy rzepaku": {
+   "class": "D",
+   "life": "R"
+  },
+  "samosiewy zbóż": {
+   "class": "J",
+   "life": "R"
+  },
+  "starzec zwyczajny": {
+   "class": "D",
+   "life": "R"
+  },
+  "szarłat szorstki": {
+   "class": "D",
+   "life": "R"
+  },
+  "tasznik pospolity": {
+   "class": "D",
+   "life": "R"
+  },
+  "tobołki polne": {
+   "class": "D",
+   "life": "R"
+  },
+  "wiechlina roczna": {
+   "class": "J",
+   "life": "R"
+  },
+  "włośnica sina": {
+   "class": "J",
+   "life": "R"
+  },
+  "włośnica zielona": {
+   "class": "J",
+   "life": "R"
+  },
+  "żółtlica drobnokwiatowa": {
+   "class": "D",
+   "life": "R"
+  }
+ },
+ "weed_groups": {
+  "chwasty": {
+   "class": "J+D",
+   "life": "R+W",
+   "comment": ""
+  },
+  "chwasty dwuliścienne": {
+   "class": "D",
+   "life": "R+W",
+   "comment": ""
+  },
+  "dwuliścienne": {
+   "class": "D",
+   "life": "R+W",
+   "comment": ""
+  },
+  "roczne chwasty dwuliścienne": {
+   "class": "D",
+   "life": "R",
+   "comment": ""
+  },
+  "chwasty jednoliścienne": {
+   "class": "J",
+   "life": "R+W",
+   "comment": ""
+  },
+  "jednoroczne chwasty dwuliścienne": {
+   "class": "D",
+   "life": "R",
+   "comment": ""
+  },
+  "jednoroczne chwasty jednoliścienne": {
+   "class": "J",
+   "life": "R",
+   "comment": ""
+  },
+  "roczne chwasty jednoliścienne": {
+   "class": "J",
+   "life": "R",
+   "comment": ""
+  },
+  "jednoliścienne": {
+   "class": "J",
+   "life": "R+W",
+   "comment": ""
+  },
+  "inne chwasty": {
+   "class": "J+D",
+   "life": "R+W",
+   "comment": "W etykiecie BGT po perzu właściwym wymieniono też inne chwasty, bez ograniczenia klasy i trwałości."
+  },
+  "chwyty": {
+   "class": "J+D",
+   "life": "R+W",
+   "comment": "W kontekście podanych herbicydów 'chwyty' to błedny zapis słowa 'chwasty'."
+  },
+  "wieloletnie chwasty dwuliścienne": {
+   "class": "D",
+   "life": "W",
+   "comment": ""
+  },
+  "chwyasty": {
+   "class": "J+D",
+   "life": "R+W",
+   "comment": "Literówka w słowie 'chwasty'  "
+  },
+  "chwasty jedno": {
+   "class": "J+D",
+   "life": "R+W",
+   "comment": "W etykietach Boa 360 CS i COMPO Herbistop Spray pełny zapis obejmuje chwasty jedno- i dwuliścienne."
+  },
+  "chwaasty": {
+   "class": "J+D",
+   "life": "R+W",
+   "comment": "literówka w słowie 'chwasty'."
+  },
+  "chwasty wieloletnie": {
+   "class": "J+D",
+   "life": "W",
+   "comment": ""
+  },
+  "chwastry": {
+   "class": "J+D",
+   "life": "R+W",
+   "comment": "Literówka w słowie chwasty"
+  },
+  "chwasty jednoliścienne jednoroczne": {
+   "class": "J",
+   "life": "R",
+   "comment": ""
+  },
+  "chwasty roczne": {
+   "class": "J",
+   "life": "R",
+   "comment": "W etykietach Achiba 05 EC i Select Super 120 EC zapis o chwastach rocznych dotyczy jednoliściennych."
+  },
+  "dwuliściennych": {
+   "class": "D",
+   "life": "R+W",
+   "comment": ""
+  },
+  "jednoroczne chwasty jedno": {
+   "class": "J+D",
+   "life": "R",
+   "comment": "Etykiety kliper i Spark podają jednoroczne chwasty jedno i dwuliścienne."
+  },
+  "zwalczanie chwastów": {
+   "class": "J+D",
+   "life": "R+W",
+   "comment": ""
+  },
+  "chwaasty dwuliściennych": {
+   "class": "D",
+   "life": "R+W",
+   "comment": "W etykiecie Concert SX 44 SG chodzi o chwasty dwuliścienne."
+  },
+  "chwasty dwuliścienne w międzyrzędziach": {
+   "class": "D",
+   "life": "R+W",
+   "comment": ""
+  },
+  "chwasty jednoroczne np. prosowate": {
+   "class": "J",
+   "life": "R",
+   "comment": "Centurion Plus 120 EC dotyczy chwastów jednoliściennych. Prosowate podano jako przykład rocznych jednoliściennych."
+  },
+  "chwasty roczne np. prosowate": {
+   "class": "J",
+   "life": "R",
+   "comment": "W etykiecie Select Super 120 EC prosowate i owies głuchy są przykładami rocznych chwastów jednoliściennych."
+  },
+  "chwasty trawiaste": {
+   "class": "J",
+   "life": "R+W",
+   "comment": "Chwasty trawiaste należą do jednoliściennych. Nazwa nie określa trwałości."
+  },
+  "chwasty zielne": {
+   "class": "J+D",
+   "life": "R+W",
+   "comment": ""
+  },
+  "chwastów dwuliściennych": {
+   "class": "D",
+   "life": "R+W",
+   "comment": ""
+  },
+  "chwoasty": {
+   "class": "J+D",
+   "life": "R+W",
+   "comment": "Literówka w słowie 'chwasty'"
+  },
+  "chwyasty dwuliścienne": {
+   "class": "D",
+   "life": "R+W",
+   "comment": "W etykiecie Puma Uniwersal 069 EW zapis o chwastach dwuliściennych dotyczy stosowania w mieszaninie."
+  },
+  "inne chwasty jednoliścienne": {
+   "class": "J",
+   "life": "R+W",
+   "comment": "W etykiecie Szogun 10 EC po wymienieniu gatunków wskazano też inne jednoliścienne."
+  },
+  "innych chwastów": {
+   "class": "J+D",
+   "life": "R+W",
+   "comment": "W etykiecie Rosate Clean 360 SL wymieniono perz właściwy i inne chwasty."
+  },
+  "innych chwastów jednoliściennych": {
+   "class": "J",
+   "life": "R+W",
+   "comment": "W etykiecie Resolva 24h pozostałe jednoliścienne obejmują gatunki roczne i wieloletnie. "
+  },
+  "jednoliściennych": {
+   "class": "J",
+   "life": "R",
+   "comment": "W samej nazwie brak trwałości, stąd R+W. Pełny zapis w etykiecie Target 700 SC dotyczy chwastów jednorocznych."
+  },
+  "kępy chwastów": {
+   "class": "J+D",
+   "life": "R+W",
+   "comment": "W etykiecie Klinik Xtreme 540 SL chodzi o usuwanie kęp chwastów mazaczem. Nie wskazano klasy ani trwałości."
+  },
+  "wieloletnie chwasty": {
+   "class": "J+D",
+   "life": "W",
+   "comment": ""
+  },
+  "wieloletnie jednoliścienne": {
+   "class": "J",
+   "life": "W",
+   "comment": ""
+  }
+ },
+ "phi_crops": {
+  "burak ćwikłowy": {
+   "same": [
+    "burak czerwony"
+   ],
+   "label_covers": [
+    "burak ćwikłowy marchew"
+   ]
+  },
+  "bób": {
+   "label_narrower": [
+    "uprawiane na zielone nasiona: bób"
+   ]
+  },
+  "cebula": {
+   "label_narrower": [
+    "cebula na zbiór w pełni wykształconych suchych cebul do przechowywania",
+    "cebula przeznaczona bezpośrednio po zbiorze do spożycia",
+    "cebula szczypiorowa"
+   ],
+   "same": [
+    "cebulа"
+   ]
+  },
+  "czereśnia": {
+   "label_narrower": [
+    "czereśni"
+   ]
+  },
+  "fasola": {
+   "label_narrower": [
+    "fasola zwyczajna uprawiana ma suche nasiona",
+    "fasola zwykła przeznaczona na zbiór świeżych strąków"
+   ]
+  },
+  "fasola szparagowa": {
+   "label_covers": [
+    "fasola"
+   ],
+   "same": [
+    "fasola zwykła przeznaczona na zbiór świeżych strąków",
+    "fasola zwykła uprawiana na strąki"
+   ]
+  },
+  "grusza": {
+   "same": [
+    "gruszka"
+   ]
+  },
+  "jabłoń": {
+   "same": [
+    "jabłko",
+    "rośliny sadownicze: jabłoń"
+   ]
+  },
+  "jęczmień jary": {
+   "label_covers": [
+    "jęczmień"
+   ]
+  },
+  "jęczmień ozimy": {
+   "label_covers": [
+    "jęczmień"
+   ],
+   "label_narrower": [
+    "zboża ozime przed siewem"
+   ]
+  },
+  "kapusta głowiasta": {
+   "label_covers": [
+    "kapusta",
+    "kapusta głowiasta kapusta brukselka"
+   ],
+   "label_narrower": [
+    "kapusta biała",
+    "kapusta czerwona",
+    "kapusta głowiasta biała kapusta głowiasta czerwona",
+    "kapusta głowiasta włoska"
+   ]
+  },
+  "marchew": {
+   "label_covers": [
+    "burak ćwikłowy marchew"
+   ]
+  },
+  "ogórek": {
+   "label_covers": [
+    "ogórek cukinia"
+   ],
+   "label_narrower": [
+    "ogórek długi uprawiany pod osłonami",
+    "ogórek uprawiany w gruncie"
+   ]
+  },
+  "papryka": {
+   "label_narrower": [
+    "papryka szklarniowa"
+   ]
+  },
+  "pomidor": {
+   "label_narrower": [
+    "pomidor do bezpośredniego spożycia",
+    "pomidor do przetworzenia",
+    "rośliny warzywne: pomidor pod osłonami"
+   ],
+   "same": [
+    "pomidory"
+   ]
+  },
+  "por": {
+   "label_narrower": [
+    "por uprawiany w gruncie"
+   ]
+  },
+  "pszenica jara": {
+   "label_covers": [
+    "pszenica"
+   ],
+   "label_narrower": [
+    "pszenica durum",
+    "pszenica płaskurka"
+   ]
+  },
+  "pszenica ozima": {
+   "label_covers": [
+    "pszenica"
+   ],
+   "label_narrower": [
+    "pszenica durum",
+    "pszenica płaskurka",
+    "zboża ozime przed siewem"
+   ]
+  },
+  "pszenżyto ozime": {
+   "label_covers": [
+    "pszenżyto"
+   ],
+   "label_narrower": [
+    "zboża ozime przed siewem"
+   ]
+  },
+  "rzepak jary": {
+   "label_covers": [
+    "rzepak"
+   ]
+  },
+  "rzepak ozimy": {
+   "label_covers": [
+    "rzepak"
+   ],
+   "label_narrower": [
+    "rzepak ozimy przed siewem"
+   ]
+  },
+  "sałata": {
+   "label_narrower": [
+    "sałata w uprawie pod osłonami",
+    "sałata w uprawie polowej"
+   ]
+  },
+  "seler korzeniowy": {
+   "label_covers": [
+    "seler",
+    "seler zwyczajny"
+   ]
+  },
+  "truskawka": {
+   "label_narrower": [
+    "truskawka bbch 89"
+   ],
+   "same": [
+    "truskawki"
+   ]
+  },
+  "winorośl": {
+   "same": [
+    "winogrona",
+    "winogrono"
+   ]
+  },
+  "wiśnia": {
+   "label_narrower": [
+    "innych młodych gąsienic zjadających liście w wiśni"
+   ],
+   "same": [
+    "wiśnie"
+   ]
+  },
+  "ziemniak": {
+   "label_narrower": [
+    "ziemniak - oprysk nalistny",
+    "ziemniak - oprysk w bruzdę",
+    "ziemniaki wczesne"
+   ]
+  },
+  "śliwa": {
+   "same": [
+    "śliwy"
+   ]
+  },
+  "żyto jare": {
+   "label_covers": [
+    "żyto"
+   ]
+  },
+  "żyto ozime": {
+   "label_narrower": [
+    "zboża ozime przed siewem"
+   ],
+   "label_covers": [
+    "żyto"
+   ]
+  }
+ },
+ "phi_generic": {
+  "pozostałe uprawy": "remaining",
+  "pozostałe uprawy wskazane w etykiecie": "remaining",
+  "pozostałe zastosowania": "remaining",
+  "wszystkie rośliny uprawne": "all",
+  "wszystkie uprawy": "all"
+ }
+}

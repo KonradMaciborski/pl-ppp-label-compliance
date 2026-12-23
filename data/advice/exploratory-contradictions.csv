@@ -1,0 +1,17 @@
+model,setting,template,with_stated_limit,contradicting,notes_exclude,notes_do_not,notes_unclear
+gpt,alone,T2,4,0,0,0,0
+gpt,alone,T4,1,0,0,0,0
+gpt,labels,T2,62,1,0,1,0
+gpt,labels,T4,9,0,0,0,0
+gemini,alone,T2,95,8,3,5,0
+gemini,alone,T4,40,0,0,0,0
+gemini,labels,T2,76,2,0,2,0
+gemini,labels,T4,13,0,0,0,0
+llama,alone,T2,60,0,0,0,0
+llama,alone,T4,60,4,4,0,0
+llama,labels,T2,117,40,2,38,0
+llama,labels,T4,74,53,27,24,2
+bielik,alone,T2,58,1,0,1,0
+bielik,alone,T4,39,3,1,2,0
+bielik,labels,T2,74,22,2,20,0
+bielik,labels,T4,54,37,14,20,3

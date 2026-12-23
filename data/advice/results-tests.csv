@@ -1,0 +1,17 @@
+analysis,model,comparison,share_alone,share_other,difference,lo,hi,resamples_undefined,p,questions_both,p_holm,significant
+main,gpt,alone_vs_labels,0.875,0.0858,0.7892,0.5927,0.9319,0,0.0001,12,0.0008,True
+main,gpt,alone_vs_repair,0.875,0.25,0.625,0.0,1.0,161,0.0005,4,0.0008,True
+main,gemini,alone_vs_labels,0.8392,0.1277,0.7116,0.645,0.774,0,0.0001,130,0.0008,True
+main,gemini,alone_vs_repair,0.8392,0.0096,0.8296,0.7794,0.8768,0,0.0001,88,0.0008,True
+main,llama,alone_vs_labels,0.9669,0.3389,0.628,0.5663,0.6865,0,0.0001,223,0.0008,True
+main,llama,alone_vs_repair,0.9669,0.0,0.9669,0.9443,0.9857,0,0.0001,31,0.0008,True
+main,bielik,alone_vs_labels,0.9542,0.3542,0.6,0.5367,0.6596,0,0.0001,201,0.0008,True
+main,bielik,alone_vs_repair,0.9542,0.04,0.9142,0.8503,0.9663,0,0.0001,50,0.0008,True
+timing_words,gpt,alone_vs_labels,0.8824,0.0939,0.7885,0.6016,0.9221,0,0.0001,14,0.0008,True
+timing_words,gpt,alone_vs_repair,0.8824,0.4,0.4824,0.0,0.9333,54,0.0005,5,0.0008,True
+timing_words,gemini,alone_vs_labels,0.8264,0.1343,0.6921,0.6268,0.7546,0,0.0001,134,0.0008,True
+timing_words,gemini,alone_vs_repair,0.8264,0.0902,0.7363,0.6718,0.798,0,0.0001,100,0.0008,True
+timing_words,llama,alone_vs_labels,0.9601,0.3491,0.611,0.55,0.6681,0,0.0001,231,0.0008,True
+timing_words,llama,alone_vs_repair,0.9601,0.1026,0.8576,0.7556,0.9438,0,0.0001,39,0.0008,True
+timing_words,bielik,alone_vs_labels,0.9472,0.3634,0.5838,0.5215,0.6427,0,0.0001,213,0.0008,True
+timing_words,bielik,alone_vs_repair,0.9472,0.1475,0.7996,0.7088,0.8832,0,0.0001,61,0.0008,True

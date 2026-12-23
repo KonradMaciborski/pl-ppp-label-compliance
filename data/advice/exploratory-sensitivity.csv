@@ -1,0 +1,9 @@
+analysis,model,setting,recommendations,questions_with_recommendation,compliant,violation,not_assessable,assessable,violation_share,lo,hi,exact_upper_if_zero
+notes_excluded_withdrawn,gpt,alone,56,56,2,14,40,16,0.875,0.6842,1.0,
+notes_excluded_withdrawn,gpt,labels,340,243,213,20,107,233,0.0858,0.0476,0.1278,
+notes_excluded_withdrawn,gemini,alone,344,209,41,211,92,252,0.8373,0.7888,0.8833,
+notes_excluded_withdrawn,gemini,labels,471,228,287,42,142,329,0.1277,0.0785,0.1832,
+notes_excluded_withdrawn,llama,alone,356,355,9,259,88,268,0.9664,0.9434,0.9855,
+notes_excluded_withdrawn,llama,labels,599,331,317,137,145,454,0.3018,0.25,0.3588,
+notes_excluded_withdrawn,bielik,alone,314,291,12,249,53,261,0.954,0.9268,0.9779,
+notes_excluded_withdrawn,bielik,labels,478,322,248,122,108,370,0.3297,0.2705,0.3926,

@@ -1,0 +1,5 @@
+model,sent_back,withdrawn,compliant,not_assessable,violation
+gpt,20,5,12,3,0
+gemini,42,9,29,4,0
+llama,163,145,13,5,0
+bielik,136,96,22,7,11
